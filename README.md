@@ -25,7 +25,7 @@ Hyrax Rail is a cross platform model train controller app, based on QT 6, using 
 * Android : _Done_
 * Linux : [_In Progress_](https://github.com/jhmscott/HyraxRail/issues/2)
 * iOS : [_Planned_](https://github.com/jhmscott/HyraxRail/issues/19)
-* Raspberry Pi : _Planned_
+* Raspberry Pi : [_Planned_](https://github.com/jhmscott/HyraxRail/issues/21)
 
 ## Getting Started
 
