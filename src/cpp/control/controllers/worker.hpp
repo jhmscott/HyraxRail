@@ -375,7 +375,7 @@ private:
 
     std::unique_ptr<ProtocolBase>           m_proto;            ///< Protocol being exchanged
     std::queue<std::unique_ptr<TaskBase>>   m_taskQueue;        ///< Queue of network tasks
-    std::thread                             m_thread;           ///< Connection thread
+    std::unique_ptr<QThread>                m_thread;           ///< Connection thread
     mutable std::mutex                      m_mtx;              ///< Queue lock
     std::condition_variable                 m_cv;               ///< Enueue signal
     mutable std::mutex                      m_healthLock;       ///< Protects the connection health status
@@ -386,7 +386,7 @@ private:
     health                                  m_health =          ///< Connection health
                                                 { HEALTH_DEAD,  std::chrono::milliseconds{ 0 } };
     mutable std::condition_variable         m_emptySignal;      ///< Signals the queue has been emptied
-        std::optional<utils::device::deviceInfo>m_updateDeviceTask; ///< New device info 
+        std::optional<utils::device::deviceInfo>m_updateDeviceTask; ///< New device info
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Worker thread loop function

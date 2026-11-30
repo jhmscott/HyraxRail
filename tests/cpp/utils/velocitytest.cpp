@@ -83,7 +83,7 @@ private slots:
         QTest::addColumn<ulong> ("time2");
 
         static const ulong      TIME_CONSTANTS[]    = { 0, 1, 2, 3, 5, 7, 11, 13, 17 };
-        static const QPointF    POINT_CONSTANSTS[]  =
+        static const QPointF    POINT_CONSTANTS[]  =
             {
                 // Origin
                 { 0.0f, 0.0f },
@@ -107,11 +107,11 @@ private slots:
                 {
                 const ulong time2 = time1 + TIME_CONSTANTS[delta];
 
-                for (const QPointF& start : POINT_CONSTANSTS)
+                for (const QPointF& start : POINT_CONSTANTS)
                     {
-                    for (const QPointF& end : POINT_CONSTANSTS)
+                    for (const QPointF& end : POINT_CONSTANTS)
                         {
-                        QTest::addRow ("(%g,%g) -> (%g,%g) at %ul ms for %ul ms",
+                        QTest::addRow ("(%g,%g) -> (%g,%g) at %lu ms for %d ms",
                                        start.x (),
                                        start.y (),
                                        end.x (),
@@ -165,7 +165,7 @@ private slots:
 
         for (size_t ii = 2; ii < std::size (PATH_POINTS) - 1; ++ii)
             {
-            QTest::addRow ("%d", ii) << ii;
+            QTest::addRow ("%zu", ii) << ii;
             }
         }
 

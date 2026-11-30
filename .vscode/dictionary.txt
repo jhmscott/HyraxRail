@@ -1,48 +1,50 @@
 # Controller names
-Märklin
-Marklin
 cs1
 ECOS
 ESU
+Marklin
+Märklin
 
 # Java Native Interface (JNI)
-JNIEXPORT
-JNICALL
-jlong
-jobject
 jint
+jlong
+JNICALL
+JNIEXPORT
+jobject
 
 # Win32 types and prefixes
+GWLP
 HPOWERNOTIFY
 HRESULT
-WNDCLASSEX
-GWLP
-wndclass
-NIIF
-winrt
 lpfn
 lpsz
+NIIF
+winrt
+wndclass
+WNDCLASSEX
 wndproc
 
 # POSIX Sockets
-PICMPV
 ANYIF
+PICMPV
 
 # Qt
-qobj
-wdgt
-qobject
 QCOMPARE
+QFETCH
+qobj
+qobject
 QTEST
 QVERIFY
-QFETCH
+wdgt
 
 # CMake
-AUTOUIC
 AUTOMOC
 AUTORCC
+AUTOUIC
 
 # Misc
-UILANG
-vestop
 Cascadia
+fakeit
+UILANG
+UTILPP
+vestop

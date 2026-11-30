@@ -20,21 +20,24 @@ namespace control
 ConnectionWorkerThread::ConnectionWorkerThread (std::string_view                controllerName,
                                                 std::unique_ptr<ProtocolBase>&& proto) :
     m_proto (std::move (proto)),
-    m_thread (std::bind (&ConnectionWorkerThread::loop, this))
+    m_thread (QThread::create (std::bind (&ConnectionWorkerThread::loop, this)))
     {
     std::stringstream ss;
 
     Q_CHECK_PTR (m_proto);
+    Q_CHECK_PTR (m_thread);
 
     ss << controllerName << " Network Worker Thread";
 
-    utils::os::setThreadName (ss.str (), m_thread);
+    m_thread->setObjectName (ss.str ().c_str ());
+    m_proto->setOwnerThread (m_thread.get ());
 
     if (m_proto->isNetworkConnection ())
         {
         m_pinger.reset (new utils::Pinger{ m_proto->getIpAddress () });
         }
 
+    m_thread->start ();
     m_cv.notify_all ();
 
     connect (qApp,
@@ -56,7 +59,7 @@ ConnectionWorkerThread::~ConnectionWorkerThread ()
         lk.unlock ();
 
         // Wait for the thread to exit
-        m_thread.join ();
+        m_thread->wait ();
         }
     catch (...)
         {
@@ -91,8 +94,6 @@ void ConnectionWorkerThread::loop ()
 
     std::chrono::time_point<std::chrono::system_clock> lastPing;
     std::chrono::time_point<std::chrono::system_clock> lastEvent;
-
-    m_proto->setOwnerThread (QThread::currentThread ());
 
     while (m_continue)
         {
