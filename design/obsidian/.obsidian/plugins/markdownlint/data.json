@@ -1,0 +1,5 @@
+{
+  "showDiagnostics": true,
+  "lintOnSave": false,
+  "configFilePath": "../../.markdownlint.yml"
+}

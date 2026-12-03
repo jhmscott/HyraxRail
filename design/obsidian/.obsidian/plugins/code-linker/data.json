@@ -1,0 +1,38 @@
+{
+  "trigger": "@@",
+  "uriTemplate": "vscode://file/{code-root}/{path}:{line}",
+  "jetbrainsProduct": "idea",
+  "codeRoot": "",
+  "scanRoots": "../src",
+  "skipDirs": "obj\nbin\n.git\nLibrary\nTemp\nnode_modules",
+  "useGitignore": true,
+  "editors": [],
+  "hiddenPresets": [
+    "gitlab"
+  ],
+  "presetsInitialized": true,
+  "recentPresets": [
+    "vscode",
+    "file"
+  ],
+  "askOnInsert": false,
+  "showStatusBar": false,
+  "showRibbonIcon": true,
+  "enabledLanguages": [
+    "csharp",
+    "java",
+    "cpp"
+  ],
+  "languagesFile": "code-languages.json",
+  "disabledKinds": [],
+  "autoRefresh": true,
+  "hoverPreview": true,
+  "hoverBefore": 3,
+  "hoverAfter": 20,
+  "markStaleLinks": true,
+  "minChars": 1,
+  "maxResults": 12,
+  "maxFileSizeKb": 2048,
+  "contextMenu": true,
+  "linkPrecedence": 20
+}

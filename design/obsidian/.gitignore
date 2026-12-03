@@ -5,6 +5,10 @@
 .obsidian/cache/
 
 # Plugins and themes
-.obsidian/plugins/
+.obsidian/plugins/*/*.css
+.obsidian/plugins/*/*.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/index-cache.json
 .obsidian/themes/
 .trash/
+

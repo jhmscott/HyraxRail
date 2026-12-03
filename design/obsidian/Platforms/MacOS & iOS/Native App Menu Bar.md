@@ -5,5 +5,3 @@ It is normal and expected on Mac that applications have a native app menu bar. A
 ## Detecting a Native Menu Bar
 
 Since all this functionality already exists in the settings tab, I only want a menu bar if it's a platform norm. Originally I planned on using `ifdef` to detect this. Mac always has it. Windows and android never do. Linux does sometimes, which requires the use of [sd-bus](https://www.freedesktop.org/software/systemd/man/latest/sd-bus.html) to detect. However, Qt has an easier solution. According to their own documentation, `QMenuBar::isNativeMenuBar()` will always return false on platforms that don't support native menus, even if `QMenuBar::setNativeMenuBar(true)` is called. Thus, a simple function can be written to detect this.
-
-

@@ -1,0 +1,1 @@
+The Raspberry Pi runs [[Desktop Linux|Linux]], so little additional work will need to support this platform. The main task here is to implement a [[Controllers|Controller]] class that allows control of actuators and sensors in the app via the [[GPIO]] pins. Implementation of this platform is tracked under GitHub issue [#21](https://github.com/jhmscott/HyraxRail/issues/21).

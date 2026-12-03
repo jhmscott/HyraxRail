@@ -14,7 +14,7 @@ The [[Terminology|AppKit]] framework provides an interface for tracking swipe ev
 
 By default, Qt translates all swipe events into a [`QWheelEvent`](https://doc.qt.io/qt-6/qwheelevent.html). Horizontal swipe events can be detected as they have a delta x value != 0. Furthermore, we can determine that this is coming from a trackpad gesture via the [deviceType](https://doc.qt.io/qt-6/qinputevent.html#deviceType) property, which should be `QInputDevice::DeviceType::TouchPad`.  This device type provides us with the scroll phase, which indicates when a scroll stops, updates and ends. It also natively calculates and provides the momentum via the `Qt::ScrollMomentum` phase.
 
-This met all of the requirements and thus was ultimately chosen as the solution. 
+This met all of the requirements and thus was ultimately chosen as the solution.
 
 A couple considerations:
 

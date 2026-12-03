@@ -39,4 +39,3 @@ A collection of developer tools I've found useful
   * Colour picker for getting a colour hex code
   * Power rename for batch renaming files
   * File locksmith for determing file locks s
-
