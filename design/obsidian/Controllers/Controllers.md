@@ -23,15 +23,16 @@ The following controller models are either implemented, or in the process of bei
 | DCC-EX                                                      | [[DCC-EX\|Ex-Command Station]]<br>(Also just called DCC-EX) | [#4](https://github.com/jhmscott/HyraxRail/issues/4)   |                                                                                            |
 | Digitrax                                                    | PR4                                                                            | [#3](https://github.com/jhmscott/HyraxRail/issues/3)   |                                                                                            |
 | [[Raspberry Pi\|Raspberry Pi]]<sub>1</sub> | _Various_                                                                      | [#21](https://github.com/jhmscott/HyraxRail/issues/21) |                                                                                            |
-<sub>1</sub>Control of Sensors and Actuators is implemented via the Raspberry Pi's [[GPIO]] pins.
 
-These Controllers posses the following Capabilities:
+<sub>1</sub>Control of Sensors and Actuators is implemented via the Raspberry Pi's [[Platforms/Raspberry Pi/GPIO]] pins.
 
-|        | Locomotive | Actuator | Route | Estop | Sensor | Programming Track |
-| ------ | ---------- | -------- | ----- | ----- | ------ | ----------------- |
-| CS1    | *          | *        | *     | *     | *      | <sub>1</sub>      |
-| DCC-Ex | *          | *        | *     | *     | *      | *                 |
-| PR4    | *          |          |       | *     |        | *                 |
-| RPi    |            | *        |       |       | *      |                   |
+These Controllers posses the following [[Capabilities]]:
+
+|        | Locomotive | [[Actuators]] | [[Routes]] | Estop | [[Sensors]] | Programming Track | [[Layout/GPIO\|GPIO]] |
+| ------ | ---------- | ------------- | ---------- | ----- | ----------- | ----------------- | --------------------- |
+| CS1    | *          | *             | *          | *     | *           | <sub>1</sub>      |                       |
+| DCC-Ex | *          | *             | *          | *     | *           | *                 | *                     |
+| PR4    | *          |               |            | *     |             | *                 |                       |
+| RPi    |            | *             |            |       | *           |                   | *                     |
 
 <sub>1</sub> The Märklin CS1 has a programming track, but the version of the ECoS Protocol it uses does not expose it.
