@@ -398,10 +398,10 @@ public:
     /// @return     Created locomotive
     ///
     ///////////////////////////////////////////////////////////////////////////////
-    virtual layout::Locomotive createLocomotive (const std::string& name,
+    virtual layout::Locomotive createLocomotive (const std::string&                     name,
                                                  layout::trackProtocol                  proto,
                                                  uint                                   address,
-                                                 const std::vector<layout::funcInfo>& functions) = 0;
+                                                 const std::vector<layout::funcInfo>&   functions) = 0;
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Get the locomotive meta class instance

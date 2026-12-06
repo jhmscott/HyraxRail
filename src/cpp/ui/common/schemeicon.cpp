@@ -149,6 +149,34 @@ void SchemeDialog::colorSchemeChanged (Qt::ColorScheme scheme)
         }
     }
 
+
+SchemeWindow::SchemeWindow (QWidget* parent) :
+    QMainWindow (parent)
+    {
+    connect (qApp->styleHints (),
+            &QStyleHints::colorSchemeChanged,
+             this,
+            &SchemeWindow::colorSchemeChanged);
+    }
+
+void SchemeWindow::setWindowIcon (const utils::resources::Icon& icon)
+    {
+    QMainWindow::setWindowIcon (icon.toIcon (qApp->
+                                                styleHints ()->
+                                                    colorScheme ()));
+    m_icon = icon;
+    }
+
+void SchemeWindow::colorSchemeChanged (Qt::ColorScheme scheme)
+    {
+    Q_ASSERT (Qt::ColorScheme::Unknown != scheme);
+
+    if (m_icon)
+        {
+        QMainWindow::setWindowIcon (m_icon.toIcon (scheme));
+        }
+    }
+
 SchemeComboBox::SchemeComboBox (QWidget* parent) :
     QComboBox (parent)
     {
@@ -210,5 +238,28 @@ void SchemeComboBox::colorSchemeChanged (Qt::ColorScheme scheme)
         }
     }
 
+SchemeToolbar::SchemeToolbar (QWidget* parent) :
+    QToolBar (parent)
+    {
+    connect (qApp->styleHints (),
+            &QStyleHints::colorSchemeChanged,
+             this,
+            &SchemeToolbar::colorSchemeChanged);
+    }
+
+void SchemeToolbar::colorSchemeChanged (Qt::ColorScheme scheme)
+    {
+    for (QAction* action : actions ())
+        {
+        Q_CHECK_PTR (action);
+
+        QVariant var = action->property (ICON_KEY);
+
+        if (var.isValid () && var.canConvert<utils::resources::Icon> ())
+            {
+            action->setIcon (var.value<utils::resources::Icon> ().toIcon (scheme));
+            }
+        }
+    }
 
 } // namespace ui::common

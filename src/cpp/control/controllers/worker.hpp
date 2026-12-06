@@ -377,7 +377,7 @@ private:
     std::queue<std::unique_ptr<TaskBase>>   m_taskQueue;        ///< Queue of network tasks
     std::unique_ptr<QThread>                m_thread;           ///< Connection thread
     mutable std::mutex                      m_mtx;              ///< Queue lock
-    std::condition_variable                 m_cv;               ///< Enueue signal
+    std::condition_variable                 m_cv;               ///< Enqueue signal
     mutable std::mutex                      m_healthLock;       ///< Protects the connection health status
     std::condition_variable                 m_healthChange;     ///< Signals the health as changed
     std::atomic_bool                        m_continue = true;  ///< Continue flag, set to false to signal shutdown

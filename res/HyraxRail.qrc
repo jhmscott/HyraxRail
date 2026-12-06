@@ -46,6 +46,10 @@
         <file>icons/light/misc/pencil.svg</file>
         <file>icons/light/misc/square-function.svg</file>
         <file>icons/light/misc/refresh-cw.svg</file>
+        <file>icons/light/misc/microchip.svg</file>
+        <file>icons/light/misc/minus.svg</file>
+        <file>icons/light/misc/hand-on.svg</file>
+        <file>icons/light/misc/hand-off.svg</file>
 
         <!--Function Icons - Light-->
         <file>icons/light/functions/engine.svg</file>
@@ -95,6 +99,10 @@
         <file>icons/dark/misc/pencil.svg</file>
         <file>icons/dark/misc/square-function.svg</file>
         <file>icons/dark/misc/refresh-cw.svg</file>
+        <file>icons/dark/misc/microchip.svg</file>
+        <file>icons/dark/misc/minus.svg</file>
+        <file>icons/dark/misc/hand-on.svg</file>
+        <file>icons/dark/misc/hand-off.svg</file>
 
         <!--Function Icons - Dark-->
         <file>icons/dark/functions/engine.svg</file>
@@ -138,6 +146,7 @@
         <file>icons/common/misc/stop.svg</file>
         <file>icons/common/misc/plugs-connected.svg</file>
         <file>icons/common/misc/unplug.svg</file>
+        <file>icons/common/boards/arduino-mega-2560.svg</file>
 
         <!--Translations-->
         <file>translations/HyraxRail_vi_VN.qm</file>

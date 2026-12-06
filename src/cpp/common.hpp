@@ -113,6 +113,7 @@ enum class hAlignment
 template<class T>
 using identityType = std::type_identity_t<T>; ///< Alias for std::type_identity
 #else
+
 /// Pre c++20 implementation of std::type_identity
 template<class T>
 struct _identityType

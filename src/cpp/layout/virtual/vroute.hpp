@@ -21,6 +21,13 @@ class VirtualRouteController :
     public VirtualControllerBase
     {
 public:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Constructor
+    ///
+    /// @param[in]  actuatorController      Controller for the actuators that make
+    ///                                     up the routes we control
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
     explicit VirtualRouteController (ActuatorController& actuatorController) {}
 
     ///////////////////////////////////////////////////////////////////////////////

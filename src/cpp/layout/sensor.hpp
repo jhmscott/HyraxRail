@@ -215,4 +215,11 @@ private:
 
     };
 
+/// Packages a module and a specific port
+struct sensorPort
+    {
+    SensorModule    module; ///< Sensor module
+    uint8_t         port;   ///< Index of the port within the module
+    };
+
 } // namespace layout

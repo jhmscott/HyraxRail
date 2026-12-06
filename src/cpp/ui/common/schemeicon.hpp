@@ -14,10 +14,14 @@
 
 #include <utils/resources.hpp>
 
+#include <QApplication>
 #include <QComboBox>
 #include <QDialog>
+#include <QMainWindow>
+#include <QStyleHints>
 #include <QPushButton>
 #include <QTabWidget>
+#include <QToolBar>
 
 
 namespace ui::common
@@ -194,6 +198,41 @@ private slots:
     };
 
 ///////////////////////////////////////////////////////////////////////////////
+/// Qt Main window with a scheme dependent icon
+///
+///////////////////////////////////////////////////////////////////////////////
+class SchemeWindow : public QMainWindow
+    {
+public:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Constructor
+    ///
+    /// @param[in]  parent      Parent widget
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    explicit SchemeWindow (QWidget* parent);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Set the window icon
+    ///
+    /// @param[in]  icon        Window Icon
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void setWindowIcon (const utils::resources::Icon& icon);
+private:
+    utils::resources::Icon m_icon;  ///< Scheme aware window icon
+
+private slots:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Handle the change to the color scheme
+    ///
+    /// @param[in]  scheme      New color scheme
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void colorSchemeChanged (Qt::ColorScheme scheme);
+    };
+
+///////////////////////////////////////////////////////////////////////////////
 /// Combobox with scheme dependant icons
 ///
 ///////////////////////////////////////////////////////////////////////////////
@@ -253,6 +292,60 @@ public:
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setItemSchemeIcon (int idx, const utils::resources::Icon& icon);
+
+private slots:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Handle the change to the color scheme
+    ///
+    /// @param[in]  scheme      New color scheme
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void colorSchemeChanged (Qt::ColorScheme scheme);
+    };
+
+///////////////////////////////////////////////////////////////////////////////
+/// Toolbar with scheme dependent icons
+///
+///////////////////////////////////////////////////////////////////////////////
+class SchemeToolbar : public QToolBar
+    {
+public:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Constructor
+    ///
+    /// @param[in]  parent      Parent widget
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    explicit SchemeToolbar (QWidget* parent);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Add an action to the toolbar with a scheme dependent icon
+    ///
+    /// @tparam     Args        Additional argument types
+    ///
+    /// @param[in]  icon        Scheme aware icon
+    /// @param[in]  text        Action text
+    /// @param[in]  args        Additional arguments
+    ///
+    /// @return     Created action
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    template<class... Args>
+    QAction* addAction (const utils::resources::Icon& icon,const QString& text, Args&&... args)
+        {
+        QAction* action = QToolBar::addAction (icon.toIcon (qApp->styleHints ()->colorScheme ()),
+                                               text,
+                                               std::forward<Args> (args)...);
+
+        // can't set a specific data() value, so use a dynamic property instead
+        action->setProperty (ICON_KEY, QVariant::fromValue (icon));
+
+        return action;
+        }
+
+private:
+    /// Dynamic property to store the scheme icon
+    static inline const char* const ICON_KEY = "ActionSchemeIconProperty";
 
 private slots:
     ///////////////////////////////////////////////////////////////////////////////
