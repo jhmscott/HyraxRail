@@ -7,6 +7,7 @@ project(HyraxRail
 set(CMAKE_MACOSX_DEPLOYMENT_TARGET 10.15)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_C_STANDARD 11)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 if(APPLE)
     enable_language(OBJCXX)
@@ -29,6 +30,8 @@ find_package(Qt6
     SerialPort
     LinguistTools
     Concurrent
+    OpenGLWidgets
+    SvgWidgets
 )
 
 qt_standard_project_setup()
@@ -87,7 +90,9 @@ set(DEPENDENCIES
     Qt::Gui
     Qt6::Network
     Qt6::SerialPort
-    Qt6::Concurrent)
+    Qt6::Concurrent
+    Qt6::OpenGLWidgets
+    Qt6::SvgWidgets)
 
 if (ANDROID)
     list(APPEND DEPENDENCIES android log)
