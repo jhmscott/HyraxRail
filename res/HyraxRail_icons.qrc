@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <!--Common Icons-->
+        <file>icons/common/misc/circle-play.svg</file>
+        <file>icons/common/misc/prohibit-inset.svg</file>
+        <file>icons/common/misc/trash.svg</file>
+        <file>icons/common/misc/cell-signal-full.svg</file>
+        <file>icons/common/misc/cell-signal-high.svg</file>
+        <file>icons/common/misc/cell-signal-low.svg</file>
+        <file>icons/common/misc/cell-signal-medium.svg</file>
+        <file>icons/common/misc/cell-signal-x.svg</file>
+        <file>icons/common/misc/cell-signal-grey.svg</file>
+        <file>icons/common/misc/stop.svg</file>
+        <file>icons/common/misc/plugs-connected.svg</file>
+        <file>icons/common/misc/unplug.svg</file>
+        <file>icons/common/boards/arduino-mega-2560.svg</file>
+    </qresource>
+</RCC>

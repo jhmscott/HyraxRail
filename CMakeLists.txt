@@ -75,7 +75,13 @@ add_custom_target(ALL DEPENDS
 
 # Build resource files
 
-qt_add_resources(SOURCES res/HyraxRail.qrc)
+qt_add_resources(SOURCES
+    res/HyraxRail.qrc
+    res/HyraxRail_fonts.qrc
+    res/HyraxRail_icons.qrc
+    res/HyraxRail_icons_light.qrc
+    res/HyraxRail_icons_dark.qrc
+    res/HyraxRail_text.qrc)
 
 if(APPLE)
     # Add Mac App icon

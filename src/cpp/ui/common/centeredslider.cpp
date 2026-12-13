@@ -72,7 +72,7 @@ public:
                 // Already centered on android
                 // Make it larger to be easier to use on touch screens
                 rect.adjust (-20, -5, 20, 5);
-#else
+#elif !defined (NON_DROID_LINUX)
                 QRect   grooveRect = subControlRect (cc,
                                                      opt,
                                                      QStyle::SC_SliderGroove,
@@ -87,7 +87,7 @@ public:
             case QStyle::SC_SliderGroove:
                 {
                 // Already centered on android
-#ifdef Q_OS_ANDROID
+#ifdef Q_OS_LINUX
                 rect.adjust (10, 5, -10, -5);
 #else
                 int centerNudge = widgetRect.center ().x () - rect.center ().x ();
@@ -95,6 +95,11 @@ public:
                 rect.moveLeft (centerNudge);
                 rect.adjust (0, 5, 0, -5);
 #endif
+                break;
+                }
+
+            case SubControl::SC_SliderTickmarks:
+                {
                 break;
                 }
             default:

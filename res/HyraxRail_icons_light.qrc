@@ -1,0 +1,108 @@
+<RCC>
+    <qresource prefix="/">
+
+
+        <!--Misc Icons - Dark -->
+        <file>icons/dark/misc/gear.svg</file>
+        <file>icons/dark/misc/path.svg</file>
+        <file>icons/dark/misc/split.svg</file>
+        <file>icons/dark/misc/train.svg</file>
+        <file>icons/dark/misc/train-track.svg</file>
+        <file>icons/dark/misc/plus.svg</file>
+        <file>icons/dark/misc/dot.svg</file>
+        <file>icons/dark/misc/empty-dot.svg</file>
+        <file>icons/dark/misc/arrow-left.svg</file>
+        <file>icons/dark/misc/binary.svg</file>
+        <file>icons/dark/misc/question.svg</file>
+        <file>icons/dark/misc/clipboard-copy.svg</file>
+        <file>icons/dark/misc/key.svg</file>
+        <file>icons/dark/misc/clock.svg</file>
+        <file>icons/dark/misc/pencil.svg</file>
+        <file>icons/dark/misc/square-function.svg</file>
+        <file>icons/dark/misc/refresh-cw.svg</file>
+        <file>icons/dark/misc/microchip.svg</file>
+        <file>icons/dark/misc/minus.svg</file>
+        <file>icons/dark/misc/hand-on.svg</file>
+        <file>icons/dark/misc/hand-off.svg</file>
+
+        <!--Function Icons - Dark-->
+        <file>icons/dark/functions/engine.svg</file>
+        <file>icons/dark/functions/headlights.svg</file>
+        <file>icons/dark/functions/lightbulb.svg</file>
+        <file>icons/dark/functions/megaphone.svg</file>
+        <file>icons/dark/functions/plugs-connected.svg</file>
+        <file>icons/dark/functions/radical.svg</file>
+        <file>icons/dark/functions/snail.svg</file>
+        <file>icons/dark/functions/speaker-high.svg</file>
+        <file>icons/dark/functions/tire.svg</file>
+        <file>icons/dark/functions/chart-line-up.svg</file>
+
+        <!--Actuator Icons - Dark-->
+        <file>icons/dark/switches/left-track-on.svg</file>
+        <file>icons/dark/switches/left-track-off.svg</file>
+        <file>icons/dark/switches/right-track-on.svg</file>
+        <file>icons/dark/switches/right-track-off.svg</file>
+        <file>icons/dark/switches/lightbulb-on.svg</file>
+        <file>icons/dark/switches/lightbulb-off.svg</file>
+        <file>icons/dark/switches/mast-light-off.svg</file>
+        <file>icons/dark/switches/mast-light-on.svg</file>
+        <file>icons/dark/switches/streetlight-off.svg</file>
+        <file>icons/dark/switches/streetlight-on.svg</file>
+
+        <!--Train Icons - Dark-->
+        <file>icons/dark/trains/dcc.svg</file>
+        <file>icons/dark/trains/mfx.svg</file>
+
+        <!--Misc Icons - Light -->
+        <file>icons/light/misc/gear.svg</file>
+        <file>icons/light/misc/path.svg</file>
+        <file>icons/light/misc/split.svg</file>
+        <file>icons/light/misc/train.svg</file>
+        <file>icons/light/misc/train-track.svg</file>
+        <file>icons/light/misc/plus.svg</file>
+        <file>icons/light/misc/dot.svg</file>
+        <file>icons/light/misc/empty-dot.svg</file>
+        <file>icons/light/misc/arrow-left.svg</file>
+        <file>icons/light/misc/binary.svg</file>
+        <file>icons/light/misc/question.svg</file>
+        <file>icons/light/misc/clipboard-copy.svg</file>
+        <file>icons/light/misc/key.svg</file>
+        <file>icons/light/misc/clock.svg</file>
+        <file>icons/light/misc/pencil.svg</file>
+        <file>icons/light/misc/square-function.svg</file>
+        <file>icons/light/misc/refresh-cw.svg</file>
+        <file>icons/light/misc/microchip.svg</file>
+        <file>icons/light/misc/minus.svg</file>
+        <file>icons/light/misc/hand-on.svg</file>
+        <file>icons/light/misc/hand-off.svg</file>
+
+        <!--Function Icons - Light-->
+        <file>icons/light/functions/engine.svg</file>
+        <file>icons/light/functions/headlights.svg</file>
+        <file>icons/light/functions/lightbulb.svg</file>
+        <file>icons/light/functions/megaphone.svg</file>
+        <file>icons/light/functions/plugs-connected.svg</file>
+        <file>icons/light/functions/radical.svg</file>
+        <file>icons/light/functions/snail.svg</file>
+        <file>icons/light/functions/speaker-high.svg</file>
+        <file>icons/light/functions/tire.svg</file>
+        <file>icons/light/functions/chart-line-up.svg</file>
+
+        <!--Actuator Icons - Light-->
+        <file>icons/light/switches/left-track-on.svg</file>
+        <file>icons/light/switches/left-track-off.svg</file>
+        <file>icons/light/switches/right-track-on.svg</file>
+        <file>icons/light/switches/right-track-off.svg</file>
+        <file>icons/light/switches/lightbulb-on.svg</file>
+        <file>icons/light/switches/lightbulb-off.svg</file>
+        <file>icons/light/switches/mast-light-off.svg</file>
+        <file>icons/light/switches/mast-light-on.svg</file>
+        <file>icons/light/switches/streetlight-off.svg</file>
+        <file>icons/light/switches/streetlight-on.svg</file>
+
+        <!--Train Icons - Light-->
+        <file>icons/light/trains/dcc.svg</file>
+        <file>icons/light/trains/mfx.svg</file>
+        <file>icons/light/trains/mm.svg</file>
+    </qresource>
+</RCC>
