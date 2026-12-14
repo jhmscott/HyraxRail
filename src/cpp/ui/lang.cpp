@@ -7,9 +7,12 @@
  * @copyright   Copyright (c) 2026 Justin Scott
  */
 
+#include <common.hpp>
+
 #include <ui/lang.hpp>
 
 #include <utils/log.hpp>
+#include <utils/algorithm.hpp>
 
 #include <QApplication>
 #include <QLibraryInfo>
@@ -29,6 +32,10 @@
 #include <QJniObject>
 #endif // Q_OS_ANDROID
 
+#ifdef NON_DROID_LINUX
+#include <ui/lang_linux.hpp>
+#endif // NON_DROID_LINUX
+
 
 namespace ui::lang
 {
@@ -38,6 +45,15 @@ Translator& Translator::instance ()
     static Translator globalInstance;
 
     return globalInstance;
+    }
+
+Translator::Translator ()
+    {
+#ifdef NON_DROID_LINUX
+    QObject::connect (&lang_linux::SystemLanguage::instance (),
+                      &lang_linux::SystemLanguage::localeChanged,
+                      utils::algorithm::bindMemFn (&Translator::setLocale, *this));
+#endif
     }
 
 void Translator::setLocale (const QLocale& locale)
@@ -138,6 +154,10 @@ QLocale system ()
 
     locale = QLocale{ localeStr };
 #endif // Q_OS_ANDROID
+
+#ifdef NON_DROID_LINUX
+    locale = lang_linux::SystemLanguage::instance ().locale ();
+#endif // NON_DROID_LINUX
 
     return locale;
     }
