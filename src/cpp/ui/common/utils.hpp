@@ -207,7 +207,7 @@ inline void makeFrameless (QWidget& wdgt)
 ///////////////////////////////////////////////////////////////////////////////
 inline void removeWidgetFromLayout (QLayout& layout, uint nn)
     {
-    ASSERT_ARRAY_INDEX (nn, layout.count ());
+    ASSERT_ARRAY_INDEX (nn, static_cast<uint> (layout.count ()));
 
     QLayoutItem* item = layout.takeAt (nn);
 

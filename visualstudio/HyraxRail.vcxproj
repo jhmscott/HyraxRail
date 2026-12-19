@@ -40,21 +40,21 @@
   </ImportGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;serialport</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;serialport;svgwidgets</QtModules>
     <QtBuildConfig>debug</QtBuildConfig>
     <QtLinkNatvisFile>true</QtLinkNatvisFile>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;serialport</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;serialport;svgwidgets</QtModules>
     <QtBuildConfig>debug</QtBuildConfig>
     <QtLinkNatvisFile>true</QtLinkNatvisFile>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;serialport</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;serialport;svgwidgets</QtModules>
     <QtBuildConfig>release</QtBuildConfig>
     <QtDeploy>true</QtDeploy>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
@@ -223,6 +223,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="..\src\cpp\layout\actuator.cpp" />
+    <ClCompile Include="..\src\cpp\layout\gpio.cpp" />
     <ClCompile Include="..\src\cpp\layout\locomotive.cpp" />
     <ClCompile Include="..\src\cpp\layout\route.cpp" />
     <ClCompile Include="..\src\cpp\layout\sensor.cpp" />
@@ -274,6 +275,7 @@
     <ClCompile Include="..\src\cpp\ui\common\tiereddropdown.cpp" />
     <ClCompile Include="..\src\cpp\ui\common\toggleswitch.cpp" />
     <ClCompile Include="..\src\cpp\ui\common\touchslider.cpp" />
+    <ClCompile Include="..\src\cpp\ui\common\zoomview.cpp" />
     <ClCompile Include="..\src\cpp\ui\config\cominfo.cpp" />
     <ClCompile Include="..\src\cpp\ui\config\credits.cpp" />
     <ClCompile Include="..\src\cpp\ui\config\helpgroup.cpp" />
@@ -284,7 +286,13 @@
     <ClCompile Include="..\src\cpp\ui\config\notifygroup.cpp" />
     <ClCompile Include="..\src\cpp\ui\controllerinfo.cpp" />
     <ClCompile Include="..\src\cpp\ui\dismiss.cpp" />
+    <ClCompile Include="..\src\cpp\ui\dockmenu.cpp" />
+    <ClCompile Include="..\src\cpp\ui\gpio\boardview.cpp" />
+    <ClCompile Include="..\src\cpp\ui\gpio\dialog.cpp" />
+    <ClCompile Include="..\src\cpp\ui\gpio\pininfo.cpp" />
+    <ClCompile Include="..\src\cpp\ui\gpio\pinlabel.cpp" />
     <ClCompile Include="..\src\cpp\ui\lang.cpp" />
+    <ClCompile Include="..\src\cpp\ui\mainmenu.cpp" />
     <ClCompile Include="..\src\cpp\ui\mainwidget.cpp" />
     <ClCompile Include="..\src\cpp\ui\mainwindow.cpp" />
     <ClCompile Include="..\src\cpp\ui\routes\editroute.cpp">
@@ -298,6 +306,7 @@
     <ClCompile Include="..\src\cpp\ui\routes\includebutton.cpp" />
     <ClCompile Include="..\src\cpp\ui\routes\routebutton.cpp" />
     <ClCompile Include="..\src\cpp\ui\routes\routedelegate.cpp" />
+    <ClCompile Include="..\src\cpp\ui\sensors\editsensor.cpp" />
     <ClCompile Include="..\src\cpp\ui\sensors\managestate.cpp" />
     <ClCompile Include="..\src\cpp\ui\sensors\sensorbar.cpp" />
     <ClCompile Include="..\src\cpp\ui\sensors\sensordelegate.cpp" />
@@ -323,8 +332,19 @@
     <ClInclude Include="..\res\version.h" />
     <ClInclude Include="..\src\cpp\control\controllers\meta.hpp" />
     <ClInclude Include="..\src\cpp\control\controllers\utils.hpp" />
-    <ClInclude Include="..\src\cpp\layout\estop.hpp" />
+    <QtMoc Include="..\src\cpp\layout\estop.hpp" />
     <QtMoc Include="..\src\cpp\ui\clock\sensor.hpp" />
+    <QtMoc Include="..\src\cpp\ui\gpio\pinlabel.hpp" />
+    <QtMoc Include="..\src\cpp\ui\dockmenu.hpp" />
+    <ClInclude Include="..\src\cpp\layout\gpio.hpp" />
+    <ClInclude Include="..\src\cpp\ui\common\zoomview.hpp" />
+    <QtMoc Include="..\src\cpp\ui\gpio\boardview.hpp" />
+    <QtMoc Include="..\src\cpp\ui\gpio\dialog.hpp" />
+    <ClInclude Include="..\src\cpp\ui\gpio\pininfo.hpp" />
+    <ClInclude Include="..\src\cpp\ui\gpio\utils.hpp" />
+    <QtMoc Include="..\src\cpp\ui\sensors\editsensor.hpp" />
+    <QtMoc Include="..\src\cpp\ui\mainmenu.hpp" />
+    <ClInclude Include="..\src\cpp\utils\polymorphic.hpp" />
     <ClInclude Include="..\src\cpp\utils\velocity.hpp" />
     <QtMoc Include="..\src\cpp\layout\sensor.hpp" />
     <ClInclude Include="..\src\cpp\layout\utils.hpp" />
@@ -455,6 +475,11 @@
   </ItemGroup>
   <ItemGroup>
     <QtRcc Include="..\res\HyraxRail.qrc" />
+    <QtRcc Include="..\res\HyraxRail_fonts.qrc" />
+    <QtRcc Include="..\res\HyraxRail_icons.qrc" />
+    <QtRcc Include="..\res\HyraxRail_icons_dark.qrc" />
+    <QtRcc Include="..\res\HyraxRail_icons_light.qrc" />
+    <QtRcc Include="..\res\HyraxRail_text.qrc" />
   </ItemGroup>
   <ItemGroup>
     <Font Include="..\res\fonts\DSEG14-Classic\DSEG14Classic-Bold.ttf" />

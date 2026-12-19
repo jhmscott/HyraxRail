@@ -258,15 +258,15 @@ void SwipeView::wheelEvent (QWheelEvent* event)
             {
             case Qt::ScrollBegin:
                 {
-                if (m_swipeInProgress)
-                    {
-                    // This is to accommodate the weird behaviour of QTest::wheelEvent()
-                    [[fallthrough]];
-                    }
-                else
+                if (not m_swipeInProgress)
                     {
                     beginTouchpadSwipe (delta);
                     break;
+                    }
+                else
+                    {
+                    // This is to accommodate the weird behaviour of QTest::wheelEvent()
+                    [[fallthrough]];
                     }
                 }
             case Qt::ScrollMomentum:

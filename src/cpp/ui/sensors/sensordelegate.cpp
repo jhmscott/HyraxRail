@@ -17,7 +17,7 @@ namespace ui::sensors
 common::LayoutButton* SensorDelegate::openCreate (control::ControllerBase&  controller,
                                                   QWidget*                  parent)
     {
-    common::LayoutButton*   btn;
+    common::LayoutButton*   btn = NULL;
     EditSensorDialog        dlg{ controller, parent };
 
     if (QDialog::Accepted == dlg.exec ())

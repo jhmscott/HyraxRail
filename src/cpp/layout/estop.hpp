@@ -21,7 +21,6 @@ class EmergencyStopController : public QObject
     {
     Q_OBJECT
 public:
-
     ///////////////////////////////////////////////////////////////////////////////
     /// Trigger or leave an emergency stop state. This typically stops all locomotives
     /// by cutting track power

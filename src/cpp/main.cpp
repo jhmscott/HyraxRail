@@ -80,6 +80,7 @@ int main (int argc, char *argv[])
     ui::MainWindow window{ *controllers };
 
     window.show ();
+
     splash.finish (&window);
 
     rc = app.exec ();

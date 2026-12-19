@@ -59,6 +59,10 @@ MainWindow::MainWindow (control::ControllerManager& controllers, QWidget *parent
     setTitle ();
     setAttribute (Qt::WA_SetLocale);
 
+#ifdef Q_OS_ANDROID
+    setWindowFlag (Qt::ExpandedClientAreaHint);
+#endif // Q_OS_ANDROID
+
     setCentralWidget (mainWidget = new ui::MainWidget{ controllers, this });
     setSizePolicy (QSizePolicy::Minimum, QSizePolicy::Minimum);
 
@@ -89,9 +93,9 @@ MainWindow::MainWindow (control::ControllerManager& controllers, QWidget *parent
         {
         // Setup the shortcuts usually handled by the menu
 
-        new QShortcut{ QKeySequence::HelpContents,
+        new QShortcut{ QKeySequence::Refresh,
                        this,        // parent
-                      &controllers, // reciever
+                      &controllers, // receiver
                       &control::ControllerManager::refreshAll };
         }
 

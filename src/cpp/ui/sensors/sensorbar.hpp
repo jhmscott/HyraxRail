@@ -9,6 +9,8 @@
 
 #pragma once
 
+#include <control/controllers/base.hpp>
+
 #include <layout/sensor.hpp>
 
 #include <ui/common/layout/button.hpp>

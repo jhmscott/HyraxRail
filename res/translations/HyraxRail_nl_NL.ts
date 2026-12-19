@@ -24,57 +24,57 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="473"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="480"/>
         <source>Port %1 of %2 becomes occupied</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="474"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="481"/>
         <source>Port %1 of %2 becomes unoccupied</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="475"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="482"/>
         <source>Port %1 of %2 changes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="545"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="554"/>
         <source>Timer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="546"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="555"/>
         <source>Daily Alarm</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="547"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="556"/>
         <source>Weekly Alarm</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="548"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="557"/>
         <source>Monthly Alarm</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="549"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="558"/>
         <source>Track Sensor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="566"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="577"/>
         <source>Rising Edge</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="567"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="578"/>
         <source>Falling Edge</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/condition.hpp" line="568"/>
+        <location filename="../../src/cpp/control/automation/condition.hpp" line="579"/>
         <source>Any Change</source>
         <translation type="unfinished"></translation>
     </message>
@@ -114,17 +114,17 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/item.hpp" line="355"/>
+        <location filename="../../src/cpp/control/automation/item.hpp" line="356"/>
         <source>Set</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/item.hpp" line="356"/>
+        <location filename="../../src/cpp/control/automation/item.hpp" line="357"/>
         <source>Unset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/item.hpp" line="357"/>
+        <location filename="../../src/cpp/control/automation/item.hpp" line="358"/>
         <source>Toggle</source>
         <translation type="unfinished"></translation>
     </message>
@@ -179,13 +179,43 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/lang.cpp" line="97"/>
+        <location filename="../../src/cpp/ui/lang.cpp" line="113"/>
         <source>Hyrax Rail</source>
         <translation type="unfinished">Klipdas Spoorwegen</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/control/automation/manager.cpp" line="91"/>
+        <location filename="../../src/cpp/control/automation/manager.cpp" line="93"/>
         <source>The following automations will also be deleted:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="21"/>
+        <source>Digital Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="22"/>
+        <source>Digital Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="23"/>
+        <source>Digital Input/Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="25"/>
+        <source>Analog Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="26"/>
+        <source>Analog Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/layout/gpio.cpp" line="113"/>
+        <source>Capabilities:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -211,57 +241,159 @@
 <context>
     <name>ui::ControllerInfo</name>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="175"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="190"/>
         <source>Model : %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="233"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="250"/>
         <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="234"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="251"/>
         <source>Refresh</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="238"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="255"/>
         <source>Delete</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="246"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="263"/>
         <source>Go</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="246"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="263"/>
         <source>Emergency Stop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="271"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="290"/>
         <source>Disconnected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="279"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="298"/>
         <source>Connected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="283"/>
+        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="302"/>
         <source>Ping %1 ms</source>
         <translation type="unfinished"></translation>
     </message>
+</context>
+<context>
+    <name>ui::DockMenu</name>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="320"/>
-        <source>Are you sure you want to delete %1 ?</source>
+        <location filename="../../src/cpp/ui/dockmenu.cpp" line="59"/>
+        <source>Refresh Controllers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/controllerinfo.cpp" line="324"/>
+        <location filename="../../src/cpp/ui/dockmenu.cpp" line="60"/>
+        <source>Fast Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ui::MainMenu</name>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="127"/>
+        <source>Controllers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="128"/>
+        <source>Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="129"/>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="136"/>
+        <source>Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="132"/>
+        <source>Fast Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="133"/>
+        <source>Add Automation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="137"/>
+        <source>About</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="138"/>
+        <source>About Qt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="139"/>
+        <source>License Info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="141"/>
+        <source>Close</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="158"/>
+        <source>New Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="162"/>
+        <source>Refresh All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="169"/>
+        <source>New Locomotive</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="170"/>
+        <source>New Actuator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="171"/>
+        <source>New Route</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="173"/>
+        <source>New Sensor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="195"/>
+        <source>Refresh Components</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="201"/>
+        <source>Emergency Stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="208"/>
+        <source>Edit Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/mainmenu.cpp" line="212"/>
         <source>Delete Controller</source>
         <translation type="unfinished"></translation>
     </message>
@@ -269,32 +401,32 @@
 <context>
     <name>ui::MainWidget</name>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="153"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="167"/>
         <source>Trains</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="154"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="168"/>
         <source>Actuators</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="155"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="169"/>
         <source>Sensors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="156"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="170"/>
         <source>Routes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="157"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="171"/>
         <source>Fast Clock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwidget.cpp" line="158"/>
+        <location filename="../../src/cpp/ui/mainwidget.cpp" line="172"/>
         <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
@@ -306,33 +438,33 @@
         <translation type="vanished">Klipdas Spoorwegen</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="232"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="280"/>
         <source>Shutdown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="233"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="281"/>
         <source>The Fast Clock is still running.
 Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="236"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="284"/>
         <source>Run</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="237"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="285"/>
         <source>Pause</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="238"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="286"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="240"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="288"/>
         <source>Always do this on shutdown</source>
         <translation type="unfinished"></translation>
     </message>
@@ -437,7 +569,7 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::clock::ClockPanel</name>
     <message>
-        <location filename="../../src/cpp/ui/clock/clockpanel.cpp" line="60"/>
+        <location filename="../../src/cpp/ui/clock/clockpanel.cpp" line="61"/>
         <source>Clock Settings</source>
         <translation type="unfinished"></translation>
     </message>
@@ -446,58 +578,58 @@ Would you like to pause it or keep it running?</source>
     <name>ui::clock::ConfigForm</name>
     <message>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="31"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="108"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="118"/>
         <source>Analog</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="32"/>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="37"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="109"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="113"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="119"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="123"/>
         <source>Basic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="33"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="110"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="120"/>
         <source>Sub</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="34"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="111"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="121"/>
         <source>Snowbank</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../src/cpp/ui/clock/config.cpp" line="36"/>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="112"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="122"/>
         <source>Digital</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="102"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="112"/>
         <source>Running</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="103"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="113"/>
         <source>Ratio</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="104"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="114"/>
         <source>Date</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="105"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="115"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/config.cpp" line="106"/>
+        <location filename="../../src/cpp/ui/clock/config.cpp" line="116"/>
         <source>Style</source>
         <translation type="unfinished"></translation>
     </message>
@@ -505,52 +637,52 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::clock::EditAutoDialog</name>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="292"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="294"/>
         <source>Actuators</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="293"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="295"/>
         <source>Routes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="258"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="260"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="259"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="261"/>
         <source>Item</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="260"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="262"/>
         <source>Action</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="261"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="263"/>
         <source>Condition</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="262"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="264"/>
         <source>Do Once</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="263"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="265"/>
         <source>Enabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="285"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="287"/>
         <source>Edit Automation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="289"/>
+        <location filename="../../src/cpp/ui/clock/editauto.cpp" line="291"/>
         <source>Add Automation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -558,12 +690,12 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::clock::MonthlyAlarmConditionForm</name>
     <message>
-        <location filename="../../src/cpp/ui/clock/monthly.cpp" line="62"/>
+        <location filename="../../src/cpp/ui/clock/monthly.cpp" line="61"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/clock/monthly.cpp" line="63"/>
+        <location filename="../../src/cpp/ui/clock/monthly.cpp" line="62"/>
         <source>Day</source>
         <translation type="unfinished"></translation>
     </message>
@@ -628,17 +760,17 @@ Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="226"/>
+        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="229"/>
         <source>Paste</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="231"/>
+        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="234"/>
         <source>Copy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="236"/>
+        <location filename="../../src/cpp/ui/common/ipfield.cpp" line="239"/>
         <source>Cut</source>
         <translation type="unfinished"></translation>
     </message>
@@ -690,12 +822,12 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::config::ControllerGroup</name>
     <message>
-        <location filename="../../src/cpp/ui/config/controllergroup.cpp" line="97"/>
+        <location filename="../../src/cpp/ui/config/controllergroup.cpp" line="90"/>
         <source>New Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/controllergroup.cpp" line="98"/>
+        <location filename="../../src/cpp/ui/config/controllergroup.cpp" line="91"/>
         <source>Controllers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -731,72 +863,82 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::config::Dialog</name>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="234"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="238"/>
+        <source>Are you sure you want to delete %1 ?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="242"/>
+        <source>Delete Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="292"/>
         <source>Enter a controller name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="246"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="304"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="247"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="305"/>
         <source>Controller Model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="248"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="306"/>
         <source>Protocol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="249"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="307"/>
         <source>Transport Protocol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="253"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="311"/>
         <source>Edit Controller Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="257"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="315"/>
         <source>Add Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="267"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="325"/>
         <source>Locomotive Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="268"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="326"/>
         <source>Actuator Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="269"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="327"/>
         <source>Route Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="270"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="328"/>
         <source>Emergency Stop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="271"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="329"/>
         <source>Track Sensor Controller</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="294"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="352"/>
         <source>Hardware Capabilities:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/dialog.cpp" line="299"/>
+        <location filename="../../src/cpp/ui/config/dialog.cpp" line="357"/>
         <source>Software Capabilities:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -907,6 +1049,37 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
+    <name>ui::gpio::BoardDialog</name>
+    <message>
+        <location filename="../../src/cpp/ui/gpio/dialog.cpp" line="290"/>
+        <source>Board Viewer</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ui::gpio::BoardView</name>
+    <message>
+        <location filename="../../src/cpp/ui/gpio/boardview.cpp" line="96"/>
+        <source>Actuator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/gpio/boardview.cpp" line="97"/>
+        <source>Sensor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/gpio/boardview.cpp" line="98"/>
+        <source>Reserved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/gpio/boardview.cpp" line="99"/>
+        <source>Unused</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ui::routes::EditRouteDialog</name>
     <message>
         <location filename="../../src/cpp/ui/routes/editroute.cpp" line="126"/>
@@ -938,9 +1111,32 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
+    <name>ui::sensors::EditSensorDialog</name>
+    <message>
+        <location filename="../../src/cpp/ui/sensors/editsensor.cpp" line="64"/>
+        <source>Edit Sensor Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/sensors/editsensor.cpp" line="64"/>
+        <source>Add Sensor Module</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/sensors/editsensor.cpp" line="66"/>
+        <source>Number of Ports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/cpp/ui/sensors/editsensor.cpp" line="67"/>
+        <source>Module Position</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>ui::sensors::SensorBar</name>
     <message>
-        <location filename="../../src/cpp/ui/sensors/sensorbar.hpp" line="47"/>
+        <location filename="../../src/cpp/ui/sensors/sensorbar.hpp" line="61"/>
         <source>Delete Sensor Module</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1016,27 +1212,27 @@ Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="340"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="342"/>
         <source>Lights</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="345"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="347"/>
         <source>Sounds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="350"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="352"/>
         <source>Miscellaneous</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="497"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="503"/>
         <source>Delete Function</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="481"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="487"/>
         <source>Would you like to delete %1?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1049,12 +1245,12 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::trains::LocoControlPanel</name>
     <message>
-        <location filename="../../src/cpp/ui/trains/lococontrolpanel.cpp" line="369"/>
+        <location filename="../../src/cpp/ui/trains/lococontrolpanel.cpp" line="376"/>
         <source>Would you like to delete locomotive &quot;%1&quot;?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/lococontrolpanel.cpp" line="381"/>
+        <location filename="../../src/cpp/ui/trains/lococontrolpanel.cpp" line="388"/>
         <source>Delete Locomotive</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1087,137 +1283,137 @@ Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="174"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="176"/>
         <source>Monday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="175"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="177"/>
         <source>Tuesday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="176"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="178"/>
         <source>Wednesday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="177"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="179"/>
         <source>Thursday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="178"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="180"/>
         <source>Friday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="179"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="181"/>
         <source>Saturday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="180"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="182"/>
         <source>Sunday</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="204"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="208"/>
         <source>Mon</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="205"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="209"/>
         <source>Tue</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="206"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="210"/>
         <source>Wed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="207"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="211"/>
         <source>Thu</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="208"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="212"/>
         <source>Fri</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="209"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="213"/>
         <source>Sat</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="210"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="214"/>
         <source>Sun</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="234"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="240"/>
         <source>Jan</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="235"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="241"/>
         <source>Feb</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="236"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="242"/>
         <source>Mar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="237"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="243"/>
         <source>Apr</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="238"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="244"/>
         <source>May</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="239"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="245"/>
         <source>Jun</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="240"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="246"/>
         <source>Jul</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="241"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="247"/>
         <source>Aug</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="242"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="248"/>
         <source>Sep</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="243"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="249"/>
         <source>Oct</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="244"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="250"/>
         <source>Nov</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="245"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="251"/>
         <source>Dec</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="267"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="275"/>
         <source>%n nanosecond(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1225,7 +1421,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="268"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="276"/>
         <source>%n microsecond(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1233,7 +1429,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="269"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="277"/>
         <source>%n millisecond(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1241,7 +1437,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="270"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="278"/>
         <source>%n second(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1249,7 +1445,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="271"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="279"/>
         <source>%n minute(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1257,7 +1453,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="272"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="280"/>
         <source>%n hour(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1265,7 +1461,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="273"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="281"/>
         <source>%n day(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1273,7 +1469,7 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/cpp/utils/time.hpp" line="274"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="282"/>
         <source>%n week(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -1281,42 +1477,42 @@ Would you like to pause it or keep it running?</source>
         </translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="295"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="305"/>
         <source>ns</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="296"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="306"/>
         <source>μs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="297"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="307"/>
         <source>ms</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="298"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="308"/>
         <source>s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="299"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="309"/>
         <source>min</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="300"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="310"/>
         <source>hrs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="301"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="311"/>
         <source>days</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/utils/time.hpp" line="302"/>
+        <location filename="../../src/cpp/utils/time.hpp" line="312"/>
         <source>wks</source>
         <translation type="unfinished"></translation>
     </message>

@@ -172,6 +172,12 @@
     <Filter Include="Source Files\ui\common\layout">
       <UniqueIdentifier>{de72aa9b-4c1a-4bfe-8281-f315407fdc31}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\ui\gpio">
+      <UniqueIdentifier>{dd8af7d4-7a0c-4efe-a1b4-7088f18ed40a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ui\gpio">
+      <UniqueIdentifier>{47d8dc7f-5a54-4de6-9d94-d49712191777}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\cpp\stdafx.h">
@@ -294,9 +300,6 @@
     <ClInclude Include="..\src\cpp\names.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\src\cpp\layout\estop.hpp">
-      <Filter>Header Files\layout</Filter>
-    </ClInclude>
     <ClInclude Include="..\src\cpp\layout\virtual\vestop.hpp">
       <Filter>Header Files\layout\virtual</Filter>
     </ClInclude>
@@ -332,6 +335,21 @@
     </ClInclude>
     <ClInclude Include="..\src\cpp\utils\velocity.hpp">
       <Filter>Header Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\cpp\ui\gpio\utils.hpp">
+      <Filter>Header Files\ui\gpio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\cpp\ui\gpio\pininfo.hpp">
+      <Filter>Header Files\ui\gpio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\cpp\utils\polymorphic.hpp">
+      <Filter>Header Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\cpp\layout\gpio.hpp">
+      <Filter>Header Files\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\cpp\ui\common\zoomview.hpp">
+      <Filter>Header Files\ui\common</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -623,6 +641,33 @@
     <ClCompile Include="..\src\cpp\ui\clock\sensor.cpp">
       <Filter>Source Files\ui\clock</Filter>
     </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\gpio\pinlabel.cpp">
+      <Filter>Source Files\ui\gpio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\gpio\pininfo.cpp">
+      <Filter>Source Files\ui\gpio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\gpio\boardview.cpp">
+      <Filter>Source Files\ui\gpio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\gpio\dialog.cpp">
+      <Filter>Source Files\ui\gpio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\sensors\editsensor.cpp">
+      <Filter>Source Files\ui\sensors</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\dockmenu.cpp">
+      <Filter>Source Files\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\mainmenu.cpp">
+      <Filter>Source Files\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\layout\gpio.cpp">
+      <Filter>Source Files\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\cpp\ui\common\zoomview.cpp">
+      <Filter>Source Files\ui\common</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\cpp\control\protocols\base.hpp">
@@ -846,9 +891,45 @@
     <QtMoc Include="..\src\cpp\ui\sensors\sensorbar.hpp">
       <Filter>Header Files\ui\sensors</Filter>
     </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\gpio\pinlabel.hpp">
+      <Filter>Header Files\ui\gpio</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\sensors\editsensor.hpp">
+      <Filter>Header Files\ui\sensors</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\dockmenu.hpp">
+      <Filter>Header Files\ui</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\mainmenu.hpp">
+      <Filter>Header Files\ui</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\layout\estop.hpp">
+      <Filter>Header Files\layout</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\gpio\boardview.hpp">
+      <Filter>Header Files\ui\gpio</Filter>
+    </QtMoc>
+    <QtMoc Include="..\src\cpp\ui\gpio\dialog.hpp">
+      <Filter>Header Files\ui\gpio</Filter>
+    </QtMoc>
   </ItemGroup>
   <ItemGroup>
     <QtRcc Include="..\res\HyraxRail.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="..\res\HyraxRail_fonts.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="..\res\HyraxRail_icons.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="..\res\HyraxRail_icons_dark.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="..\res\HyraxRail_icons_light.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="..\res\HyraxRail_text.qrc">
       <Filter>Resource Files</Filter>
     </QtRcc>
   </ItemGroup>
