@@ -59,7 +59,7 @@ static void populateItems (control::AutomationManager&  manager,
 
     ports.resize (NUM_PORTS);
 
-    layout::SensorModule sensor{ &controller, ports, "Module", ID };
+    layout::SensorModule sensor{ &controller, ports, "Module", 0, ID };
 
     manager.emplace ().setItem (new control::AutomationItem{ route });
     manager.emplace ().setItem (new control::AutomationItem{ route });
@@ -361,7 +361,7 @@ private slots:
         QSignalSpy                              spy{ &manager,
                                                      &control::AutomationManager::taskDestroyed };
 
-        layout::SensorModule sensor{ &controller, { true }, "", 1 };
+        layout::SensorModule sensor{ &controller, { true }, "", 0, 1 };
 
         manager.emplace ().setCondition (
             new control::AutomationSensor{ sensor,
@@ -540,7 +540,7 @@ private slots:
 
         populateItems (manager, controller);
 
-        layout::SensorModule sensor{ &controller, {}, "Module", ID};
+        layout::SensorModule sensor{ &controller, {}, "Module", 0, ID };
 
         auto tasks = manager.findAutomatedComponents (sensor);
 

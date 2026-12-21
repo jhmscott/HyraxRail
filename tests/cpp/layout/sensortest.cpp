@@ -100,6 +100,7 @@ private slots:
         layout::SensorModule sensor{ &mockController->get (),
                                       INIT_SENSOR_STATE,
                                       INIT_SENSOR_NAME,
+                                      0,
                                       ID };
         layout::SensorModule sensorCopy = sensor;
 
@@ -126,6 +127,7 @@ private slots:
         layout::SensorModule sensor{ &mockController->get (),
                                       INIT_SENSOR_STATE,
                                       INIT_SENSOR_NAME,
+                                      0,
                                       ID };
         layout::SensorModule sensorCopy = sensor;
 
@@ -166,6 +168,7 @@ private slots:
         layout::SensorModule sensor{ &mockController->get (),
                                       values,
                                       INIT_SENSOR_NAME,
+                                      0,
                                       ID };
 
         QSignalSpy spy{ &sensor, &layout::SensorModule::sensorChanged };
@@ -204,6 +207,7 @@ private slots:
         layout::SensorModule sensor{ &mockController->get (),
                                       values,
                                       INIT_SENSOR_NAME,
+                                      0,
                                       ID };
         auto sensor2 = sensor;
 

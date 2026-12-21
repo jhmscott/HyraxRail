@@ -159,7 +159,7 @@ private slots:
         bits.resize (NUM_BITS);
 
         testutils::SensorControllerStubs    controller;
-        layout::SensorModule                sensor{ &controller, bits, "", 1 };
+        layout::SensorModule                sensor{ &controller, bits, "", 0, 1 };
 
         control::FastClock::time_point tp; // Doesn't matter
 
@@ -223,8 +223,8 @@ private slots:
         testutils::SensorControllerStubs    controller;
         testutils::RouteControllerStubs     routeController;
 
-        layout::SensorModule sensor1{ &controller, bits, "", 1 };
-        layout::SensorModule sensor2{ &controller, bits, "", 2 };
+        layout::SensorModule sensor1{ &controller, bits, "", 0, 1 };
+        layout::SensorModule sensor2{ &controller, bits, "", 0, 2 };
 
         layout::SensorModule sensorCopy = sensor1;
 
@@ -254,7 +254,7 @@ private slots:
 
         testutils::SensorControllerStubs controller;
 
-        layout::SensorModule sensor{ &controller, bits, "", 1 };
+        layout::SensorModule sensor{ &controller, bits, "", 0, 1 };
         layout::SensorModule sensorCopy = sensor;
 
         control::AutomationSensor rising{ sensor, control::AutomationSensor::CONDITION_RISING_EDGE, 4 };

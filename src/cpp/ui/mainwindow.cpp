@@ -68,7 +68,7 @@ MainWindow::MainWindow (control::ControllerManager& controllers, QWidget *parent
 
     // I only want this feature if it's available. Everything in the menu is
     // available elsewhere in the UI
-    if (utils::os::isNativeMenuAvailable ())
+    if (common::isNativeMenuAvailable ())
         {
         MainMenu* menu;
 

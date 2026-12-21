@@ -12,6 +12,7 @@
 #include <layout/locomotive.hpp>
 
 #include <testutils/assert.hpp>
+#include <testutils/common.hpp>
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
@@ -111,6 +112,7 @@ private:
     control::AutomationManager automations;
 
 private slots:
+    ICON_TEST_SUITE
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Test case init; run before each test case

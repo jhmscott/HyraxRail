@@ -13,7 +13,4 @@
       <Filter>Source Files</Filter>
     </QtMoc>
   </ItemGroup>
-  <ItemGroup>
-    <QtRcc Include="..\..\res\HyraxRail.qrc" />
-  </ItemGroup>
 </Project>

@@ -47,14 +47,17 @@ private slots:
         controller.sensors.push_back (layout::SensorModule{ &controller.sensorController->get (),
                                                             { true, false },
                                                              "",
+                                                             0,
                                                              1 });
         controller.sensors.push_back (layout::SensorModule{ &controller.sensorController->get (),
                                                             { true, false },
                                                              "",
+                                                             0,
                                                              2 });
         controller.sensors.push_back (layout::SensorModule{ &controller.sensorController->get (),
                                                             { true, false },
                                                              "",
+                                                             0,
                                                              3 });
         controller.refresh ();
 

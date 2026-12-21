@@ -11,6 +11,7 @@
 #include <common.hpp>
 
 #include <testutils/assert.hpp>
+#include <testutils/common.hpp>
 
 #include <ui/common/schemeicon.hpp>
 
@@ -19,26 +20,6 @@
 
 using namespace ui::common;
 
-/// Icons used by tab bar
-static const std::map<Qt::ColorScheme, std::vector<QIcon>> EXPECTED_ICONS =
-    {
-        {
-        Qt::ColorScheme::Light,
-            {
-            QIcon{ ":/icons/light/misc/train.svg" },
-            QIcon{ ":/icons/light/misc/arrow-left.svg" },
-            QIcon{ ":/icons/light/misc/path.svg" }
-            }
-        },
-        {
-        Qt::ColorScheme::Dark,
-            {
-            QIcon{ ":/icons/dark/misc/train.svg" },
-            QIcon{ ":/icons/dark/misc/arrow-left.svg" },
-            QIcon{ ":/icons/dark/misc/path.svg" }
-            }
-        }
-    };
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Test data for changing the colour scheme
@@ -97,6 +78,8 @@ class SchemeIconTest : public QObject
     {
     Q_OBJECT
 private slots:
+    ICON_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Test data for chemeIconButtonTest
     ///
@@ -299,6 +282,27 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconTabWidgetTest ()
         {
+        /// Icons used by tab bar
+        static const std::map<Qt::ColorScheme, std::vector<QIcon>> EXPECTED_ICONS =
+            {
+                {
+                Qt::ColorScheme::Light,
+                    {
+                    QIcon{ ":/icons/light/misc/train.svg" },
+                    QIcon{ ":/icons/light/misc/arrow-left.svg" },
+                    QIcon{ ":/icons/light/misc/path.svg" }
+                    }
+                },
+                {
+                Qt::ColorScheme::Dark,
+                    {
+                    QIcon{ ":/icons/dark/misc/train.svg" },
+                    QIcon{ ":/icons/dark/misc/arrow-left.svg" },
+                    QIcon{ ":/icons/dark/misc/path.svg" }
+                    }
+                }
+            };
+
         QFETCH (Qt::ColorScheme, starting);
         QFETCH (Qt::ColorScheme, changing);
 
@@ -331,6 +335,26 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconTabBarTest ()
         {
+        /// Icons used by tab bar
+        static const std::map<Qt::ColorScheme, std::vector<QIcon>> EXPECTED_ICONS =
+            {
+                {
+                Qt::ColorScheme::Light,
+                    {
+                    QIcon{ ":/icons/light/misc/train.svg" },
+                    QIcon{ ":/icons/light/misc/arrow-left.svg" },
+                    QIcon{ ":/icons/light/misc/path.svg" }
+                    }
+                },
+                {
+                Qt::ColorScheme::Dark,
+                    {
+                    QIcon{ ":/icons/dark/misc/train.svg" },
+                    QIcon{ ":/icons/dark/misc/arrow-left.svg" },
+                    QIcon{ ":/icons/dark/misc/path.svg" }
+                    }
+                }
+            };
         QFETCH (Qt::ColorScheme, starting);
         QFETCH (Qt::ColorScheme, changing);
 

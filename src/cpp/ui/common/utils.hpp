@@ -19,6 +19,7 @@
 #include <QLayout>
 #include <QLayoutItem>
 #include <QMenu>
+#include <QMenuBar>
 #include <QPushButton>
 #include <QStyleHints>
 
@@ -407,6 +408,26 @@ void fillCombobox (QComboBox&    cb,
         cb.addItem (format (val),
                     QVariant::fromValue (val));
         }
+    }
+
+
+///////////////////////////////////////////////////////////////////////////////
+/// Check if native menu bars are available on this platform
+///
+/// @return     true if native menu bars are available
+///
+///////////////////////////////////////////////////////////////////////////////
+inline bool isNativeMenuAvailable ()
+    {
+    QMenuBar menubar;
+
+    menubar.setNativeMenuBar (true);
+
+    // According to the documentation, this always returns false if native menu bars
+    // aren't available on this platform. Easy hack to tell if we have it without
+    // platform dependent code
+    //
+    return menubar.isNativeMenuBar ();
     }
 
 } // namespace ui::common

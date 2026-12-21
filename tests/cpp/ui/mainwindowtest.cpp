@@ -1,4 +1,4 @@
-﻿/**
+/**
  * @file        ui/mainwindowtest.cpp
  * @brief       Test suite for the main application window
  * @author      Justin Scott
@@ -10,6 +10,7 @@
 
 #include <common.hpp>
 
+#include <testutils/common.hpp>
 #include <testutils/lang.hpp>
 
 #include <ui/mainwindow.hpp>
@@ -27,6 +28,8 @@ class MainWindowTest : public QObject
     {
     Q_OBJECT
 private slots:
+    FONT_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Test data for setLocalTitleBarTest()
     ///

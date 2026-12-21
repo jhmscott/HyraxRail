@@ -106,8 +106,8 @@ private slots:
 
         controller.sensors =
             {
-                { &controller, std::move (bits8),  "8-bit module",  1 },
-                { &controller, std::move (bits16), "16-bit module", 2 }
+                { &controller, std::move (bits8),  "8-bit module",  0, 1 },
+                { &controller, std::move (bits16), "16-bit module", 0, 2 }
             };
 
         controller.refresh ();

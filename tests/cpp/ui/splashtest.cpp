@@ -1,4 +1,4 @@
-﻿/**
+/**
  * @file        ui/splashtest.cpp
  * @brief       Test suite for the splash screen
  * @author      Justin Scott
@@ -9,6 +9,8 @@
 
 
 #include <common.hpp>
+
+#include <testutils/common.hpp>
 
 #include <ui/splash.hpp>
 
@@ -27,6 +29,8 @@ class SplashTest : public QObject
     {
     Q_OBJECT
 private slots:
+    BASE_RESOURCE_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Test data for controllerProgressTest()
     ///

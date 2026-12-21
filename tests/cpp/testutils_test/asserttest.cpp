@@ -8,6 +8,7 @@
  */
 
 #include <testutils/assert.hpp>
+#include <testutils/common.hpp>
 
 #include <QIcon>
 #include <QtTest>
@@ -31,6 +32,8 @@ class AssertTest : public QObject
     {
     Q_OBJECT
 private slots:
+    ICON_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Compare two identical icons
     ///

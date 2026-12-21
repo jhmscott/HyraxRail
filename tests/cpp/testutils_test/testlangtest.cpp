@@ -11,11 +11,13 @@
 #include <common.hpp>
 
 #include <testutils/assert.hpp>
+#include <testutils/common.hpp>
 #include <testutils/lang.hpp>
 
 #include <ui/lang.hpp>
 
 #include <QDir>
+#include <QtResource>
 #include <QtTest>
 
 
@@ -29,6 +31,8 @@ class TestLangTest : public QObject
     {
     Q_OBJECT
 private slots:
+    BASE_RESOURCE_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Test data for appLangGuardTest()
     ///

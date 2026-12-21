@@ -416,12 +416,15 @@ void EditLocoDialog::readFunctionFields ()
     const int        idx  = m_functions->currentIndex ();
     layout::funcInfo info = m_functions->currentData ().value<layout::funcInfo> ();
 
-    info.icon   = m_funcIcons->currentData ().value<layout::funcInfo::icon_t> ();
-    info.id     = m_funcNumbers->currentData ().toInt ();
+    if (idx >= 0)
+        {
+        info.icon   = m_funcIcons->currentData ().value<layout::funcInfo::icon_t> ();
+        info.id     = m_funcNumbers->currentData ().toInt ();
 
-    m_functions->setItemText        (idx, info.uiName ());
-    m_functions->setItemData        (idx, QVariant::fromValue (info));
-    m_functions->setItemSchemeIcon  (idx, resources::getFunctionInfo (info.icon).icon);
+        m_functions->setItemText        (idx, info.uiName ());
+        m_functions->setItemData        (idx, QVariant::fromValue (info));
+        m_functions->setItemSchemeIcon  (idx, resources::getFunctionInfo (info.icon).icon);
+        }
 
     emit inputChanged ();
     }

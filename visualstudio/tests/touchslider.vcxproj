@@ -141,9 +141,6 @@
       <Project>{0ed23473-b2f8-4c1c-a4a5-641c5e79af9e}</Project>
     </ProjectReference>
   </ItemGroup>
-  <ItemGroup>
-    <QtRcc Include="..\..\res\HyraxRail.qrc" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
     <Import Project="$(QtMsBuild)\qt.targets" />

@@ -14,7 +14,6 @@
 #include <utils/os.hpp>
 
 #include <QHostAddress>
-#include <QMenuBar>
 #include <QNetworkInterface>
 #include <QTimer>
 
@@ -329,18 +328,6 @@ bool isIPv6Available ()
     return hasIpv6;
     }
 
-bool isNativeMenuAvailable ()
-    {
-    QMenuBar menubar;
-
-    menubar.setNativeMenuBar (true);
-
-    // According to the documentation, this always returns false if native menu bars
-    // aren't available on this platform. Easy hack to tell if we have it without
-    // platform dependent code
-    //
-    return menubar.isNativeMenuBar ();
-    }
 
 #ifdef Q_OS_WIN
 

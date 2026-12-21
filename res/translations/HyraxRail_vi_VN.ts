@@ -457,33 +457,33 @@
 <context>
     <name>ui::MainWindow</name>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="280"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="284"/>
         <source>Shutdown</source>
         <translation>Tắt</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="281"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="285"/>
         <source>The Fast Clock is still running.
 Would you like to pause it or keep it running?</source>
         <translation>Đồng hồ nhanh đang chạy. Bạn muốn dừng hay tắc đồng hồ?</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="285"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="289"/>
         <source>Pause</source>
         <translation>Dừng</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="288"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="292"/>
         <source>Always do this on shutdown</source>
         <translation>Luôn thực hiện thao tác này khi tắt máy</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="284"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="288"/>
         <source>Run</source>
         <translation>Chạy</translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/mainwindow.cpp" line="286"/>
+        <location filename="../../src/cpp/ui/mainwindow.cpp" line="290"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
@@ -1325,12 +1325,12 @@ Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="503"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="506"/>
         <source>Delete Function</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="487"/>
+        <location filename="../../src/cpp/ui/trains/editloco.cpp" line="490"/>
         <source>Would you like to delete %1?</source>
         <translation type="unfinished"></translation>
     </message>

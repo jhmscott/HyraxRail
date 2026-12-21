@@ -9,9 +9,8 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <QtMoc Include="..\..\tests\cpp\ui\splashtest.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <QtRcc Include="..\..\res\HyraxRail.qrc" />
+    <QtMoc Include="..\..\tests\cpp\ui\splashtest.cpp">
+      <Filter>Source Files</Filter>
+    </QtMoc>
   </ItemGroup>
 </Project>

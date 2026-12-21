@@ -1,4 +1,4 @@
-﻿/**
+/**
  * @file        ui/langtest.cpp
  * @brief       Test suite for the UI language utilities
  * @author      Justin Scott
@@ -10,6 +10,7 @@
 
 #include <common.hpp>
 
+#include <testutils/common.hpp>
 #include <testutils/lang.hpp>
 
 #include <ui/lang.hpp>
@@ -27,6 +28,8 @@ class LangTest : public QObject
     {
     Q_OBJECT
 private slots:
+    BASE_RESOURCE_TEST_SUITE
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Test data for uses24HourTest()
     ///

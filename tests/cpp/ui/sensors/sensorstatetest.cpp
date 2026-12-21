@@ -97,7 +97,7 @@ private slots:
         {
         QFETCH (bool, state);
 
-        layout::SensorModule sensor{ controller.get (), { state }, "Test Module", 1 };
+        layout::SensorModule sensor{ controller.get (), { state }, "Test Module", 0, 1 };
 
         SensorDisplayState wdgt{ sensor, 0, 10, NULL };
 
@@ -140,7 +140,7 @@ private slots:
 
         states.resize (2, not state);
 
-        layout::SensorModule sensor{ controller.get (), states, "Test Module", 1 };
+        layout::SensorModule sensor{ controller.get (), states, "Test Module", 0, 1 };
 
         SensorDisplayState wdgt{ sensor, static_cast<size_t> (idx), 10, NULL };
 

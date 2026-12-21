@@ -44,6 +44,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "testutils", "testutils", "{78E57CD6-878C-44A7-855B-A53346DD19C4}"
 	ProjectSection(SolutionItems) = preProject
 		..\tests\cpp\testutils\assert.hpp = ..\tests\cpp\testutils\assert.hpp
+		..\tests\cpp\testutils\common.hpp = ..\tests\cpp\testutils\common.hpp
 		..\tests\cpp\testutils\controllerstubs.hpp = ..\tests\cpp\testutils\controllerstubs.hpp
 		..\tests\cpp\testutils\lang.hpp = ..\tests\cpp\testutils\lang.hpp
 		..\tests\cpp\testutils\logspy.hpp = ..\tests\cpp\testutils\logspy.hpp
