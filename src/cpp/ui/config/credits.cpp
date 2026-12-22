@@ -28,7 +28,7 @@ namespace ui::config
 /// Names of the third party software libraries
 static const char* const SOFTWARE_NAMES[] =
     {
-    "Luicde Icons",
+    "Lucide Icons",
     "Phosphor Icons",
     "DSEG Font Family",
     "FakeIt Mock Framework",
@@ -56,7 +56,7 @@ CreditsDialog::CreditsDialog (QWidget* parent) :
         "", // Sounds
         // Localization Team
         tr ("Long Dương (%1) : Vietnamese<BR>"
-            "Ebi Sadeghi (%1) : French").arg (
+            "Ebi Sadeghi (%1) : French, Esperanto").arg (
             "<a href=\"https://github.com/longd1999\">GitHub</a>",
             "<a href=\"https://github.com/EbiSadeghi\">GitHub</a>")
         };

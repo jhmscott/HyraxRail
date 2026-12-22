@@ -1253,6 +1253,9 @@
     <QtTranslation Include="..\res\translations\HyraxRail_fr_CA.ts">
       <Filter>Resource Files\translations</Filter>
     </QtTranslation>
+    <QtTranslation Include="..\res\translations\HyraxRail_eo.ts">
+      <Filter>Resource Files\translations</Filter>
+    </QtTranslation>
   </ItemGroup>
   <ItemGroup>
     <Natvis Include="HyraxRail.natvis" />

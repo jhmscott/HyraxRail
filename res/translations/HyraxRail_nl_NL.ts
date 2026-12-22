@@ -841,7 +841,7 @@ Would you like to pause it or keep it running?</source>
     </message>
     <message>
         <location filename="../../src/cpp/ui/config/credits.cpp" line="58"/>
-        <source>Long Dương (%1) : Vietnamese&lt;BR&gt;Ebi Sadeghi (%1) : French</source>
+        <source>Long Dương (%1) : Vietnamese&lt;BR&gt;Ebi Sadeghi (%1) : French, Esperanto</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

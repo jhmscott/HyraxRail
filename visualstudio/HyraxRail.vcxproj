@@ -40,21 +40,21 @@
   </ImportGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets;serialport;svgwidgets</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets</QtModules>
     <QtBuildConfig>debug</QtBuildConfig>
     <QtLinkNatvisFile>true</QtLinkNatvisFile>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets;multimedia;serialport;svgwidgets</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets</QtModules>
     <QtBuildConfig>debug</QtBuildConfig>
     <QtLinkNatvisFile>true</QtLinkNatvisFile>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
     <QtInstall>6.11.0</QtInstall>
-    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets;serialport;svgwidgets</QtModules>
+    <QtModules>core;gui;network;widgets;concurrent;openglwidgets;multimedia;serialport;svgwidgets</QtModules>
     <QtBuildConfig>release</QtBuildConfig>
     <QtDeploy>true</QtDeploy>
     <QtDeployNoVirtualKeyboard>true</QtDeployNoVirtualKeyboard>
@@ -599,6 +599,7 @@
     <QtTranslation Include="..\res\translations\HyraxRail_fr_CA.ts" />
     <QtTranslation Include="..\res\translations\HyraxRail_nl_NL.ts" />
     <QtTranslation Include="..\res\translations\HyraxRail_vi_VN.ts" />
+    <QtTranslation Include="..\res\translations\HyraxRail_eo.ts" />
   </ItemGroup>
   <ItemGroup>
     <Natvis Include="HyraxRail.natvis" />

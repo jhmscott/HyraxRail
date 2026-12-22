@@ -76,6 +76,17 @@ BEGIN
             VALUE "LegalCopyright",  "Droit D'Auteur " COPYRIGHT_SYMBOL " 2026 Justin H. Scott"
             VALUE "OriginalFilename", "HyraxRail.exe"
         END
+        // Esperanto
+        BLOCK "100004B0"
+        BEGIN
+            VALUE "CompanyName", COMPANY_NAME
+            VALUE "FileDescription", "Hiraksa Fervojo"
+            VALUE "FileVersion", VERSION_STRING
+            VALUE "ProductName", "Hiraksa Fervojo"
+            VALUE "ProductVersion", VERSION_STRING
+            VALUE "LegalCopyright",  "Kopirajto " COPYRIGHT_SYMBOL " 2026 Justin H. Scott"
+            VALUE "OriginalFilename", "HyraxRail.exe"
+        END
     END
 
     BLOCK "VarFileInfo"
@@ -85,5 +96,6 @@ BEGIN
         0x42A, 0x4B0,   // Vietnamese
         0x40C, 0x4B0,   // French
         0x413, 0x4B0    // Dutch
+        0x1000, 0x4B0   // Esperanto
     END
 END
