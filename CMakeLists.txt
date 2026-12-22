@@ -32,6 +32,7 @@ find_package(Qt6
     Concurrent
     OpenGLWidgets
     SvgWidgets
+    Multimedia
 )
 
 qt_standard_project_setup()
@@ -98,7 +99,8 @@ set(DEPENDENCIES
     Qt6::SerialPort
     Qt6::Concurrent
     Qt6::OpenGLWidgets
-    Qt6::SvgWidgets)
+    Qt6::SvgWidgets
+    Qt6::Multimedia)
 
 if (ANDROID)
     list(APPEND DEPENDENCIES android log)

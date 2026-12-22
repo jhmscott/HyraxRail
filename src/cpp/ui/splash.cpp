@@ -15,15 +15,19 @@
 
 #include <QBoxLayout>
 #include <QLabel>
+#include <QRandomGenerator>
 #include <QScreen>
+#include <QSoundEffect>
 #include <QThread>
+
+using namespace Qt::Literals::StringLiterals;
 
 namespace ui
 {
 
-static const int       SPLASH_MSG_ALIGN = Qt::AlignRight | Qt::AlignBottom;
-static const QColor    SPLASH_MSG_COLOR = Qt::yellow;
-
+static const int    SPLASH_MSG_ALIGN        = Qt::AlignRight | Qt::AlignBottom;
+static const QColor SPLASH_MSG_COLOR        = Qt::yellow;
+static const int    SPLASH_NUM_START_SOUNDS = 5;
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Create the background bitmap pixmap for the splash screen
@@ -69,6 +73,16 @@ SplashScreen::SplashScreen ():
     QLabel* title       = new QLabel{ QApplication::applicationDisplayName (), this };
     QLabel* copyright   = new QLabel{ tr ("Copyright © %1").arg (COPYRIGHT_YEAR), this };
 
+    // bounded highest parameter is an exclusive bound
+    int whichSound = QRandomGenerator::global ()->bounded (1, SPLASH_NUM_START_SOUNDS + 1);
+
+    m_startSound = new QSoundEffect{ this };
+
+    // Play a random scream effect
+    m_startSound->setSource (QUrl{ u"qrc:/audio/hyrax-scream-%1.wav"_s.arg (whichSound) });
+    m_startSound->setLoopCount (1);
+    m_startSound->setVolume (1.0f);
+
     font.setPixelSize (45);
     font.setBold (true);
 
@@ -99,6 +113,7 @@ void SplashScreen::showAppStartingMessage ()
     showMessage (tr ("Starting App..."),
                  SPLASH_MSG_ALIGN,
                  SPLASH_MSG_COLOR);
+    m_startSound->play ();
     }
 
 }

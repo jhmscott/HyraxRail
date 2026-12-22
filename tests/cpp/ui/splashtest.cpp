@@ -73,6 +73,11 @@ private slots:
         splash.showAppStartingMessage ();
 
         QCOMPARE (splash.message (), "Starting App...");
+
+        auto* sound = splash.findChild<QSoundEffect*> ();
+
+        QCOMPARE_NE (sound, NULL);
+        QVERIFY (sound->isPlaying ());
         }
     };
 

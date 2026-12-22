@@ -11,6 +11,8 @@
 
 #include <QSplashScreen>
 
+#include <QSoundEffect>
+
 namespace ui
 {
 ///////////////////////////////////////////////////////////////////////////////
@@ -41,6 +43,9 @@ public:
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void showAppStartingMessage ();
+
+private:
+    QSoundEffect* m_startSound;
     };
 
 } // namespace ui

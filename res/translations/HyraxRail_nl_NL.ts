@@ -472,17 +472,17 @@ Would you like to pause it or keep it running?</source>
 <context>
     <name>ui::SplashScreen</name>
     <message>
-        <location filename="../../src/cpp/ui/splash.cpp" line="70"/>
+        <location filename="../../src/cpp/ui/splash.cpp" line="74"/>
         <source>Copyright © %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/splash.cpp" line="92"/>
+        <location filename="../../src/cpp/ui/splash.cpp" line="106"/>
         <source>Connecting to %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/splash.cpp" line="99"/>
+        <location filename="../../src/cpp/ui/splash.cpp" line="113"/>
         <source>Starting App...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -840,17 +840,17 @@ Would you like to pause it or keep it running?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/credits.cpp" line="57"/>
-        <source>Long Dương (%1) : Vietnamese</source>
+        <location filename="../../src/cpp/ui/config/credits.cpp" line="58"/>
+        <source>Long Dương (%1) : Vietnamese&lt;BR&gt;Ebi Sadeghi (%1) : French</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/credits.cpp" line="82"/>
+        <location filename="../../src/cpp/ui/config/credits.cpp" line="85"/>
         <source>Third Party Software Notices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/cpp/ui/config/credits.cpp" line="83"/>
+        <location filename="../../src/cpp/ui/config/credits.cpp" line="86"/>
         <source>Credits</source>
         <translation type="unfinished"></translation>
     </message>

@@ -1,4 +1,4 @@
-﻿/**
+/**
  * @file        config/credits.cpp
  * @brief       Dialog box for the third party software notices,
  *              and other credits
@@ -29,7 +29,7 @@ namespace ui::config
 static const char* const SOFTWARE_NAMES[] =
     {
     "Luicde Icons",
-    "Posphur Icons",
+    "Phosphor Icons",
     "DSEG Font Family",
     "FakeIt Mock Framework",
     "General Polygon Clipper (GPC)"
@@ -45,6 +45,7 @@ CreditsDialog::CreditsDialog (QWidget* parent) :
         {
         tr ("App icon by Rose Spencer-Spreeuw ") +
         "(<a href=\"https://www.linkedin.com/in/rose-spencer-spreeuw-82278a1a1/\">LinkedIn</a>)",
+        "Sounds by <a href=\"https://quicksounds.com\">https://quicksounds.com</a>",
         "Localization Team"
         };
     static constexpr size_t NUM_CREDITS = std::size (CREDITS_TEXT);
@@ -52,10 +53,12 @@ CreditsDialog::CreditsDialog (QWidget* parent) :
     const QString CREDITS_MORE_INFO[] =
         {
         "", // App Icon
-
+        "", // Sounds
         // Localization Team
-        tr ("Long Dương (%1) : Vietnamese").arg (
-            "<a href=\"https://github.com/longd1999\">GitHub</a>")
+        tr ("Long Dương (%1) : Vietnamese<BR>"
+            "Ebi Sadeghi (%1) : French").arg (
+            "<a href=\"https://github.com/longd1999\">GitHub</a>",
+            "<a href=\"https://github.com/EbiSadeghi\">GitHub</a>")
         };
     ASSERT_ARRAY_LENGTH (CREDITS_MORE_INFO, NUM_CREDITS);
 
@@ -261,7 +264,7 @@ void CreditsDialog::openLicense (swLicense lic)
 
     ASSERT_ARRAY_INDEX (lic, NUM_SW_LICENSES);
 
-    QFile file (LICENSE_FILES[lic]);
+    QFile file{ LICENSE_FILES[lic] };
 
     if (file.open (QIODevice::ReadOnly))
         {

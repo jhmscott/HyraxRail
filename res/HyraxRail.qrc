@@ -15,5 +15,12 @@
         <file>translations/HyraxRail_fr.qm</file>
         <file>translations/HyraxRail_fr_CA.qm</file>
         <file>translations/HyraxRail_nl_NL.qm</file>
+
+        <!--Audio-->
+        <file>audio/hyrax-scream-1.wav</file>
+        <file>audio/hyrax-scream-2.wav</file>
+        <file>audio/hyrax-scream-3.wav</file>
+        <file>audio/hyrax-scream-4.wav</file>
+        <file>audio/hyrax-scream-5.wav</file>
     </qresource>
 </RCC>
