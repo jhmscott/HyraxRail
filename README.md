@@ -23,7 +23,7 @@ Hyrax Rail is a cross platform model train controller app, based on QT 6, using 
 * Windows : _Done_
 * Mac OS : _Done_
 * Android : _Done_
-* Linux : [_In Progress_](https://github.com/jhmscott/HyraxRail/issues/2)
+* Linux : [_Done_](https://github.com/jhmscott/HyraxRail/issues/2)
 * iOS : [_Planned_](https://github.com/jhmscott/HyraxRail/issues/19)
 * Raspberry Pi : [_Planned_](https://github.com/jhmscott/HyraxRail/issues/21)
 
@@ -40,7 +40,7 @@ The app will automatically populate the trains, actuators, routes and sensors co
 ### Localization Team
 
 * [Long Dương](https://github.com/longd1999) : Vietnamese
-* [Ebi Sadeghi](https://github.com/EbiSadeghi) : French
+* [Ebi Sadeghi](https://github.com/EbiSadeghi) : French, Esperanto
 
 ### Other Credits
 

@@ -22,6 +22,8 @@
 #include <QJniObject>
 #endif // Q_OS_ANDROID
 
+#include <QFile>
+#include <QTimer>
 
 
 namespace utils
@@ -371,13 +373,42 @@ private:
 #endif // defined (Q_OS_ANDROID)  || defined (DOXYGEN)
 
 #if defined (NON_DROID_LINUX) || defined (DOXYGEN)
+
+/// Path to the battery psuedo file
+static const QString    BATTERY_PATH            = "/sys/class/power_supply/BAT0/capacity";
+static const int        BATTERY_POLL_INTERVAL   = 5000;   ///< Time to poll the battery for changes (in ms)
+
+
+///////////////////////////////////////////////////////////////////////////////
+/// Read the battery percentage from the system
+///
+/// @return     Battery capacity in percentage
+///
+///////////////////////////////////////////////////////////////////////////////
+static int getBatteryPercentFromSystem ()
+    {
+    int     pct = 0;
+    QFile   file{ BATTERY_PATH };
+
+    if (file.open (QIODevice::ReadOnly))
+        {
+        QTextStream in{ &file };
+
+        QString content = in.readAll ();
+
+        pct = content.toInt ();
+        }
+
+    return pct;
+    }
+
 ///////////////////////////////////////////////////////////////////////////////
 /// Linux battery implementation to receive battery notification
 ///
 /// @ingroup    PIMPL
 ///
 ///////////////////////////////////////////////////////////////////////////////
-class BatteryImplLinux : public BatteryImpl
+class BatteryImplLinux : public BatteryImpl, public QObject
     {
 public:
     ///////////////////////////////////////////////////////////////////////////////
@@ -386,10 +417,52 @@ public:
     /// @param[in]  battery     Battery interface object
     ///
     ///////////////////////////////////////////////////////////////////////////////
-    explicit BatteryImplLinux (Battery* battery)
-        {}
+    explicit BatteryImplLinux (Battery* battery) :
+        m_battery (battery)
+        {
+        if (QFile::exists (BATTERY_PATH))
+            {
+            m_pct = getBatteryPercentFromSystem ();
 
-    virtual std::optional<int> getBatteryPercent () const override { return std::nullopt; }
+            QTimer* timer = new QTimer{ this };
+
+            connect (timer,
+                    &QTimer::timeout,
+                     this,
+                    &BatteryImplLinux::refreshBatteryPercentage);
+
+            timer->start (BATTERY_POLL_INTERVAL);
+            }
+        }
+
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the current battery percentage
+    ///
+    /// @return     Battery capacity in percentage
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    virtual std::optional<int> getBatteryPercent () const override { return m_pct; }
+
+private:
+    Battery*            m_battery;  ///< Battery interface object
+    std::optional<int>  m_pct;      ///< Battery capacity in percentage
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Check to see if the battery percentage has changed
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void refreshBatteryPercentage ()
+        {
+        int newPct = getBatteryPercentFromSystem ();
+
+        if (m_pct != newPct)
+            {
+            m_pct = newPct;
+
+            emit m_battery->batteryPercentageChange (newPct);
+            }
+        }
     };
 
 #endif // defined (NON_DROID_LINUX) || defined (DOXYGEN)
