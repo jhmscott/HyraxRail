@@ -1,7 +1,7 @@
 ---
 name: Localization / Translation Issue
 about: Report a translation error, missing text, or request a new language.
-title: '[LOC]: '
+title: '[LOC] '
 labels: 'localization'
 assignees: ''
 ---
@@ -13,6 +13,7 @@ e.g., French (fr-FR), Chinese (zh-CN)
 e.g., Navigation bar, settings screen, specific string ID
 
 ## Problem Description
+
 Choose one of the categories below and delete the others
 
 * [ ] **Translation Error:** An existing string is incorrect, awkward, or missing context.

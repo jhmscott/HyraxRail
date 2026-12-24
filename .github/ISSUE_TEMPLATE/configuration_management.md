@@ -1,7 +1,7 @@
 ---
 name: "Configuration Management"
 about: Propose a change or improvement to workflows, development tools or repository management
-title: '[CM]: '
+title: '[CM] '
 labels: config-management
 ---
 
