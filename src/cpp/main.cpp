@@ -13,8 +13,8 @@
 #include <control/protocols/ecos.hpp>
 
 #include <ui/lang.hpp>
-#include <ui/mainwindow.hpp>
-#include <ui/splash.hpp>
+#include <ui/app/mainwindow.hpp>
+#include <ui/app/splash.hpp>
 
 #include <utils/os.hpp>
 

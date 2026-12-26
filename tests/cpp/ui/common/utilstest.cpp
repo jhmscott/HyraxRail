@@ -10,7 +10,7 @@
 
 #include <common.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QBoxLayout>
 #include <QComboBox>
@@ -19,7 +19,7 @@
 #include <QPushButton>
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 /// Custom user data type for combobox tests
 struct customData
@@ -34,7 +34,7 @@ struct customData
 ///
 /// @tparam T   Field type
 ///
-/// @see    ui::common::setFormRowText()
+/// @see    ui::core::setFormRowText()
 ///
 ///////////////////////////////////////////////////////////////////////////////
 template<class T>
@@ -82,7 +82,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the setFormRowText() function with widget fields
     ///
-    /// @see    ui::common::setFormRowText()
+    /// @see    ui::core::setFormRowText()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setFormRowTextWidgetTest ()
@@ -96,7 +96,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the setFormRowText() function with layout fields
     ///
-    /// @see    ui::common::setFormRowText()
+    /// @see    ui::core::setFormRowText()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setFormRowTextLayoutTest ()
@@ -110,7 +110,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test removing actions from a widget with removeAllActions()
     ///
-    /// @see    ui::common::removeAllActions()
+    /// @see    ui::core::removeAllActions()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void removeActionTest ()
@@ -146,7 +146,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test removing all items from a layout using clearLayout()
     ///
-    /// @see    ui::common::clearLayout()
+    /// @see    ui::core::clearLayout()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void clearLayoutTest ()
@@ -191,7 +191,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test removing a widget from a layout with removeWidgetFromLayout()
     ///
-    /// @see    ui::common::removeWidgetFromLayout()
+    /// @see    ui::core::removeWidgetFromLayout()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void removeWidgetFromLayoutTest ()
@@ -223,7 +223,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the getTopLevelWidget function
     ///
-    /// @see    ui::common::getTopLevelWidget()
+    /// @see    ui::core::getTopLevelWidget()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void getTopLevelWidgetTest ()
@@ -243,7 +243,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test refreshing the combobox contents, with one item with the same user data
     ///
-    /// @see    ui::common::refreshComboboxItems()
+    /// @see    ui::core::refreshComboboxItems()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void refreshComboboxTest ()
@@ -283,7 +283,7 @@ private slots:
     /// Test refreshing the combobox contents, with the currently selected item not
     /// in the new set of items
     ///
-    /// @see    ui::common::refreshComboboxItems()
+    /// @see    ui::core::refreshComboboxItems()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void refreshComboboxCurrentSelectionRemovedTest ()
@@ -334,7 +334,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Tests setting the combobox index to a given user data value
     ///
-    /// @see    ui::common::setComboBoxIndexByUserData()
+    /// @see    ui::core::setComboBoxIndexByUserData()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setComboBoxIndexByUserDataTest ()
@@ -378,7 +378,7 @@ private slots:
     /// Tests settting the combobox index by user data, when the items have
     /// inconsistent and sometimes non-existent user data
     ///
-    /// @see    ui::common::setComboBoxIndexByUserData()
+    /// @see    ui::core::setComboBoxIndexByUserData()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setComboBoxIndexByUserDataInvalidUserDataTest ()
@@ -404,7 +404,7 @@ private slots:
     /// Tests removing a combobox item by user data, when the items have inconsistent
     /// and sometimes non-existent user data
     ///
-    /// @see    ui::common::removeComboBoxItemByUserData()
+    /// @see    ui::core::removeComboBoxItemByUserData()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void removeComboBoxItemByUserDataTest ()
@@ -431,7 +431,7 @@ private slots:
     /// Check that an object stored by pointer is deleted by
     /// removeComboBoxItemByUserData()
     ///
-    /// @see    ui::common::removeComboBoxItemByUserData()
+    /// @see    ui::core::removeComboBoxItemByUserData()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void removeComboBoxItemByUserDataDeleteTest ()

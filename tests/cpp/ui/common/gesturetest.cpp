@@ -7,7 +7,7 @@
  * @copyright   Copyright (c) 2026 Justin Scott
  */
 
-#include <ui/common/gesture.hpp>
+#include <ui/core/gesture.hpp>
 
 #include <QtTest>
 
@@ -27,12 +27,12 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test that long pressing a HoldToOpenMenu widget opens the context menu
     ///
-    /// @see    ui::common::HoldToOpenMenu
+    /// @see    ui::core::HoldToOpenMenu
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void holdToOpenMenuTest ()
         {
-        using GestureMenuTest = ui::common::HoldToOpenMenu<QWidget>;
+        using GestureMenuTest = ui::core::HoldToOpenMenu<QWidget>;
 
         static const QPoint TOUCH_POINT{ 25, 50 };
 

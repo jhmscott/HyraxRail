@@ -13,7 +13,7 @@
 
 #include <testutils/mockcontroller.hpp>
 
-#include <ui/clock/sensor.hpp>
+#include <ui/app/clock/sensor.hpp>
 
 #include <QtTest>
 

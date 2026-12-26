@@ -10,10 +10,10 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
-#include <ui/actuators/actuatordelegate.hpp>
-#include <ui/actuators/editactuator.hpp>
+#include <ui/app/actuators/actuatordelegate.hpp>
+#include <ui/app/actuators/editactuator.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QtTest>
 
@@ -48,7 +48,7 @@ private slots:
         QTimer::singleShot (20,
             []() -> void
             {
-            auto* dlg = ui::common::getTopLevelWidget<EditActuatorDialog> ();
+            auto* dlg = ui::core::getTopLevelWidget<EditActuatorDialog> ();
 
             QCOMPARE_NE (dlg, NULL);
 
@@ -102,7 +102,7 @@ private slots:
         int count = 0;
 
         del.createButtons (controller,
-            [&count] (ui::common::LayoutButton* btn) -> void
+            [&count] (ui::core::LayoutButton* btn) -> void
             { ++count; });
 
         QCOMPARE (count, 3);

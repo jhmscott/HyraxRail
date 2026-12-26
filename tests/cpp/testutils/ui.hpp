@@ -11,7 +11,7 @@
 
 #include <common.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QDialog>
 #include <QDialogButtonBox>
@@ -45,7 +45,7 @@ inline void testMenuItem (const QWidget&                        widget,
     QTimer::singleShot (10,
         [&] () -> void
         {
-        QMenu* menu = ui::common::getTopLevelWidget<QMenu> ();
+        QMenu* menu = ui::core::getTopLevelWidget<QMenu> ();
 
         QCOMPARE_NE (menu, NULL);
         validateMenu (*menu);

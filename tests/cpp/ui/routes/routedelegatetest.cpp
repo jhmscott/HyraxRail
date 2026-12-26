@@ -10,10 +10,10 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
-#include <ui/routes/routedelegate.hpp>
-#include <ui/routes/editroute.hpp>
+#include <ui/app/routes/routedelegate.hpp>
+#include <ui/app/routes/editroute.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QtTest>
 
@@ -47,7 +47,7 @@ private slots:
         QTimer::singleShot (20,
             []() -> void
             {
-            auto* dlg = ui::common::getTopLevelWidget<EditRouteDialog> ();
+            auto* dlg = ui::core::getTopLevelWidget<EditRouteDialog> ();
 
             QCOMPARE_NE (dlg, NULL);
 
@@ -80,7 +80,7 @@ private slots:
         int count = 0;
 
         del.createButtons (controller,
-            [&count] (ui::common::LayoutButton* btn) -> void
+            [&count] (ui::core::LayoutButton* btn) -> void
             { ++count; });
 
         QCOMPARE (count, 3);

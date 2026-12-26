@@ -13,7 +13,7 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ext/fakeit.hpp>
 
-#include <ui/config/dialog.hpp>
+#include <ui/app/config/dialog.hpp>
 
 #include <utils/string.hpp>
 
@@ -171,7 +171,7 @@ private slots:
 
         ui::config::Dialog dlg{ NULL, &controller.get () };
 
-        auto* controllerDropdown = dlg.findChild<ui::common::OptionalDropdown*> (
+        auto* controllerDropdown = dlg.findChild<ui::core::OptionalDropdown*> (
                                                         OBJNAME_CONFIG_DIALOG_CONTROLLER);
 
         QCOMPARE_NE (controllerDropdown, NULL);

@@ -11,9 +11,9 @@
 
 #include <layout/actuator.hpp>
 
-#include <ui/actuators/actuatorbutton.hpp>
-#include <ui/actuators/editactuator.hpp>
-#include <ui/common/utils.hpp>
+#include <ui/app/actuators/actuatorbutton.hpp>
+#include <ui/app/actuators/editactuator.hpp>
+#include <ui/core/utils.hpp>
 
 #include <testutils/ext/fakeit.hpp>
 #include <testutils/ui.hpp>

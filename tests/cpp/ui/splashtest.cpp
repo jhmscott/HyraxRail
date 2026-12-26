@@ -12,7 +12,7 @@
 
 #include <testutils/common.hpp>
 
-#include <ui/splash.hpp>
+#include <ui/app/splash.hpp>
 
 #include <QtTest>
 

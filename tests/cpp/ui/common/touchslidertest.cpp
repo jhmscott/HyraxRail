@@ -7,12 +7,12 @@
  * @copyright   Copyright (c) 2026 Justin Scott
  */
 
-#include <ui/common/touchslider.hpp>
+#include <ui/core/touchslider.hpp>
 
 #include <QPointingDevice>
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 static int SLIDER_MAX = 200;
 
@@ -49,7 +49,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the touch slider in the vertical configuration
     ///
-    /// @see    ui::common::TouchSlider
+    /// @see    ui::core::TouchSlider
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void verticalSliderTest ()
@@ -79,7 +79,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the touch slider in the horizontal configuration
     ///
-    /// @see    ui::common::TouchSlider
+    /// @see    ui::core::TouchSlider
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void horizontalSliderTest ()
@@ -102,7 +102,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test that a disabled slider ignores touch event
     ///
-    ///  @see    ui::common::TouchSlider
+    ///  @see    ui::core::TouchSlider
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void disabledSliderTest ()

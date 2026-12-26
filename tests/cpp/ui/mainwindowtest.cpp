@@ -13,7 +13,7 @@
 #include <testutils/common.hpp>
 #include <testutils/lang.hpp>
 
-#include <ui/mainwindow.hpp>
+#include <ui/app/mainwindow.hpp>
 
 #include <QtTest>
 

@@ -9,7 +9,7 @@
 
 #include <testutils/ui.hpp>
 
-#include <ui/common/formdialog.hpp>
+#include <ui/core/formdialog.hpp>
 
 #include <QtTest>
 
@@ -20,10 +20,10 @@
 /// @ingroup    STUB_CLASS
 ///
 ///////////////////////////////////////////////////////////////////////////////
-class FormDialogStub: public ui::common::FormDialog
+class FormDialogStub: public ui::core::FormDialog
     {
 public:
-    FormDialogStub () : ui::common::FormDialog (NULL) {}
+    FormDialogStub () : ui::core::FormDialog (NULL) {}
 
 private:
     virtual bool hasAcceptableInput () const override { return true; }
@@ -42,7 +42,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test that clicking cancel results in exec() returning Rejected
     ///
-    /// @see    ui::common::FormDialog
+    /// @see    ui::core::FormDialog
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void cancelTest ()
@@ -61,7 +61,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test that clicking OK results in exec() returning Accepted
     ///
-    /// @see    ui::common::FormDialog
+    /// @see    ui::core::FormDialog
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void okTest ()

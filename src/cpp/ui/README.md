@@ -1,6 +1,10 @@
 # UI : User Interface
 
-This contains the implementation for the QWidgets UI. This module is broken down based on the tab in the main window. These tabs are:
+This contains the implementation for the QWidgets UI. This module is broken down into app (the main window and it's modals), core (shared UI components), and windows (other windows).
+
+## App
+
+The app directory broken down by the tab within the main widget
 
 * Actuators : Creation, configuration and operation of the actuator layout component.
 * Clock : Fast clock and automation UI.
@@ -12,4 +16,4 @@ This contains the implementation for the QWidgets UI. This module is broken down
 
 ## Rules
 
-Only guideline is to use the QWidgets framework to build UI components.
+Only guideline is to use the QWidgets framework to build UI components. For the core module, it should only depend on utils, not layout or control, in case it needs to be separated for other apps.

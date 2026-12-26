@@ -10,11 +10,11 @@
 
 #include <testutils/mousespy.hpp>
 
-#include <ui/common/swipeview.hpp>
+#include <ui/core/swipeview.hpp>
 
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 
 using doSwipeFunc   = void (SwipeView&     view,
@@ -234,7 +234,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test swiping to the next widget
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextTest ()
@@ -256,7 +256,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test swiping to the next widget with a touch pad
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextTouchPadTest ()
@@ -278,7 +278,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test swiping to the previous widget
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousTest ()
@@ -300,7 +300,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test swiping to the previous widget with a touch pad
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousTouchPadTest ()
@@ -323,7 +323,7 @@ private slots:
     /// Attempts to swipe to the next widget, but does not swipe far enough,
     /// resulting in a "snap" back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextSnapBackTest ()
@@ -346,7 +346,7 @@ private slots:
     /// Attempts to swipe to the next widget with a touch pad, but does not swipe
     /// far enough,   resulting in a "snap" back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextSnapBackTouchPadTest ()
@@ -369,7 +369,7 @@ private slots:
     /// Attempts to swipe to the previous widget, but does not swipe far enough,
     /// resulting in a "snap" back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousSnapBackTest ()
@@ -392,7 +392,7 @@ private slots:
     /// Attempts to swipe to the previous widget with a touch pad, but does not
     /// swipe far enough, resulting in a "snap" back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousSnapBackTouchPadTest ()
@@ -409,7 +409,7 @@ private slots:
     /// Attempt to swipe to the next widget, when already at the last. Should snap
     /// back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextEndTest ()
@@ -424,7 +424,7 @@ private slots:
     /// Attempt to swipe to the next widget with a touch pad, when already at the
     /// last. Should snap back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipeNextEndTouchPadTest ()
@@ -439,7 +439,7 @@ private slots:
     /// Attempt to swipe to the previous widget, when already at the first. Should snap
     /// back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousStartTest ()
@@ -454,7 +454,7 @@ private slots:
     /// Attempt to swipe to the previous widget with a touch pad, when already at
     /// the first. Should snap back to the current
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void swipePreviousStartTouchPadTest ()
@@ -469,7 +469,7 @@ private slots:
     /// Attempt a small swipe, too small to be considered a true swipe. This should
     /// generate mouse events for the underlying widget
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void smallSwipeTest ()
@@ -512,7 +512,7 @@ private slots:
     /// Attempt a small, fast swipe, to confirm the inertia system takes into account
     /// the velocity
     ///
-    /// @see    ui::common::SwipeView
+    /// @see    ui::core::SwipeView
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void fastSwipeTest ()

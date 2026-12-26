@@ -250,14 +250,14 @@
 	</Type>
 
     <!-- Common UI Elements-->
-    <Type Name="ui::common::SchemeTabWidget">
+    <Type Name="ui::core::SchemeTabWidget">
         <DisplayString>Icon Count = {m_icons.size()}</DisplayString>
         <Expand>
             <ExpandedItem>m_icons</ExpandedItem>
         </Expand>
     </Type>
 
-    <Type Name="ui::common::AutoGridLayout">
+    <Type Name="ui::core::AutoGridLayout">
         <DisplayString>{{ count = {m_items.size()} }}</DisplayString>
         <Expand>
             <Item Name="[Expand]">m_expand</Item>
@@ -265,7 +265,7 @@
         </Expand>
     </Type>
 
-    <Type Name="ui::common::HexValidator">
+    <Type Name="ui::core::HexValidator">
         <DisplayString>Min = {m_min}, Max = {m_max}</DisplayString>
         <Expand HideRawView="true">
             <Item Name="[Min]">m_min</Item>
@@ -273,7 +273,7 @@
         </Expand>
     </Type>
 
-    <Type Name="ui::common::IpField">
+    <Type Name="ui::core::IpField">
         <DisplayString>{m_proto,en}</DisplayString>
         <Expand>
             <Item Name="[Proto]">m_proto</Item>
@@ -286,7 +286,7 @@
         </Expand>
     </Type>
 
-    <Type Name="ui::common::ToggleSwitch">
+    <Type Name="ui::core::ToggleSwitch">
         <DisplayString Condition="m_switch">Toggled On</DisplayString>
         <DisplayString Condition="!m_switch">Toggled Off</DisplayString>
     </Type>

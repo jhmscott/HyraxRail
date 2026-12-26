@@ -9,11 +9,11 @@
 
 #include <names.hpp>
 
-#include <ui/common/swipetab.hpp>
+#include <ui/core/swipetab.hpp>
 
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 /// Number of tabs to test with
 static constexpr int NUM_TEST_TABS = 5;
@@ -67,7 +67,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Sets the tab and confirms this updates the swipe view as well
     ///
-    /// @see    ui::common::SwipeTabWidget
+    /// @see    ui::core::SwipeTabWidget
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void changeTabTest ()
@@ -96,7 +96,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Sets the swipe view widget, and confirms this updates the tab bar as well
     ///
-    ///  @see    ui::common::SwipeTabWidget
+    ///  @see    ui::core::SwipeTabWidget
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void changeViewTest ()
@@ -119,7 +119,7 @@ private slots:
     /// Tests setting the tab position to north and checks the tab shape and layout
     /// is correct
     ///
-    /// @see    ui::common::SwipeTabWidget::setTabPosition()
+    /// @see    ui::core::SwipeTabWidget::setTabPosition()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setTabPositionNorthTest ()
@@ -142,7 +142,7 @@ private slots:
     /// Tests setting the tab position to south and checks the tab shape and layout
     /// is correct
     ///
-    /// @see    ui::common::SwipeTabWidget::setTabPosition()
+    /// @see    ui::core::SwipeTabWidget::setTabPosition()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setTabPositionSouthTest ()
@@ -168,7 +168,7 @@ private slots:
     /// Tests setting the tab position to east and checks the tab shape and layout
     /// is correct
     ///
-    /// @see    ui::common::SwipeTabWidget::setTabPosition()
+    /// @see    ui::core::SwipeTabWidget::setTabPosition()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setTabPositionEastTest ()
@@ -191,7 +191,7 @@ private slots:
     /// Tests setting the tab position to west and checks the tab shape and layout
     /// is correct
     ///
-    /// @see    ui::common::SwipeTabWidget::setTabPosition()
+    /// @see    ui::core::SwipeTabWidget::setTabPosition()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setTabPositionWestTest ()

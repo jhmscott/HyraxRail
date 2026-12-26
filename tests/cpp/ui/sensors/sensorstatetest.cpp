@@ -12,9 +12,9 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
-#include <ui/sensors/sensorstate.hpp>
+#include <ui/app/sensors/sensorstate.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QtTest>
 

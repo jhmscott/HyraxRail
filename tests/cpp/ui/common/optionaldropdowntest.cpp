@@ -11,11 +11,11 @@
 #include <common.hpp>
 #include <names.hpp>
 
-#include <ui/common/optionaldropdown.hpp>
+#include <ui/core/optionaldropdown.hpp>
 
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 
 ///////////////////////////////////////////////////////////////////////////////
@@ -31,7 +31,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test an optional dropdown with a single item
     ///
-    /// @see    ui::common::OptionalDropdown
+    /// @see    ui::core::OptionalDropdown
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void singleItemTest ()
@@ -57,7 +57,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test an optional dropdown with multiple items
     ///
-    /// @see    ui::common::OptionalDropdown
+    /// @see    ui::core::OptionalDropdown
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void multiItemTest ()
@@ -86,7 +86,7 @@ private slots:
     /// Tests an optional dropdown starting with one item, that converts to a true
     /// dropdown when you add more items
     ///
-    /// @see    ui::common::OptionalDropdown
+    /// @see    ui::core::OptionalDropdown
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void singleToMultiItemTest ()

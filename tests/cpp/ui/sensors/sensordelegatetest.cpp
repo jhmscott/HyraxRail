@@ -10,9 +10,9 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
-#include <ui/sensors/sensordelegate.hpp>
+#include <ui/app/sensors/sensordelegate.hpp>
 
-#include <ui/common/utils.hpp>
+#include <ui/core/utils.hpp>
 
 #include <QtTest>
 
@@ -64,7 +64,7 @@ private slots:
         int count = 0;
 
         del.createButtons (controller,
-            [&count] (ui::common::LayoutButton* btn) -> void
+            [&count] (ui::core::LayoutButton* btn) -> void
             { ++count; });
 
         QCOMPARE (count, 3);

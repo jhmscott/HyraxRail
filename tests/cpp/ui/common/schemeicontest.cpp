@@ -13,12 +13,12 @@
 #include <testutils/assert.hpp>
 #include <testutils/common.hpp>
 
-#include <ui/common/schemeicon.hpp>
+#include <ui/core/schemeicon.hpp>
 
 #include <QStyleHints>
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 
 ///////////////////////////////////////////////////////////////////////////////
@@ -89,7 +89,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a colour scheme dependent icon button
     ///
-    /// @see    ui::common::SchemeIconButton
+    /// @see    ui::core::SchemeIconButton
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconButtonTest ()
@@ -123,7 +123,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a colour scheme dependent icon dialog box
     ///
-    /// @see    ui::common::SchemeDialog
+    /// @see    ui::core::SchemeDialog
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconDialogTest ()
@@ -159,7 +159,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a colour scheme dependent icon combobox
     ///
-    /// @see    ui::common::SchemeDialog
+    /// @see    ui::core::SchemeDialog
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconComboBoxTest ()
@@ -206,8 +206,8 @@ private slots:
     /// Tests that the contents of items added with addItem() are what we expect,
     /// and that the scheme icon (not QIcon) can be retrieved
     ///
-    /// @see        ui::common::SchemeDialog::addItem()
-    /// @see        ui::common::SchemeDialog::itemSchemeIcon()
+    /// @see        ui::core::SchemeDialog::addItem()
+    /// @see        ui::core::SchemeDialog::itemSchemeIcon()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconComboBoxItemContentsTest ()
@@ -236,7 +236,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Tests changing the item icon with setItemSchemeIcon()
     ///
-    /// @see        ui::common::SchemeDialog::setItemSchemeIcon()
+    /// @see        ui::core::SchemeDialog::setItemSchemeIcon()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconComboBoxSetIconTest ()
@@ -277,7 +277,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a colour scheme dependent tab widget
     ///
-    /// @see    ui::common::SchemeTabWidget
+    /// @see    ui::core::SchemeTabWidget
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconTabWidgetTest ()
@@ -330,7 +330,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a colour scheme dependent tab bar
     ///
-    /// @see    ui::common::SchemeTabBar
+    /// @see    ui::core::SchemeTabBar
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void schemeIconTabBarTest ()

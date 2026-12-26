@@ -798,7 +798,7 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
-    <name>ui::common::ComponentButton</name>
+    <name>ui::core::ComponentButton</name>
     <message>
         <location filename="../../src/cpp/ui/common/layout/button.hpp" line="150"/>
         <source>Would you like to delete &quot;%1&quot;?</source>
@@ -814,7 +814,7 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
-    <name>ui::common::IpField</name>
+    <name>ui::core::IpField</name>
     <message>
         <location filename="../../src/cpp/ui/common/ipfield.cpp" line="229"/>
         <source>Paste</source>
@@ -837,7 +837,7 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
-    <name>ui::common::LayoutButton</name>
+    <name>ui::core::LayoutButton</name>
     <message>
         <location filename="../../src/cpp/ui/common/layout/button.hpp" line="84"/>
         <source>Delete</source>
@@ -858,7 +858,7 @@ Would you like to pause it or keep it running?</source>
     </message>
 </context>
 <context>
-    <name>ui::common::LayoutGroup</name>
+    <name>ui::core::LayoutGroup</name>
     <message>
         <location filename="../../src/cpp/ui/common/layout/group.cpp" line="81"/>
         <source>Add Route</source>

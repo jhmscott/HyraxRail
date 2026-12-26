@@ -13,7 +13,7 @@
 
 #include <testutils/mockcontroller.hpp>
 
-#include <ui/clock/editauto.hpp>
+#include <ui/app/clock/editauto.hpp>
 
 #include <QtTest>
 
@@ -106,7 +106,7 @@ private slots:
 
         EditAutoDialog dlg{ controllers, NULL };
 
-        auto* items = dlg.findChild<ui::common::TieredDropdown*> (OBJNAME_EDITAUTO_ITEMS);
+        auto* items = dlg.findChild<ui::core::TieredDropdown*> (OBJNAME_EDITAUTO_ITEMS);
 
         QCOMPARE_NE (items, NULL);
 

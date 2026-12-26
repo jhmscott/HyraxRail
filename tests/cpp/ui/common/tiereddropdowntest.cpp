@@ -10,11 +10,11 @@
 
 #include <common.hpp>
 
-#include <ui/common/tiereddropdown.hpp>
+#include <ui/core/tiereddropdown.hpp>
 
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 
 ///////////////////////////////////////////////////////////////////////////////
@@ -30,7 +30,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test adding parent items to a TieredDropdown
     ///
-    /// @see    ui::common::TieredDropdown::addParentItem()
+    /// @see    ui::core::TieredDropdown::addParentItem()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void parentItemTest ()
@@ -51,7 +51,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test the isParentItem() member function
     ///
-    /// @see    ui::common::TieredDropdown::isParentItem()
+    /// @see    ui::core::TieredDropdown::isParentItem()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void isParentItemTest ()
@@ -78,7 +78,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Tests setting a parent item by it's parent index
     ///
-    /// @see    ui::common::TieredDropdown::setParentItemText()
+    /// @see    ui::core::TieredDropdown::setParentItemText()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void setParentItemText ()
@@ -111,7 +111,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test adding children to a gievn parent
     ///
-    /// @see    ui::common::TieredDropdown::addChildItem()
+    /// @see    ui::core::TieredDropdown::addChildItem()
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void addChildToParent ()

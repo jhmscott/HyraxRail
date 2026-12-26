@@ -9,11 +9,11 @@
 
 #include <testutils/ui.hpp>
 
-#include <ui/common/layout/button.hpp>
+#include <ui/app/common/button.hpp>
 
 #include <QtTest>
 
-using namespace ui::common;
+using namespace ui::core;
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Poor man's mocking, fakeit doesn't work with multiple inheritance, which
@@ -49,7 +49,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a button with no menu
     ///
-    /// @see    ui::common::LayoutButton
+    /// @see    ui::core::LayoutButton
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void noMenuTest ()
@@ -59,7 +59,7 @@ private slots:
         QTimer::singleShot (10,
         [&] () -> void
             {
-            QMenu* menu = ui::common::getTopLevelWidget<QMenu> ();
+            QMenu* menu = ui::core::getTopLevelWidget<QMenu> ();
 
             QCOMPARE (menu, NULL);
             });
@@ -84,7 +84,7 @@ private slots:
     ///////////////////////////////////////////////////////////////////////////////
     /// Test a layout button's menu
     ///
-    /// @see    ui::common::LayoutButton
+    /// @see    ui::core::LayoutButton
     ///
     ///////////////////////////////////////////////////////////////////////////////
     void hasMenuTest ()

@@ -16,8 +16,8 @@
 #include <testutils/mockcontroller.hpp>
 #include <testutils/ui.hpp>
 
-#include <ui/trains/editloco.hpp>
-#include <ui/trains/resources.hpp>
+#include <ui/app/trains/editloco.hpp>
+#include <ui/app/trains/resources.hpp>
 
 #include <QLabel>
 #include <QMessageBox>
@@ -49,12 +49,12 @@ static const std::vector<layout::funcInfo>  FUNCS   =
 /// @return     Protocol dropdown, or NULL if not found
 ///
 ///////////////////////////////////////////////////////////////////////////////
-static ui::common::SchemeComboBox* getProtocolDropdown (const EditLocoDialog& dlg)
+static ui::core::SchemeComboBox* getProtocolDropdown (const EditLocoDialog& dlg)
     {
     auto combobox = dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_PROTO,
                                                Qt::FindDirectChildrenOnly);
 
-    return static_cast<ui::common::SchemeComboBox*> (combobox);
+    return static_cast<ui::core::SchemeComboBox*> (combobox);
     }
 
 ///////////////////////////////////////////////////////////////////////////////
@@ -406,7 +406,7 @@ private slots:
         QCOMPARE_NE (label, NULL);
         QCOMPARE (label->text (), controller.getFriendlyName ().c_str ());
 
-        auto* functions = static_cast<ui::common::SchemeComboBox*> (
+        auto* functions = static_cast<ui::core::SchemeComboBox*> (
                                 dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_FUNC_DROPDOWN));
 
         QCOMPARE_NE (functions, NULL);
@@ -459,9 +459,9 @@ private slots:
         auto* add       = dlg.findChild<QPushButton*> (OBJNAME_EDITLOCO_ADD_FUNC);
         auto* trash     = dlg.findChild<QPushButton*> (OBJNAME_EDITLOCO_DELETE_FUNC);
         auto* num       = dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_FUNC_NUM);
-        auto* icon      = static_cast<ui::common::SchemeComboBox*> (
+        auto* icon      = static_cast<ui::core::SchemeComboBox*> (
                                 dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_FUNC_ICON));
-        auto* functions = static_cast<ui::common::SchemeComboBox*> (
+        auto* functions = static_cast<ui::core::SchemeComboBox*> (
                                 dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_FUNC_DROPDOWN));
 
         QCOMPARE_NE (add,       NULL);
@@ -562,7 +562,7 @@ private slots:
         dlg.show ();
 
         auto* trash = dlg.findChild<QPushButton*> (OBJNAME_EDITLOCO_DELETE_FUNC);
-        auto* functions = static_cast<ui::common::SchemeComboBox*> (
+        auto* functions = static_cast<ui::core::SchemeComboBox*> (
                                 dlg.findChild<QComboBox*> (OBJNAME_EDITLOCO_FUNC_DROPDOWN));
 
         QCOMPARE_NE (trash, NULL);
