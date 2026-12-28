@@ -13,6 +13,8 @@
         <file>icons/common/misc/stop.svg</file>
         <file>icons/common/misc/plugs-connected.svg</file>
         <file>icons/common/misc/unplug.svg</file>
+        <file>icons/common/misc/push-pin-on.svg</file>
+        <file>icons/common/misc/push-pin-off.svg</file>
         <file>icons/common/boards/arduino-mega-2560.svg</file>
     </qresource>
 </RCC>

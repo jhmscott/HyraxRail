@@ -57,6 +57,11 @@ PinLabel::PinLabel (layout::gpio gpio) :
     m_info->setFlag (QGraphicsItem::ItemIgnoresTransformations, true);
     m_info->hide ();
 
+    m_pinBtn = new core::SchemeGraphicsButton{ "misc/push-pin", this };
+
+    m_pinBtn->setFlag (QGraphicsItem::ItemIgnoresTransformations, true);
+    m_pinBtn->hide ();
+
     QPoint pt = m_gpio.pin.pos;
 
     switch (m_gpio.pin.dir)
@@ -64,20 +69,27 @@ PinLabel::PinLabel (layout::gpio gpio) :
         case layout::cardinalDirection::NORTH:
             {
             setRotation (90.0);
+
             m_info->setRotation (360.0 - 90.0);
             m_info->setPos (EXPANDED_RECT.left (), -EXPANDED_RECT.top ());
+
+            m_pinBtn->setPos (EXPANDED_RECT.left () + 10, EXPANDED_RECT.top () + 40);
+            m_pinBtn->setRotation (360.0 - 90.0);
+
             break;
             }
         case layout::cardinalDirection::EAST:
             {
             setRotation (180.0);
             m_info->setRotation (360.0 - 180.0);
+            m_pinBtn->setRotation (360.0 - 180.0);
             break;
             }
         case layout::cardinalDirection::SOUTH:
             {
             setRotation (270.0);
             m_info->setRotation (360.0 - 270.0);
+            m_pinBtn->setRotation (360.0 - 270.0);
             break;
             }
         case layout::cardinalDirection::WEST:
@@ -105,36 +117,44 @@ PinLabel::PinLabel (layout::gpio gpio) :
 
 void PinLabel::hoverEnterEvent (QGraphicsSceneHoverEvent* event)
     {
-    m_expanded = true;
+    if (not m_expanded)
+        {
+        m_expanded = true;
 
-    setZValue (1.0);
+        setZValue (1.0);
 
-    m_info->hide ();
-    m_text->hide ();
+        m_info->hide ();
+        m_text->hide ();
+        m_pinBtn->hide ();
 
-    m_anim->stop ();
+        m_anim->stop ();
 
-    m_anim->setStartValue (m_rect);
-    m_anim->setEndValue (EXPANDED_RECT);
-    m_anim->setDuration (ANIMATION_TIME);
-    m_anim->start ();
+        m_anim->setStartValue (m_rect);
+        m_anim->setEndValue (EXPANDED_RECT);
+        m_anim->setDuration (ANIMATION_TIME);
+        m_anim->start ();
+        }
     }
 
 void PinLabel::hoverLeaveEvent (QGraphicsSceneHoverEvent* event)
     {
-    m_expanded = false;
+    if (not m_pinBtn->getState ())
+        {
+        m_expanded = false;
 
-    setZValue (0.0);
+        setZValue (0.0);
 
-    m_info->hide ();
-    m_text->hide ();
+        m_info->hide ();
+        m_text->hide ();
+        m_pinBtn->hide ();
 
-    m_anim->stop ();
+        m_anim->stop ();
 
-    m_anim->setStartValue (m_rect);
-    m_anim->setEndValue (LABEL_RECT);
-    m_anim->setDuration (ANIMATION_TIME);
-    m_anim->start ();
+        m_anim->setStartValue (m_rect);
+        m_anim->setEndValue (LABEL_RECT);
+        m_anim->setDuration (ANIMATION_TIME);
+        m_anim->start ();
+        }
     }
 
 void PinLabel::setRect (const QRectF& rect)
@@ -158,6 +178,7 @@ void PinLabel::animationComplete ()
     if (m_expanded)
         {
         m_info->show ();
+        m_pinBtn->show ();
         }
     else
         {

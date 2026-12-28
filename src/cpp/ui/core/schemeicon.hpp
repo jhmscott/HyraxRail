@@ -1,5 +1,5 @@
 /**
- * @file        common/schemeicon.hpp
+ * @file        core/schemeicon.hpp
  * @brief       Common widget types that automatically update
  *              their icons whenever the color scheme changes
  * @author      Justin Scott
@@ -11,6 +11,8 @@
 #pragma once
 
 #include <common.hpp>
+
+#include <ui/core/graphicsbtn.hpp>
 
 #include <utils/resources.hpp>
 
@@ -357,4 +359,50 @@ private slots:
     void colorSchemeChanged (Qt::ColorScheme scheme);
     };
 
-} // namespace ui::common
+///////////////////////////////////////////////////////////////////////////////
+/// A graphics item button with a scheme dependent icon
+///
+///////////////////////////////////////////////////////////////////////////////
+class SchemeGraphicsButton : public GraphicsButton
+    {
+public:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Constructor
+    ///
+    /// @param[in]  icon        Scheme dependent icon
+    /// @param[in]  parent      Parent item
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    SchemeGraphicsButton (utils::resources::Icon    icon,
+                          QGraphicsItem*            parent = NULL);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Set the icon for this button
+    ///
+    /// @param[in]  icon        Scheme dependent icon
+    ////
+    ///////////////////////////////////////////////////////////////////////////////
+    void setIcon (utils::resources::Icon icon);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the button's icon
+    ///
+    /// @return     icon
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    utils::resources::Icon getIcon () const { return m_icon; }
+
+private:
+    utils::resources::Icon  m_icon;     ////< Scheme icon
+
+private slots:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Handle the change to the color scheme
+    ///
+    /// @param[in]  scheme      New color scheme
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void colorSchemeChanged (Qt::ColorScheme scheme);
+    };
+
+} // namespace ui::core

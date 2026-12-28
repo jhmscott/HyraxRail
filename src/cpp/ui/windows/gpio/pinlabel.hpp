@@ -11,6 +11,8 @@
 
 #include <layout/gpio.hpp>
 
+#include <ui/core/schemeicon.hpp>
+
 #include <ui/windows/gpio/pininfo.hpp>
 
 #include <QGraphicsItem>
@@ -62,14 +64,15 @@ protected:
     virtual void hoverLeaveEvent (QGraphicsSceneHoverEvent* event) override;
 
 private:
-    layout::gpio            m_gpio;             ///< GPIO pin information
-    QRectF                  m_rect;             ///< Item rect
-    QGraphicsPolygonItem*   m_background;       ///< Label background
-    QGraphicsLineItem*      m_line;             ///< Line from pin to label
-    QPropertyAnimation*     m_anim;             ///< Label expansion animation
-    QGraphicsTextItem*      m_text;             ///< Pin label
-    PinInfo*                m_info;             ///< Expanded pin information
-    bool                    m_expanded = false; ///< True if pin is expanded
+    layout::gpio                m_gpio;             ///< GPIO pin information
+    QRectF                      m_rect;             ///< Item rect
+    QGraphicsPolygonItem*       m_background;       ///< Label background
+    QGraphicsLineItem*          m_line;             ///< Line from pin to label
+    QPropertyAnimation*         m_anim;             ///< Label expansion animation
+    QGraphicsTextItem*          m_text;             ///< Pin label
+    PinInfo*                    m_info;             ///< Expanded pin information
+    core::SchemeGraphicsButton* m_pinBtn;           ///< Button to pin to the expanded state
+    bool                        m_expanded = false; ///< True if pin is expanded
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Paint the item. Default implementation that just paints children

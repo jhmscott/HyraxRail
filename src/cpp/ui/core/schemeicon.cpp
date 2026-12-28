@@ -262,4 +262,26 @@ void SchemeToolbar::colorSchemeChanged (Qt::ColorScheme scheme)
         }
     }
 
+SchemeGraphicsButton::SchemeGraphicsButton (utils::resources::Icon  icon,
+                                            QGraphicsItem*          parent) :
+    GraphicsButton (icon.toPaths (qApp->styleHints ()->colorScheme ()), parent),
+    m_icon (std::move (icon))
+    {
+    connect (qApp->styleHints (),
+            &QStyleHints::colorSchemeChanged,
+             this,
+            &SchemeGraphicsButton::colorSchemeChanged);
+    }
+
+void SchemeGraphicsButton::setIcon (utils::resources::Icon icon)
+    {
+    m_icon = std::move (icon);
+    GraphicsButton::setIcon (m_icon.toPaths (qApp->styleHints ()->colorScheme ()));
+    }
+
+void SchemeGraphicsButton::colorSchemeChanged (Qt::ColorScheme scheme)
+    {
+    GraphicsButton::setIcon (m_icon.toPaths (scheme));
+    }
+
 } // namespace ui::common

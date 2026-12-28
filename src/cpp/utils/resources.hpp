@@ -14,6 +14,8 @@
 #include <QIcon>
 #include <QString>
 
+#include <optional>
+
 /// Helper functions for resolving resource paths
 namespace utils::resources
 {
@@ -123,6 +125,13 @@ inline QString makePath (type type, const QString& path)
 class Icon
     {
 public:
+    struct paths
+        {
+        std::optional<QString> def;     ///< Default icon
+        std::optional<QString> on;      ///< On state
+        std::optional<QString> off;     ///< Off state
+        };
+
     ///////////////////////////////////////////////////////////////////////////////
     /// Default constructor
     ///
@@ -152,6 +161,14 @@ public:
     /// Default copy behaviour
     implicit Icon (const Icon&) = default;
     implicit Icon& operator= (const Icon&) = default;
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the set of paths for this icon in a given colour scheme
+    ///
+    /// @return     Icon resource paths
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    paths toPaths (Qt::ColorScheme scheme) const;
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Create a QIcon for a given colour scheme

@@ -1,0 +1,100 @@
+/**
+ * @file        core/graphicsbtn.hpp
+ * @brief       Graphics item that behaves like an SVG based toggle push button
+ * @author      Justin Scott
+ * @date        2026-12-28
+ *
+ * @copyright   Copyright (c) 2026 Justin Scott
+ */
+
+#pragma once
+
+#include <utils/resources.hpp>
+
+#include <QGraphicsSvgItem>
+
+namespace ui::core
+{
+
+///////////////////////////////////////////////////////////////////////////////
+/// Graphics item that behaves like an SVG based toggle push button
+///
+///////////////////////////////////////////////////////////////////////////////
+class GraphicsButton : public QGraphicsSvgItem
+    {
+    Q_OBJECT
+public:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Constructor
+    ///
+    /// @param[in]  icon        Paths to the icon files
+    /// @param[in]  parent      Parent graphics item
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    GraphicsButton (utils::resources::Icon::paths   icon,
+                    QGraphicsItem*                  parent = NULL);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the toggle state
+    ///
+    /// @return     Toggle state
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    bool getState () const { return m_state; }
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Set the button toggle state
+    ///
+    /// @param[in]  state       New button state
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void setState (bool state);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the paths for the icon files
+    ///
+    /// @return     Icon paths
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    utils::resources::Icon::paths getIcon () const { return m_icon; }
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Set the paths for the icon files
+    ///
+    /// @param[in]  icon    Icon paths
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void setIcon (utils::resources::Icon::paths icon);
+
+signals:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Signals the user has clicked the button
+    ///
+    /// @param[in]  state       Toggle state
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void clicked (bool state);
+
+protected:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Mouse press event
+    ///
+    /// @param[in]  event       Mouse press event
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void mousePressEvent (QGraphicsSceneMouseEvent* event) override;
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Mouse release event
+    ///
+    /// @param[in]  event       Mouse release event
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void mouseReleaseEvent (QGraphicsSceneMouseEvent* event) override;
+
+private:
+    utils::resources::Icon::paths   m_icon;             ///< Icon paths
+    bool                            m_pressed   = false;///< True if the button is currently pressed
+    bool                            m_state     = false;///< Button toggle state
+    };
+} //namespace ui::core

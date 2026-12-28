@@ -38,4 +38,5 @@
     "cSpell.ignoreRegExpList": [
         "file-path"
     ],
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
 }
