@@ -2,14 +2,18 @@
 
 # HyraxRail
 
-Hyrax Rail is a cross platform model train controller app, based on QT 6, using QWidgets. The main principles of it's design are as follows:
+Hyrax Rail is a cross platform model train controller app, based on Qt 6, using QWidgets. The main principles of it's design are as follows:
 
-* Cross Platform : Rely on QT as much as possible to maintain portability
+* Cross Platform : Rely on Qt as much as possible to maintain portability
 * Zero config : Pull as many settings from the controller as possible to make use plug and play
 * Extendable : It should be possible to add new models of controller without changing the UI code
 
 [![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)](https://www.qt.io)
 [![Apache 2.0 License](https://img.shields.io/badge/license-Apache%20License%202.0-blue)](https://www.apache.org/licenses/LICENSE-2.0)
+
+## Documentation
+
+Design level documentation is stored in an [Obsidian Vault](./design/obsidian/). Third party interfaces and documentation are stored in [design/external](./design/external/). The code level documentation is provided via Doxygen and can be generated on demand via the [DOXYFILE](./DOXYFILE), with an automated deployment [planned](https://github.com/jhmscott/HyraxRail/issues/8).
 
 ## Controller Support
 

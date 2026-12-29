@@ -1,3 +1,5 @@
+# Overview
+
 Landing page for the Hyrax Rail Obsidian. This serves as the design notes for the application.
 
 ## Architecture  
@@ -12,51 +14,24 @@ columns 1
 
 block:UI
 
-columns 6
-
-  
-
-UILabel["UI"]:6
-
+UILabel["UI"]:3
 style UILabel fill:transparent,stroke:none;
 
-  
+columns 3
 
-Actuators
+App
 
-Clock
+space
 
-Config
+Windows
 
-Routes
+space 
 
-Sensors
+Core
 
-Trains
-
-  
-
-space:6
-
-  
-
-space:1
-
-Common:4
-
-  
-
-Common --> Actuators
-
-Common --> Clock
-
-Common --> Config
-
-Common --> Routes
-
-Common --> Sensors
-
-Common --> Trains
+Core --> App
+Core --> Windows
+Windows --> App
 
 end
 
