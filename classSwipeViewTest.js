@@ -1,0 +1,25 @@
+var classSwipeViewTest =
+[
+    [ "fastSwipeTest", "classSwipeViewTest.html#a6568fc2201cea10142bd1b6aeb9fb3ee", null ],
+    [ "smallSwipeTest", "classSwipeViewTest.html#a0141781a0285c5d89a37fa0d1bfaf0cf", null ],
+    [ "swipeNextEndTest", "classSwipeViewTest.html#ac168b889daec27c291c081dff952a4ad", null ],
+    [ "swipeNextEndTouchPadTest", "classSwipeViewTest.html#a32f947d2a249eb09370957945e507778", null ],
+    [ "swipeNextSnapBackTest", "classSwipeViewTest.html#a3c4deb616622d7f71b29959df4e5ff03", null ],
+    [ "swipeNextSnapBackTest_data", "classSwipeViewTest.html#aa5390402fba38471352dda1a42adf3c6", null ],
+    [ "swipeNextSnapBackTouchPadTest", "classSwipeViewTest.html#af52e3d266cdd1b03a3c41a209c65167d", null ],
+    [ "swipeNextSnapBackTouchPadTest_data", "classSwipeViewTest.html#ae5cc7b191c4888bfffea1bd5a852fd52", null ],
+    [ "swipeNextTest", "classSwipeViewTest.html#ad40368d1b23d4e46a62765e5fb18427c", null ],
+    [ "swipeNextTest_data", "classSwipeViewTest.html#a758e22393cb9e8edc95532cfb6d2d98a", null ],
+    [ "swipeNextTouchPadTest", "classSwipeViewTest.html#a07bc207419419d64f42182c910844111", null ],
+    [ "swipeNextTouchPadTest_data", "classSwipeViewTest.html#a27fe3a6514dd649ff10d4563bedb4bd1", null ],
+    [ "swipePreviousSnapBackTest", "classSwipeViewTest.html#a64d308a9e4be0ce276b03ac7b9e39f9a", null ],
+    [ "swipePreviousSnapBackTest_data", "classSwipeViewTest.html#af493f22b637aca69a18106db1ca3081a", null ],
+    [ "swipePreviousSnapBackTouchPadTest", "classSwipeViewTest.html#ace0b00d14de619fdf353b405fc7d62b2", null ],
+    [ "swipePreviousSnapBackTouchPadTest_data", "classSwipeViewTest.html#ac14c50df10095ff47780efe9493f3ea9", null ],
+    [ "swipePreviousStartTest", "classSwipeViewTest.html#a601a37c6543e7b6a752b7e4364cfb887", null ],
+    [ "swipePreviousStartTouchPadTest", "classSwipeViewTest.html#ac1870ae7efb857cb339fbd191778fa4e", null ],
+    [ "swipePreviousTest", "classSwipeViewTest.html#a4cb80d5fcaac25417eb39b86a01c868c", null ],
+    [ "swipePreviousTest_data", "classSwipeViewTest.html#a98cb1f257f0c5782018a1718df8cde77", null ],
+    [ "swipePreviousTouchPadTest", "classSwipeViewTest.html#a943ba74b9fcefbd5a0603c7803720a8b", null ],
+    [ "swipePreviousTouchPadTest_data", "classSwipeViewTest.html#a28dee4d75af0c834a7baa3b0f78e4140", null ]
+];

@@ -1,0 +1,4 @@
+var namespaceui_1_1lang_1_1apple_1_1anonymous__namespace_02lang_8mm_03 =
+[
+    [ "LanguageClientImpl", "classui_1_1lang_1_1apple_1_1anonymous__namespace_02lang_8mm_03_1_1LanguageClientImpl.html", "classui_1_1lang_1_1apple_1_1anonymous__namespace_02lang_8mm_03_1_1LanguageClientImpl" ]
+];
