@@ -12,12 +12,7 @@ on:
     branches: [ "main" ]
 
 env:
-  # Path to the solution file relative to the root of the project.
-  SOLUTION_FILE_PATH: ./visualstudio
-
-  # Configuration type to build.
-  # You can convert this to a build matrix if you need coverage of multiple configuration types.
-  # https://docs.github.com/actions/learn-github-actions/managing-complex-workflows#using-a-build-matrix
+  SOLUTION_FILE_PATH: ./visualstudio/HyraxRail.sln
   BUILD_CONFIGURATION: Release
 
 permissions:
@@ -32,13 +27,34 @@ jobs:
 
     - name: Add MSBuild to PATH
       uses: microsoft/setup-msbuild@v1.0.2
+    - name: Install Qt
+      id: install-qt
+      uses: jurplel/install-qt-action@v4
+      with:
+        version: '6.11.0'
+        host: 'windows'
+        target: 'desktop'
+        arch: 'win64_msvc2022_64'
+        modules: 'qtmultimedia qtserialport'
+        cache: 'true'
+    - name: Download and Install Qt VS Tools
+      shell: pwsh
+      run: |
+        $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+        $vsPath = & $vswhere -latest -products * -property installationPath
+        $vsixInstaller = Join-Path $vsPath "Common7\IDE\VSIXInstaller.exe"
 
-    - name: Restore NuGet packages
-      working-directory: ${{env.GITHUB_WORKSPACE}}
-      run: nuget restore ${{env.SOLUTION_FILE_PATH}}
+        $vsixUrl = "https://qt.io"
+        $vsixFile = "$env:TEMP\qt-vsaddin.vsix"
+        Invoke-WebRequest -Uri $vsixUrl -OutFile $vsixFile
+
+        Start-Process -FilePath $vsixInstaller -ArgumentList "/quiet", $vsixFile -Wait -NoNewWindow
+
+    - name: Set QtMsBuild environment variable
+      shell: pwsh
+      run: |
+        echo "QTDIR=${{ steps.install-qt.outputs.qt-root-dir }}" >> $env:GITHUB_ENV
 
     - name: Build
       working-directory: ${{env.GITHUB_WORKSPACE}}
-      # Add additional options to the MSBuild command line here (like platform or verbosity level).
-      # See https://docs.microsoft.com/visualstudio/msbuild/msbuild-command-line-reference
-      run: msbuild /m /p:Configuration=${{env.BUILD_CONFIGURATION}} ${{env.SOLUTION_FILE_PATH}}
+      run: msbuild /m /p:Configuration=${{env.BUILD_CONFIGURATION}} ${{env.SOLUTION_FILE_PATH}} /p:QtMsBuild="%LOCALAPPDATA%\QtMsBuild"
