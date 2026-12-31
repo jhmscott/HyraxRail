@@ -4,5 +4,5 @@ var structutils_1_1device_1_1deviceInfo =
     [ "operator!=", "structutils_1_1device_1_1deviceInfo.html#a0d480437b58988ed4f743e7e5d561c18", null ],
     [ "operator==", "structutils_1_1device_1_1deviceInfo.html#ac51acdd4bbe01a06cc782cee03325369", null ],
     [ "info", "structutils_1_1device_1_1deviceInfo.html#a6aa2455c10947b1985de478b6efa68fd", null ],
-    [ "type", "structutils_1_1device_1_1deviceInfo.html#ac97149825eccb4408b8de37fd2df7705", null ]
+    [ "type", "structutils_1_1device_1_1deviceInfo.html#af6e102d50786c47c739c4994431bb367", null ]
 ];

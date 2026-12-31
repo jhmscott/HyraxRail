@@ -27,6 +27,6 @@ var searchData=
   ['pressbuttontest_5fdata_24',['pressButtonTest_data',['../classActuatorButtonTest.html#ae31431d40ea7f27e26cb8e2a0e88cc99',1,'ActuatorButtonTest']]],
   ['protocol_5fdefine_25',['PROTOCOL_DEFINE',['../classtestutils_1_1MockControllerProtocol.html#a7e8755e04139023c6b769d42f3b96407',1,'testutils::MockControllerProtocol']]],
   ['protocolbase_26',['ProtocolBase',['../classcontrol_1_1ProtocolBase.html#a3134d7e93e3647623bedfc073fb04e56',1,'control::ProtocolBase']]],
-  ['protocolmetaclassbase_27',['ProtocolMetaClassBase',['../classcontrol_1_1ProtocolMetaClassBase.html#a794d7008fd2d369ccd0ac10aab72e8b9',1,'control::ProtocolMetaClassBase::ProtocolMetaClassBase()'],['../classcontrol_1_1ProtocolMetaClass.html#a794d7008fd2d369ccd0ac10aab72e8b9',1,'control::ProtocolMetaClass::ProtocolMetaClassBase()']]],
+  ['protocolmetaclassbase_27',['ProtocolMetaClassBase',['../classcontrol_1_1ProtocolMetaClassBase.html#a8026844c8eae2e51dea4f72dd6b1e540',1,'control::ProtocolMetaClassBase::ProtocolMetaClassBase()'],['../classcontrol_1_1ProtocolMetaClass.html#a8026844c8eae2e51dea4f72dd6b1e540',1,'control::ProtocolMetaClass::ProtocolMetaClassBase()']]],
   ['protocoltask_28',['ProtocolTask',['../classcontrol_1_1ConnectionWorkerThread_1_1ProtocolTask.html#aa54880c8ec2bcb805fd07e743cd6dc88',1,'control::ConnectionWorkerThread::ProtocolTask']]]
 ];

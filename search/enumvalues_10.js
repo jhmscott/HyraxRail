@@ -12,10 +12,10 @@ var searchData=
   ['txt_9',['TXT',['../classui_1_1config_1_1RichTextDialog.html#a93a0685604316a1bc143b52bc32d1982a5956a437e724cdfc8b1c70dc7bdeebcb',1,'ui::config::RichTextDialog']]],
   ['type_5fdaily_5falarm_10',['TYPE_DAILY_ALARM',['../classcontrol_1_1AutomationCondition.html#ac45845d55161de2b6a124cd32e4c584da8dc8090259448c00ed9b37a1133a1ea7',1,'control::AutomationCondition']]],
   ['type_5fmonthly_5falarm_11',['TYPE_MONTHLY_ALARM',['../classcontrol_1_1AutomationCondition.html#ac45845d55161de2b6a124cd32e4c584da1931580f0bc7d4232081da658f0799e7',1,'control::AutomationCondition']]],
-  ['type_5fserial_12',['TYPE_SERIAL',['../namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6baaab09215983509897e51c273500dcf35',1,'utils::device']]],
-  ['type_5ftcp_13',['TYPE_TCP',['../namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6ba732b17e24d2491980a8701a46ad8e6b7',1,'utils::device']]],
+  ['type_5fserial_12',['TYPE_SERIAL',['../namespaceutils_1_1device.html#ab26933cffbb60959eff767605bf19f8eaaab09215983509897e51c273500dcf35',1,'utils::device']]],
+  ['type_5ftcp_13',['TYPE_TCP',['../namespaceutils_1_1device.html#ab26933cffbb60959eff767605bf19f8ea732b17e24d2491980a8701a46ad8e6b7',1,'utils::device']]],
   ['type_5ftimer_14',['TYPE_TIMER',['../classcontrol_1_1AutomationCondition.html#ac45845d55161de2b6a124cd32e4c584da3814789e3211864e7a5395b94770e275',1,'control::AutomationCondition']]],
-  ['type_5fudp_15',['TYPE_UDP',['../namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6bacc256233f1a7226f06e83887d6db0e8d',1,'utils::device']]],
-  ['type_5funsupported_16',['TYPE_UNSUPPORTED',['../namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6ba1694a0e2f33c56b2e35ab91e00200530',1,'utils::device']]],
+  ['type_5fudp_15',['TYPE_UDP',['../namespaceutils_1_1device.html#ab26933cffbb60959eff767605bf19f8eacc256233f1a7226f06e83887d6db0e8d',1,'utils::device']]],
+  ['type_5funsupported_16',['TYPE_UNSUPPORTED',['../namespaceutils_1_1device.html#ab26933cffbb60959eff767605bf19f8ea1694a0e2f33c56b2e35ab91e00200530',1,'utils::device']]],
   ['type_5fweekly_5falarm_17',['TYPE_WEEKLY_ALARM',['../classcontrol_1_1AutomationCondition.html#ac45845d55161de2b6a124cd32e4c584dadd3ec39fbe3a615c17566f62966e87a2',1,'control::AutomationCondition']]]
 ];

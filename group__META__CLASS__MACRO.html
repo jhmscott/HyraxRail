@@ -133,10 +133,10 @@ Macros</h2></td></tr>
 <div class="line">        <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classcontrol_1_1ControllerMetaClassBase.html">control::ControllerMetaClassBase</a>&amp; getMetaClassStatic () { <span class="keywordflow">return</span> meta; } \</div>
 <div class="line">        <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classcontrol_1_1ControllerMetaClassBase.html">control::ControllerMetaClassBase</a>&amp; getMetaClass ()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> meta; } \</div>
 <div class="line">    <span class="keyword">private</span>:\</div>
-<div class="line">        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> control::ControllerMetaClass&lt;type&gt; meta{ #<a class="code hl_enumeration" href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b">type</a>, (friendlyName), <a class="code hl_function" href="namespacecontrol_1_1controllerbase__internal.html#a9141b22e16466b9df1430cb096df08a0">control::controllerbase_internal::makeProtocolList&lt;__VA_ARGS__&gt;</a> () };</div>
+<div class="line">        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> control::ControllerMetaClass&lt;type&gt; meta{ #<a class="code hl_enumeration" href="namespaceutils_1_1resources.html#a26540ab0bc809acdd5bfffe15eae55a1">type</a>, (friendlyName), <a class="code hl_function" href="namespacecontrol_1_1controllerbase__internal.html#a9141b22e16466b9df1430cb096df08a0">control::controllerbase_internal::makeProtocolList&lt;__VA_ARGS__&gt;</a> () };</div>
 <div class="ttc" id="aclasscontrol_1_1ControllerMetaClassBase_html"><div class="ttname"><a href="classcontrol_1_1ControllerMetaClassBase.html">control::ControllerMetaClassBase</a></div><div class="ttdef"><b>Definition</b> <a href="meta_8hpp_source.html#l00074">meta.hpp:75</a></div></div>
 <div class="ttc" id="anamespacecontrol_1_1controllerbase__internal_html_a9141b22e16466b9df1430cb096df08a0"><div class="ttname"><a href="namespacecontrol_1_1controllerbase__internal.html#a9141b22e16466b9df1430cb096df08a0">control::controllerbase_internal::makeProtocolList</a></div><div class="ttdeci">protocolMetaList makeProtocolList()</div><div class="ttdef"><b>Definition</b> <a href="control_2controllers_2base_8hpp_source.html#l00061">base.hpp:61</a></div></div>
-<div class="ttc" id="anamespaceutils_1_1device_html_a56b8ca327c7da7e8cd0f52459e7d7b6b"><div class="ttname"><a href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b">utils::device::type</a></div><div class="ttdeci">type</div><div class="ttdoc">device type</div><div class="ttdef"><b>Definition</b> <a href="device_8hpp_source.html#l00031">device.hpp:32</a></div></div>
+<div class="ttc" id="anamespaceutils_1_1resources_html_a26540ab0bc809acdd5bfffe15eae55a1"><div class="ttname"><a href="namespaceutils_1_1resources.html#a26540ab0bc809acdd5bfffe15eae55a1">utils::resources::type</a></div><div class="ttdeci">type</div><div class="ttdoc">Resource type.</div><div class="ttdef"><b>Definition</b> <a href="utils_2resources_8hpp_source.html#l00072">resources.hpp:73</a></div></div>
 </div><!-- fragment --><p>Add this macro the defintion of your controller class to associate with a meta class, giving this modules the ability to construct it programmatically</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -169,7 +169,7 @@ Macros</h2></td></tr>
 <div class="line">    <span class="keyword">static</span> <span class="keyword">const</span> WindowClass&amp; getWindowClassStatic () { <span class="keywordflow">return</span> meta; } \</div>
 <div class="line">    <span class="keyword">virtual</span> <span class="keyword">const</span> WindowClass&amp; getWindowClass ()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> meta; } \</div>
 <div class="line"><span class="keyword">private</span>:\</div>
-<div class="line">    <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> WindowClass meta{ L ## #<a class="code hl_enumeration" href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b">type</a>, &amp;type::wndProc };</div>
+<div class="line">    <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> WindowClass meta{ L ## #<a class="code hl_enumeration" href="namespaceutils_1_1resources.html#a26540ab0bc809acdd5bfffe15eae55a1">type</a>, &amp;type::wndProc };</div>
 </div><!-- fragment --><p>Create a win32 window meta class instance for a given class</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -254,16 +254,16 @@ Macros</h2></td></tr>
 <div class="line">        <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classcontrol_1_1ProtocolMetaClassBase.html">control::ProtocolMetaClassBase</a>&amp; getMetaClassStatic () { <span class="keywordflow">return</span> meta; } \</div>
 <div class="line">        <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classcontrol_1_1ProtocolMetaClassBase.html">control::ProtocolMetaClassBase</a>&amp; getMetaClass ()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> meta; } \</div>
 <div class="line">    <span class="keyword">private</span>:\</div>
-<div class="line">        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> control::ProtocolMetaClass&lt;type&gt; meta{ #<a class="code hl_enumeration" href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b">type</a>, (friendlyName), (defaultType), (defaultPort), { __VA_ARGS__ } };</div>
+<div class="line">        <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keyword">const</span> control::ProtocolMetaClass&lt;type&gt; meta{ #<a class="code hl_enumeration" href="namespaceutils_1_1resources.html#a26540ab0bc809acdd5bfffe15eae55a1">type</a>, (friendlyName), (defaultType), (defaultPort), { __VA_ARGS__ } };</div>
 <div class="ttc" id="aclasscontrol_1_1ProtocolMetaClassBase_html"><div class="ttname"><a href="classcontrol_1_1ProtocolMetaClassBase.html">control::ProtocolMetaClassBase</a></div><div class="ttdef"><b>Definition</b> <a href="control_2protocols_2base_8hpp_source.html#l00090">base.hpp:91</a></div></div>
 </div><!-- fragment --><p>Add this macro the defintion of your protocol class to associate with a meta class, giving this module the ability to construct it programmatically</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">type</td><td>The controller type. This becomes the unique key for the controller </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">friendlyName</td><td>The name you wish to use for this controller in the UI </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">defaultType</td><td>Default device type (<a class="el" href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b" title="device type">utils::device::type</a>) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">defaultType</td><td>Default device type (utils::device::type) </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">defaultPort</td><td>Default port number. Use NO_DEFAULT_PORT to not populate this automatically in the UI. N/A for COM ports </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">...</td><td>Variadic list of supported device types (<a class="el" href="namespaceutils_1_1device.html#a56b8ca327c7da7e8cd0f52459e7d7b6b" title="device type">utils::device::type</a>) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">...</td><td>Variadic list of supported device types (utils::device::type) </td></tr>
   </table>
   </dd>
 </dl>
