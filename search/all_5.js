@@ -71,7 +71,7 @@ var searchData=
   ['digitalclock_68',['DigitalClock',['../classui_1_1clock_1_1DigitalClock.html',1,'ui::clock::DigitalClock'],['../classui_1_1clock_1_1DigitalClock.html#adba8787ac24d61abf2cfcccc23ec1fda',1,'ui::clock::DigitalClock::DigitalClock()']]],
   ['digitalclock_2ecpp_69',['digitalclock.cpp',['../digitalclock_8cpp.html',1,'']]],
   ['digitalclock_2ehpp_70',['digitalclock.hpp',['../digitalclock_8hpp.html',1,'']]],
-  ['dir_71',['dir',['../structlayout_1_1pin.html#a8999e2257e540a5b8cdcaee7c27ebadf',1,'layout::pin']]],
+  ['dir_71',['dir',['../structlayout_1_1pin__t.html#aeef364aefe3e591de59cea17f933573a',1,'layout::pin_t']]],
   ['disabledslidertest_72',['disabledSliderTest',['../classTouchSliderTest.html#a18af115293d79cdbb3737e461d6da91f',1,'TouchSliderTest']]],
   ['disconnected_73',['disconnected',['../classcontrol_1_1ControllerManager.html#adb200d6db689945516803d9b6576e1f7',1,'control::ControllerManager::disconnected()'],['../classui_1_1trains_1_1LocoControlPanel.html#abab5b64826cde4fad080a63cf843db1b',1,'ui::trains::LocoControlPanel::disconnected()']]],
   ['dismiss_2ecpp_74',['dismiss.cpp',['../dismiss_8cpp.html',1,'']]],

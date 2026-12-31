@@ -11,7 +11,7 @@ var searchData=
   ['device_8',['device',['../structcontrol_1_1createControllerInfo.html#aff25d8b6c69651abac8e4d9dd222ff36',1,'control::createControllerInfo']]],
   ['dial_9',['dial',['../structanonymous__namespace_02analogclock_8cpp_03_1_1clockFace.html#afa5aab4a68f6f0403deff01c91e4d9d6',1,'anonymous_namespace{analogclock.cpp}::clockFace']]],
   ['dialratio_10',['dialRatio',['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial.html#acce464f067c19e9445f555344d2d4a95',1,'anonymous_namespace{analogclock.cpp}::dial']]],
-  ['dir_11',['dir',['../structlayout_1_1pin.html#a8999e2257e540a5b8cdcaee7c27ebadf',1,'layout::pin']]],
+  ['dir_11',['dir',['../structlayout_1_1pin__t.html#aeef364aefe3e591de59cea17f933573a',1,'layout::pin_t']]],
   ['doonce_12',['doOnce',['../classcontrol_1_1AutomationTask.html#a34c6ff7c349a3e2f4fe85b988b9d1f42',1,'control::AutomationTask']]],
   ['duration_13',['duration',['../structutils_1_1draw_1_1DebugDrawable_1_1frameInfo.html#a2e6e2b8034b11788a47e370e00b80ea1',1,'utils::draw::DebugDrawable::frameInfo']]]
 ];

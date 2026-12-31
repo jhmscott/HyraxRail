@@ -14,5 +14,5 @@ var searchData=
   ['appname_11',['appName',['../structtestutils_1_1localeInfo.html#aa9ba0c7535d3ffe34fc2aa50b6d3a447',1,'testutils::localeInfo']]],
   ['arg_12',['arg',['../structcontrol_1_1ECoSProtocol_1_1replyLine.html#a6454fbd8d6cae667d6de7c6db269c66a',1,'control::ECoSProtocol::replyLine']]],
   ['arg_5fstrings_13',['ARG_STRINGS',['../namespacecontrol.html#a2be2c3cbce1044f9133e06903fd8544f',1,'control']]],
-  ['assignee_14',['assignee',['../structlayout_1_1gpio.html#ab52188db053f2fcfcd29273800cfec1e',1,'layout::gpio']]]
+  ['assignee_14',['assignee',['../structlayout_1_1gpio__t.html#a16e90d77944bff2747e21a78058061cc',1,'layout::gpio_t']]]
 ];

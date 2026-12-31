@@ -114,7 +114,7 @@ var hierarchy =
     [ "layout::funcInfo", "structlayout_1_1funcInfo.html", null ],
     [ "control::AutomationItem::function", "structcontrol_1_1AutomationItem_1_1function.html", null ],
     [ "ui::trains::resources::functionInfo", "structui_1_1trains_1_1resources_1_1functionInfo.html", null ],
-    [ "layout::gpio", "structlayout_1_1gpio.html", null ],
+    [ "layout::gpio_t", "structlayout_1_1gpio__t.html", null ],
     [ "layout::gpioCapability", "structlayout_1_1gpioCapability.html", [
       [ "layout::analogCapability", "structlayout_1_1analogCapability.html", null ],
       [ "layout::i2cCapability", "structlayout_1_1i2cCapability.html", null ],
@@ -171,7 +171,7 @@ var hierarchy =
       [ "ca.justinlab.hyraxrail.BackAnimation", "classca_1_1justinlab_1_1hyraxrail_1_1BackAnimation.html", null ]
     ] ],
     [ "utils::resources::Icon::paths", "structutils_1_1resources_1_1Icon_1_1paths.html", null ],
-    [ "layout::pin", "structlayout_1_1pin.html", null ],
+    [ "layout::pin_t", "structlayout_1_1pin__t.html", null ],
     [ "utils::Pinger", "classutils_1_1Pinger.html", null ],
     [ "utils::anonymous_namespace{pinger.cpp}::PingerImpl", "classutils_1_1anonymous__namespace_02pinger_8cpp_03_1_1PingerImpl.html", [
       [ "utils::anonymous_namespace{pinger.cpp}::IPv4PingerPosix", "classutils_1_1anonymous__namespace_02pinger_8cpp_03_1_1IPv4PingerPosix.html", null ],
@@ -468,7 +468,7 @@ var hierarchy =
     [ "control::ECoSProtocol::range", "structcontrol_1_1ECoSProtocol_1_1range.html", null ],
     [ "control::ECoSProtocol::reply", "structcontrol_1_1ECoSProtocol_1_1reply.html", null ],
     [ "control::ECoSProtocol::replyLine", "structcontrol_1_1ECoSProtocol_1_1replyLine.html", null ],
-    [ "layout::gpio::reserved_t", "structlayout_1_1gpio_1_1reserved__t.html", null ],
+    [ "layout::gpio_t::reserved_t", "structlayout_1_1gpio__t_1_1reserved__t.html", null ],
     [ "layout::resolution", "structlayout_1_1resolution.html", null ],
     [ "control::workthread_internal::resolveImpl< T >", "structcontrol_1_1workthread__internal_1_1resolveImpl.html", null ],
     [ "control::workthread_internal::resolveImpl< std::future< T > >", "structcontrol_1_1workthread__internal_1_1resolveImpl_3_01std_1_1future_3_01T_01_4_01_4.html", null ],
@@ -508,7 +508,7 @@ var hierarchy =
     [ "utils::traits::tupleHasType< T, std::tuple< Ts... > >", "structutils_1_1traits_1_1tupleHasType.html", [
       [ "utils::traits::tupleHasType< T, std::tuple< U, Ts... > >", "structutils_1_1traits_1_1tupleHasType_3_01T_00_01std_1_1tuple_3_01U_00_01Ts_8_8_8_01_4_01_4.html", null ]
     ] ],
-    [ "layout::gpio::unused_t", "structlayout_1_1gpio_1_1unused__t.html", null ],
+    [ "layout::gpio_t::unused_t", "structlayout_1_1gpio__t_1_1unused__t.html", null ],
     [ "utils::traits::variantToTuple< Variant >", "structutils_1_1traits_1_1variantToTuple.html", null ],
     [ "utils::traits::variantToTuple< std::variant< Args... > >", "structutils_1_1traits_1_1variantToTuple_3_01std_1_1variant_3_01Args_8_8_8_01_4_01_4.html", null ],
     [ "std::vector< T >", null, [

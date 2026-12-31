@@ -5,7 +5,7 @@ var searchData=
   ['rectindex_2',['RectIndex',['../classanonymous__namespace_02analogclock_8cpp_03_1_1RectIndex.html',1,'anonymous_namespace{analogclock.cpp}']]],
   ['reply_3',['reply',['../structcontrol_1_1ECoSProtocol_1_1reply.html',1,'control::ECoSProtocol']]],
   ['replyline_4',['replyLine',['../structcontrol_1_1ECoSProtocol_1_1replyLine.html',1,'control::ECoSProtocol']]],
-  ['reserved_5ft_5',['reserved_t',['../structlayout_1_1gpio_1_1reserved__t.html',1,'layout::gpio']]],
+  ['reserved_5ft_5',['reserved_t',['../structlayout_1_1gpio__t_1_1reserved__t.html',1,'layout::gpio_t']]],
   ['resolution_6',['resolution',['../structlayout_1_1resolution.html',1,'layout']]],
   ['resolveimpl_7',['resolveImpl',['../structcontrol_1_1workthread__internal_1_1resolveImpl.html',1,'control::workthread_internal']]],
   ['resolveimpl_3c_20std_3a_3afuture_3c_20t_20_3e_20_3e_8',['resolveImpl&lt; std::future&lt; T &gt; &gt;',['../structcontrol_1_1workthread__internal_1_1resolveImpl_3_01std_1_1future_3_01T_01_4_01_4.html',1,'control::workthread_internal']]],

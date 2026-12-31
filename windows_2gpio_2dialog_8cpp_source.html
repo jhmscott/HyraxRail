@@ -108,7 +108,7 @@ $(function(){initNavTree('windows_2gpio_2dialog_8cpp_source.html','',''); });
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceui_1_1gpio.html">ui::gpio</a></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>{</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">static</span> <span class="keyword">const</span> layout::pin ARDUINO_MEGA_2560_PINS[] =</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">static</span> <span class="keyword">const</span> layout::pin_t ARDUINO_MEGA_2560_PINS[] =</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    {</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        {</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <a class="code hl_typedef" href="namespacelayout.html#a9ec0d6449f2e7e4dd4955f7243143616">layout::capabilityList</a></div>
@@ -336,11 +336,11 @@ $(function(){initNavTree('windows_2gpio_2dialog_8cpp_source.html','',''); });
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span> </div>
 <div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    toolbar-&gt;setIconSize ({ 15, 15 });</div>
 <div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span> </div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    <a class="code hl_struct" href="structlayout_1_1gpio.html">layout::gpio</a> <a class="code hl_namespace" href="namespaceui_1_1gpio.html">gpio</a>;</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    <a class="code hl_struct" href="structlayout_1_1gpio__t.html">layout::gpio_t</a> <a class="code hl_namespace" href="namespaceui_1_1gpio.html">gpio</a>;</div>
 <div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span> </div>
 <div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    scene-&gt;addItem (<span class="keyword">new</span> QGraphicsSvgItem{ <span class="stringliteral">&quot;:/icons/common/boards/arduino-mega-2560.svg&quot;</span> });</div>
 <div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span> </div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="structlayout_1_1pin.html">layout::pin</a> pin : ARDUINO_MEGA_2560_PINS)</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="structlayout_1_1pin__t.html">layout::pin_t</a> pin : ARDUINO_MEGA_2560_PINS)</div>
 <div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        {</div>
 <div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>        <a class="code hl_namespace" href="namespaceui_1_1gpio.html">gpio</a>.pin = pin;</div>
 <div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        scene-&gt;addItem (<span class="keyword">new</span> <a class="code hl_class" href="classui_1_1gpio_1_1PinLabel.html">PinLabel</a>{ <a class="code hl_namespace" href="namespaceui_1_1gpio.html">gpio</a> });</div>
@@ -411,8 +411,8 @@ $(function(){initNavTree('windows_2gpio_2dialog_8cpp_source.html','',''); });
 <div class="ttc" id="anamespaceui_1_1core_html"><div class="ttname"><a href="namespaceui_1_1core.html">ui::core</a></div><div class="ttdoc">Core UI utilities and widgets.</div><div class="ttdef"><b>Definition</b> <a href="docs_8hpp_source.html#l00097">docs.hpp:97</a></div></div>
 <div class="ttc" id="anamespaceui_1_1gpio_html"><div class="ttname"><a href="namespaceui_1_1gpio.html">ui::gpio</a></div><div class="ttdoc">General purpose input output UI.</div><div class="ttdef"><b>Definition</b> <a href="docs_8hpp_source.html#l00112">docs.hpp:112</a></div></div>
 <div class="ttc" id="apinlabel_8hpp_html"><div class="ttname"><a href="pinlabel_8hpp.html">pinlabel.hpp</a></div><div class="ttdoc">Label for a GPIO pin on the board viewer.</div></div>
-<div class="ttc" id="astructlayout_1_1gpio_html"><div class="ttname"><a href="structlayout_1_1gpio.html">layout::gpio</a></div><div class="ttdoc">Represents a pin that&#39;s been assigned.</div><div class="ttdef"><b>Definition</b> <a href="gpio_8hpp_source.html#l00272">gpio.hpp:273</a></div></div>
-<div class="ttc" id="astructlayout_1_1pin_html"><div class="ttname"><a href="structlayout_1_1pin.html">layout::pin</a></div><div class="ttdoc">Pin information.</div><div class="ttdef"><b>Definition</b> <a href="gpio_8hpp_source.html#l00263">gpio.hpp:264</a></div></div>
+<div class="ttc" id="astructlayout_1_1gpio__t_html"><div class="ttname"><a href="structlayout_1_1gpio__t.html">layout::gpio_t</a></div><div class="ttdoc">Represents a pin that&#39;s been assigned.</div><div class="ttdef"><b>Definition</b> <a href="gpio_8hpp_source.html#l00272">gpio.hpp:273</a></div></div>
+<div class="ttc" id="astructlayout_1_1pin__t_html"><div class="ttname"><a href="structlayout_1_1pin__t.html">layout::pin_t</a></div><div class="ttdoc">Pin information.</div><div class="ttdef"><b>Definition</b> <a href="gpio_8hpp_source.html#l00263">gpio.hpp:264</a></div></div>
 <div class="ttc" id="awindows_2gpio_2dialog_8hpp_html"><div class="ttname"><a href="windows_2gpio_2dialog_8hpp.html">dialog.hpp</a></div><div class="ttdoc">Board viewer dialog.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

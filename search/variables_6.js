@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['gpio_0',['gpio',['../structlayout_1_1board.html#a550aee3b819227473b829fa94764bde0',1,'layout::board']]]
+  ['gpio_0',['gpio',['../structlayout_1_1board.html#a64cc5bda84aaca9e71d21586a4a61933',1,'layout::board']]]
 ];

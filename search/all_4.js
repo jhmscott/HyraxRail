@@ -8,7 +8,7 @@ var searchData=
   ['cancelswipe_5',['cancelSwipe',['../classui_1_1core_1_1SwipeView.html#a9d806c74239d9059d24de02a680f0b7c',1,'ui::core::SwipeView']]],
   ['canceltest_6',['cancelTest',['../classFormDialogTest.html#a90d63932bbd49319e9f6ceb245989f93',1,'FormDialogTest']]],
   ['capabilities_7',['&lt;a class=&quot;anchor&quot; id=&quot;capabilities&quot;&gt;&lt;/a&gt; Capabilities',['..//home/runner/work/HyraxRail/HyraxRail/src/cpp/control/README.md#autotoc_md4',1,'']]],
-  ['capabilities_8',['capabilities',['../structlayout_1_1pin.html#a7bea805968c251bce126c8a8e657e1fe',1,'layout::pin']]],
+  ['capabilities_8',['capabilities',['../structlayout_1_1pin__t.html#a6d6d2a0ab919f1d511580f01da1e4ea6',1,'layout::pin_t']]],
   ['capability_9',['capability',['../structcontrol_1_1traits_1_1capability.html',1,'control::traits']]],
   ['capability_3c_20layout_3a_3aactuatorcontroller_20_3e_10',['capability&lt; layout::ActuatorController &gt;',['../structcontrol_1_1traits_1_1capability_3_01layout_1_1ActuatorController_01_4.html',1,'control::traits']]],
   ['capability_3c_20layout_3a_3aemergencystopcontroller_20_3e_11',['capability&lt; layout::EmergencyStopController &gt;',['../structcontrol_1_1traits_1_1capability_3_01layout_1_1EmergencyStopController_01_4.html',1,'control::traits']]],
