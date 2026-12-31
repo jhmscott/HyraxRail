@@ -13,6 +13,11 @@ end_of_line = crlf
 trim_trailing_whitespace = tue
 insert_final_newline = true
 
+# YAML
+[*.{yml,yaml}]
+indent_size = 2
+tab_width = 2
+
 # resource files
 [*.rc]
 charset = utf-16le

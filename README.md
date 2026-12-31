@@ -13,7 +13,7 @@ Hyrax Rail is a cross platform model train controller app, based on Qt 6, using 
 
 ## Documentation
 
-Design level documentation is stored in an [Obsidian Vault](./design/obsidian/). Third party interfaces and documentation are stored in [design/external](./design/external/). The code level documentation is provided via Doxygen and can be generated on demand via the [DOXYFILE](./DOXYFILE), with an automated deployment [planned](https://github.com/jhmscott/HyraxRail/issues/8).
+Design level documentation is stored in an [Obsidian Vault](./design/obsidian/). Third party interfaces and documentation are stored in [design/external](./design/external/). The code level documentation is provided via Doxygen, available on the [GitHub Page](https://jhmscott.github.io/HyraxRail/) or can be generated on demand via the [DOXYFILE](./DOXYFILE).
 
 ## Controller Support
 

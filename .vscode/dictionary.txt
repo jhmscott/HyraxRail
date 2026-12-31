@@ -33,6 +33,7 @@ QCOMPARE
 QFETCH
 qobj
 qobject
+qreal
 QTEST
 QVERIFY
 wdgt
