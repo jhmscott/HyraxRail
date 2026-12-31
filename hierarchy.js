@@ -94,7 +94,7 @@ var hierarchy =
       [ "ui::clock::AnalogClock", "classui_1_1clock_1_1AnalogClock.html", null ]
     ] ],
     [ "utils::device::deviceInfo", "structutils_1_1device_1_1deviceInfo.html", null ],
-    [ "anonymous_namespace{analogclock.cpp}::dial", "structanonymous__namespace_02analogclock_8cpp_03_1_1dial.html", null ],
+    [ "anonymous_namespace{analogclock.cpp}::dial_t", "structanonymous__namespace_02analogclock_8cpp_03_1_1dial__t.html", null ],
     [ "control::ecosVersion", "structcontrol_1_1ecosVersion.html", null ],
     [ "utils::algorithm::EnumRange< Enum >", "classutils_1_1algorithm_1_1EnumRange.html", null ],
     [ "utils::traits::envelope< T >", "structutils_1_1traits_1_1envelope.html", null ],
@@ -121,7 +121,7 @@ var hierarchy =
       [ "layout::spiCapability", "structlayout_1_1spiCapability.html", null ],
       [ "layout::uartCapability", "structlayout_1_1uartCapability.html", null ]
     ] ],
-    [ "anonymous_namespace{analogclock.cpp}::hands", "structanonymous__namespace_02analogclock_8cpp_03_1_1hands.html", null ],
+    [ "anonymous_namespace{analogclock.cpp}::hands_t", "structanonymous__namespace_02analogclock_8cpp_03_1_1hands__t.html", null ],
     [ "control::ConnectionWorkerThread::health", "structcontrol_1_1ConnectionWorkerThread_1_1health.html", null ],
     [ "utils::device::HostInfo", "classutils_1_1device_1_1HostInfo.html", null ],
     [ "utils::resources::Icon", "classutils_1_1resources_1_1Icon.html", null ],

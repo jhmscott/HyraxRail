@@ -1,8 +1,8 @@
 var searchData=
 [
   ['sampling_0',['sampling',['../structlayout_1_1resolution.html#aa7e2fdeadd655ef4d212b5203c0d5677',1,'layout::resolution']]],
-  ['second_1',['second',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands.html#a374509a4da7632ed74979900ac9fa169',1,'anonymous_namespace{analogclock.cpp}::hands']]],
-  ['secondcenter_2',['secondCenter',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands.html#a5fd539afc0ddc1461d3e92d589c1ca5a',1,'anonymous_namespace{analogclock.cpp}::hands']]],
+  ['second_1',['second',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands__t.html#a7ce23647bb740a33dd4e46e8b2b85dbc',1,'anonymous_namespace{analogclock.cpp}::hands_t']]],
+  ['secondcenter_2',['secondCenter',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands__t.html#a21f22f98334938dc8879d7b877f91a8b',1,'anonymous_namespace{analogclock.cpp}::hands_t']]],
   ['sender_3',['sender',['../classFakeSignalClient.html#a2f85f50aca12c51b092a17d65a1af614',1,'FakeSignalClient']]],
   ['sensorcontroller_4',['sensorController',['../classtestutils_1_1MockController.html#afe2aacd0d77355cecaab3fec4aabeb11',1,'testutils::MockController']]],
   ['software_5fnames_5',['SOFTWARE_NAMES',['../namespaceui_1_1config.html#a8fe282cb0268dda1a97fa40ee5a9db9e',1,'ui::config']]],
@@ -11,8 +11,8 @@ var searchData=
   ['state_8',['state',['../structlayout_1_1funcInfo.html#a750b58ae3b2aa05509cf0e1fc2ab292e',1,'layout::funcInfo::state'],['../structlayout_1_1routeMember.html#abe0dbe3fb6ef6aa010a324a0da5728ea',1,'layout::routeMember::state']]],
   ['status_9',['status',['../structcontrol_1_1ECoSProtocol_1_1reply.html#ab7bcfbb026e5246e830654f864efed73',1,'control::ECoSProtocol::reply::status'],['../structutils_1_1Pinger_1_1result.html#ad7479f5dfb39ee719903261059c22788',1,'utils::Pinger::result::status']]],
   ['str_10',['str',['../structsafeGetTestRec.html#a9ca4d78fccc57f1ff553c0abbf0ed355',1,'safeGetTestRec']]],
-  ['style_11',['style',['../classanonymous__namespace_02analogclock_8cpp_03_1_1Index.html#a6cb210988bcc8967128cb714b512836d',1,'anonymous_namespace{analogclock.cpp}::Index::style'],['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial.html#a88c2956be9390e8ffad552dcc4294b45',1,'anonymous_namespace{analogclock.cpp}::dial::style'],['../structanonymous__namespace_02analogclock_8cpp_03_1_1dateWindow.html#a31dc6c86da98a733ae89641c8bc20dd7',1,'anonymous_namespace{analogclock.cpp}::dateWindow::style']]],
-  ['subindices_12',['subIndices',['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial.html#ad162aa63c10e651dc988732db36646cc',1,'anonymous_namespace{analogclock.cpp}::dial']]],
+  ['style_11',['style',['../classanonymous__namespace_02analogclock_8cpp_03_1_1Index.html#a6cb210988bcc8967128cb714b512836d',1,'anonymous_namespace{analogclock.cpp}::Index::style'],['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial__t.html#a777dc5a74e6303deaa01c0cc5b906a1e',1,'anonymous_namespace{analogclock.cpp}::dial_t::style'],['../structanonymous__namespace_02analogclock_8cpp_03_1_1dateWindow.html#a31dc6c86da98a733ae89641c8bc20dd7',1,'anonymous_namespace{analogclock.cpp}::dateWindow::style']]],
+  ['subindices_12',['subIndices',['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial__t.html#a250e071635e30412ae427c64d732a6b8',1,'anonymous_namespace{analogclock.cpp}::dial_t']]],
   ['success_13',['success',['../structutils_1_1Pinger_1_1result.html#a990863d95894b5ff0721d03a54823f74',1,'utils::Pinger::result']]],
   ['supported_5flocales_14',['SUPPORTED_LOCALES',['../namespacetestutils.html#a9ebd425b4a47cf7d614acb8d31deffbb',1,'testutils']]],
   ['swipe_5finertia_15',['SWIPE_INERTIA',['../namespaceui_1_1core.html#ada36cd31944996161dac43efd558dd69',1,'ui::core']]]

@@ -9,8 +9,8 @@ var searchData=
   ['degrad_6',['DEGRAD',['../math_8hpp.html#a434ec1e223f5f499f5d30ba284fb50c6',1,'utils::math']]],
   ['description_7',['description',['../structlayout_1_1protocolInfo.html#aa49d74c113497b7a79cafaec47f01427',1,'layout::protocolInfo']]],
   ['device_8',['device',['../structcontrol_1_1createControllerInfo.html#aff25d8b6c69651abac8e4d9dd222ff36',1,'control::createControllerInfo']]],
-  ['dial_9',['dial',['../structanonymous__namespace_02analogclock_8cpp_03_1_1clockFace.html#afa5aab4a68f6f0403deff01c91e4d9d6',1,'anonymous_namespace{analogclock.cpp}::clockFace']]],
-  ['dialratio_10',['dialRatio',['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial.html#acce464f067c19e9445f555344d2d4a95',1,'anonymous_namespace{analogclock.cpp}::dial']]],
+  ['dial_9',['dial',['../structanonymous__namespace_02analogclock_8cpp_03_1_1clockFace.html#ae66100abe66ae4f7324a0adb6cce253b',1,'anonymous_namespace{analogclock.cpp}::clockFace']]],
+  ['dialratio_10',['dialRatio',['../structanonymous__namespace_02analogclock_8cpp_03_1_1dial__t.html#ae0964f24e7d2d4590dae5f383b92ca2f',1,'anonymous_namespace{analogclock.cpp}::dial_t']]],
   ['dir_11',['dir',['../structlayout_1_1pin__t.html#aeef364aefe3e591de59cea17f933573a',1,'layout::pin_t']]],
   ['doonce_12',['doOnce',['../classcontrol_1_1AutomationTask.html#a34c6ff7c349a3e2f4fe85b988b9d1f42',1,'control::AutomationTask']]],
   ['duration_13',['duration',['../structutils_1_1draw_1_1DebugDrawable_1_1frameInfo.html#a2e6e2b8034b11788a47e370e00b80ea1',1,'utils::draw::DebugDrawable::frameInfo']]]

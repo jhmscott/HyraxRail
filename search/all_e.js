@@ -345,7 +345,7 @@ var searchData=
   ['minimumheightforwidth_342',['minimumHeightForWidth',['../classui_1_1core_1_1AutoGridLayout.html#a5e4575d2d3b736761ef90cdf8aa499bb',1,'ui::core::AutoGridLayout']]],
   ['minimumsize_343',['minimumSize',['../classui_1_1core_1_1AutoGridLayout.html#a6e8d2b2c98c9e87953ac631daee5c84e',1,'ui::core::AutoGridLayout']]],
   ['minor_344',['minor',['../structversion.html#ab37c0f3fed5aed61d2f9d378d5c4de5a',1,'version']]],
-  ['minute_345',['minute',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands.html#af7036dba13e4f6197d78244cc53de1c0',1,'anonymous_namespace{analogclock.cpp}::hands']]],
+  ['minute_345',['minute',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands__t.html#a9b67400fab1744b05593cd3729c7e247',1,'anonymous_namespace{analogclock.cpp}::hands_t']]],
   ['minutes_346',['MINUTES',['../namespaceutils_1_1time.html#ab29ed06c250500f1f43e1b39de7ee04ea00d2f069d51247a7c02148e555c063b4',1,'utils::time']]],
   ['mismatches_347',['mismatches',['../namespaceutils_1_1algorithm.html#a0792ae5fcf0e7322dbc71b0d0d09c9c3',1,'utils::algorithm']]],
   ['mismatchestest_348',['mismatchesTest',['../classAlgorithmTest.html#a82a3249c02a684e236733460f75b835a',1,'AlgorithmTest']]],

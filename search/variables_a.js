@@ -277,7 +277,7 @@ var searchData=
   ['min_274',['min',['../structcontrol_1_1ECoSProtocol_1_1range.html#a01ecd5ca69c007b81ad6b9386e8c8cb5',1,'control::ECoSProtocol::range']]],
   ['min_5fswipe_5fdist_275',['MIN_SWIPE_DIST',['../namespaceui_1_1core.html#a3755d090f59d602e0023143bae88be0c',1,'ui::core']]],
   ['minor_276',['minor',['../structversion.html#ab37c0f3fed5aed61d2f9d378d5c4de5a',1,'version']]],
-  ['minute_277',['minute',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands.html#af7036dba13e4f6197d78244cc53de1c0',1,'anonymous_namespace{analogclock.cpp}::hands']]],
+  ['minute_277',['minute',['../structanonymous__namespace_02analogclock_8cpp_03_1_1hands__t.html#a9b67400fab1744b05593cd3729c7e247',1,'anonymous_namespace{analogclock.cpp}::hands_t']]],
   ['mockcontroller_278',['mockController',['../classActuatorTest.html#a5ad80b7fa7b6563a33f76f05d56aae75',1,'ActuatorTest::mockController'],['../classLocomotiveTest.html#a3452e28577e44447e1921667cd579447',1,'LocomotiveTest::mockController'],['../classSensorTest.html#a27c9b8967845b246880e2d283c53269a',1,'SensorTest::mockController'],['../classActuatorButtonTest.html#a17752a57ae64cba0e46db08d86cdbcfe',1,'ActuatorButtonTest::mockController']]],
   ['model_279',['model',['../structlayout_1_1board.html#a049bb8ddf0957eba095c38dc91f6e28f',1,'layout::board']]],
   ['module_280',['module',['../structlayout_1_1sensorPort.html#a1c524a8580727e8ff24117047c30225d',1,'layout::sensorPort']]],
