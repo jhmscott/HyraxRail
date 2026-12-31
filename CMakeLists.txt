@@ -18,11 +18,6 @@ if(APPLE)
     find_library(COCOA_FRAMEWORK Cocoa REQUIRED)
 endif()
 
-if(LINUX)
-    find_package(PkgConfig REQUIRED)
-    pkg_check_modules(SYSTEMD REQUIRED IMPORTED_TARGET libsystemd)
-endif()
-
 # QT init
 
 find_package(Qt6
@@ -109,10 +104,6 @@ set(DEPENDENCIES
 if (ANDROID)
     list(APPEND DEPENDENCIES android log)
 endif ()
-
-if (LINUX)
-    list (APPEND DEPENDENCIES PkgConfig::SYSTEMD)
-endif()
 
 # Static library target for unit testing
 
