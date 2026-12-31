@@ -28,7 +28,7 @@ static constexpr QRectF EXPANDED_RECT{ -200, -100, 200, 200 };
 
 static constexpr int  ANIMATION_TIME = 100; ///< time to animtate in ms
 
-PinLabel::PinLabel (layout::gpio gpio) :
+PinLabel::PinLabel (layout::gpio_t gpio) :
     m_gpio (std::move (gpio))
     {
     const bool isDarkMode = Qt::ColorScheme::Dark == qApp->styleHints ()->colorScheme ();

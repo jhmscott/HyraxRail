@@ -4,6 +4,8 @@ project(HyraxRail
     VERSION 0.1
     LANGUAGES C CXX)
 
+message(STATUS "Building with compiler ${CMAKE_CXX_COMPILER_ID}")
+
 set(CMAKE_MACOSX_DEPLOYMENT_TARGET 10.15)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_C_STANDARD 11)
@@ -118,10 +120,14 @@ target_precompile_headers(HyraxRailTestCore PRIVATE src/cpp/stdafx.h)
 # Compiler specific flags
 
 if ("${CMAKE_CXX_COMPILER_ID}" STREQUAL "Clang" OR
-    "${CMAKE_CXX_COMPILER_ID}" STREQUAL "GCC")
+    "${CMAKE_CXX_COMPILER_ID}" STREQUAL "AppleClang" OR
+    "${CMAKE_CXX_COMPILER_ID}" STREQUAL "GNU")
     add_compile_options (-Wno-c++20-extensions)
 endif ()
 
+if ("${CMAKE_CXX_COMPILER_ID}" STREQUAL "GNU")
+    add_compile_options (-Wno-changes-meaning)
+endif ()
 # Actual executable target
 
 qt_add_executable(HyraxRail

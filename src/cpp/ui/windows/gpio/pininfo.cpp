@@ -20,7 +20,7 @@
 namespace ui::gpio
 {
 
-PinInfo::PinInfo (const layout::gpio& gpio, QGraphicsItem* parent) :
+PinInfo::PinInfo (const layout::gpio_t& gpio, QGraphicsItem* parent) :
     QGraphicsObject (parent),
     m_gpio (gpio)
     {

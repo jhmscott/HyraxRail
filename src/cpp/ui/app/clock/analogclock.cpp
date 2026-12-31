@@ -273,7 +273,7 @@ struct powerIndicator
     };
 
 /// Represents a set of hands to draw over the dial
-struct hands
+struct hands_t
     {
     utils::MultiPolygonF                hour;           ///< Hour hand
     utils::MultiPolygonF                minute;         ///< Minute hand
@@ -287,7 +287,7 @@ struct hands
 
 
 /// Dial style info
-struct dial
+struct dial_t
     {
     indexArray  indices;                        ///< Major indices (every hour/5 minutes
     bool        subIndices  = true;             ///< True for sub-indices every minute
@@ -305,10 +305,10 @@ struct dateWindow
 /// Clock face
 struct clockFace
     {
-    hands                           hands;          ///< Clock hands
-    dial                            dial;           ///< Clock dial
-    dateWindow                      window;         ///< Day/date window
-    std::optional<powerIndicator>   powerIndicator; ///< Power indication dial
+    hands_t                         hands;      ///< Clock hands
+    dial_t                          dial;       ///< Clock dial
+    dateWindow                      window;     ///< Day/date window
+    std::optional<powerIndicator>   indicator;  ///< Power indication dial
     };
 
 
@@ -435,7 +435,7 @@ static const clockFace FACES[] =
     {
     // Basic
         {
-        hands
+        hands_t
             {
             // .hour =
             utils::ComplexPolygonF
@@ -462,7 +462,7 @@ static const clockFace FACES[] =
                 QPointF{  1, -89 }
                 }
             },
-        dial
+        dial_t
             {
             /* .indices = */ makeUniformIndexArray (RectIndex{ QRect{73, -3, 16, 6} },
                                                     styleInfo
@@ -475,7 +475,7 @@ static const clockFace FACES[] =
         },
     // Sub style
         {
-        hands
+        hands_t
             {
             // .hour =
          (((utils::ComplexPolygonF
@@ -549,7 +549,7 @@ static const clockFace FACES[] =
             utils::ComplexPolygonF{ utils::poly::circle ({ 0,   0 }, 3) } |
             utils::ComplexPolygonF{ utils::poly::circle ({ 0, -55 }, 5) }
             },
-        dial
+        dial_t
             {
             /* .indices = */ makeKeyIndexArray (CircleIndex{ 78, 7 },
                                                 RectIndex{ QRect{ 62, -5, 28, 10 } },
@@ -576,7 +576,7 @@ static const clockFace FACES[] =
         },
     // Snowbank
         {
-        hands
+        hands_t
             {
             // .hour =
             utils::ComplexPolygonF
@@ -603,7 +603,7 @@ static const clockFace FACES[] =
                 } |
             utils::ComplexPolygonF{ utils::poly::circle ({ 0, 0 }, 3) }
             },
-        dial
+        dial_t
             {
             /* .indices = */ makeKeyIndexArray (RectIndex{ QRect{ 62, -2, 28, 4 } },
                                                 PolyIndex
@@ -830,9 +830,9 @@ void AnalogClock::paintEvent (QPaintEvent* event)
 
     // Draw power indicator
 
-    if (face.powerIndicator.has_value ())
+    if (face.indicator.has_value ())
         {
-        const auto&         indicator = *face.powerIndicator;
+        const auto&         indicator = *face.indicator;
         QPainterStateGuard  grd{ &painter };
 
         // drawPie() quirks:

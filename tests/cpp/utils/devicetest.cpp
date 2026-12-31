@@ -149,7 +149,7 @@ private slots:
             {
             for (int jj = 0; jj < NUM_TYPES; ++jj)
                 {
-                QCOMPARE (isDeviceSupported (static_cast<type> (jj),
+                QCOMPARE (isDeviceSupported (static_cast<type_t> (jj),
                                              mask{ ii }),
                           0 != (ii & (1LLU << jj)));
                 }
@@ -169,7 +169,7 @@ private slots:
     void ioDeviceMaskTest_data ()
         {
         QTest::addColumn<QIODevice*> ("device");
-        QTest::addColumn<type> ("devType");
+        QTest::addColumn<type_t> ("devType");
 
         QTest::newRow ("UDP") << (QIODevice*) new QUdpSocket{ this }  << TYPE_UDP;
         QTest::newRow ("TCP") << (QIODevice*) new QTcpSocket{ this }  << TYPE_TCP;
@@ -186,7 +186,7 @@ private slots:
     void ioDeviceMaskTest ()
         {
         QFETCH (QIODevice*, device);
-        QFETCH (type,       devType);
+        QFETCH (type_t,       devType);
 
         for (uint64_t ii = 0; ii < (1 << NUM_TYPES); ++ii)
             {
@@ -508,7 +508,7 @@ private slots:
         {
         QTest::addColumn<HostInfo> ("host");
         QTest::addColumn<int> ("port");
-        QTest::addColumn<type> ("type");
+        QTest::addColumn<type_t> ("type");
 
         QTest::addRow ("Hostname")
             << HostInfo::fromString ("google.ca",
@@ -544,7 +544,7 @@ private slots:
         {
         QFETCH (HostInfo, host);
         QFETCH (int, port);
-        QFETCH (utils::device::type, type);
+        QFETCH (utils::device::type_t, type);
 
         deviceInfo dev1{ type, socketInfo{ host, (portNumber_t) port } };
         deviceInfo dev2{ type, socketInfo{ host, (portNumber_t) port } };

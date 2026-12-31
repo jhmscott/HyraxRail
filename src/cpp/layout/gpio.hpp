@@ -260,7 +260,7 @@ struct analogCapability : gpioCapability
 using capabilityList = std::vector<utils::Polymorphic<gpioCapability>>;
 
 /// Pin information
-struct pin
+struct pin_t
     {
     capabilityList      capabilities;                       ///< List of pin capabilities
     QString             name    = "";                       ///< Name of the pin
@@ -269,7 +269,7 @@ struct pin
     };
 
 /// Represents a pin that's been assigned
-struct gpio
+struct gpio_t
     {
     struct reserved_t{};    ///< Placeholder type for a reserved pin
     struct unused_t{};      ///< Placeholder type for an unused pin
@@ -278,11 +278,11 @@ struct gpio
     using assignee_t = std::variant<Actuator, sensorPort, reserved_t, unused_t>;
     ASSERT_VARIANT_SIZE (assignee_t, NUM_PIN_ASSIGNMENTS);
 
-    static constexpr reserved_t reserved_v; ///< Convience value for a reserved pin
-    static constexpr unused_t   unused_v;   ///< Convience value for an unused pin
+    static constexpr reserved_t reserved_v{};   ///< Convience value for a reserved pin
+    static constexpr unused_t   unused_v{};     ///< Convience value for an unused pin
 
-    pin         pin;                        ///< Pin information
-    assignee_t  assignee    = unused_v;     ///< What this pin is assigned to do
+    pin_t       pin;                            ///< Pin information
+    assignee_t  assignee    = unused_v;         ///< What this pin is assigned to do
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Get the type of pin assignment
@@ -299,7 +299,7 @@ struct board
     {
     QIcon               icon;   ///< Icon for the board
     QString             model;  ///< Name of the board model
-    std::vector<gpio>   gpio;   ///< List of GPIO
+    std::vector<gpio_t> gpio;   ///< List of GPIO
     };
 
 inline const utils::Polymorphic<gpioCapability> DIGITAL_INPUT{ gpioCapability{ GPIO_DIGITAL_IN } };

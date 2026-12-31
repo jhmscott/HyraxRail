@@ -219,7 +219,7 @@ ECoSProtocol::reply ECoSProtocol::readReply ()
 
             if (not arg.empty ())
                 {
-                res.arg = argFromString (arg);
+                res.value = argFromString (arg);
                 }
 
             return res;

@@ -28,7 +28,7 @@ namespace utils::device
 
 
 /// device type
-enum type
+enum type_t
     {
     TYPE_UDP,                           ///< UDP Socket (QUdpSocket)
     TYPE_TCP,                           ///< TCP Socket (QTcpSocket
@@ -219,7 +219,7 @@ struct deviceInfo
     /// variant, determined by type member
     using info_t = std::variant<socketInfo, serialInfo>;
 
-    type    type;       ///< Device type
+    type_t    type;       ///< Device type
     info_t  info;       ///< Device info
                         ///  socketInfo if type == TYPE_TCP or type == TYPE_UDP
                         ///  serialInfo if type == TYPE_SERIAL
@@ -254,10 +254,10 @@ struct deviceInfo
 /// @return     Enumerated device type. TYPE_UNSUPPORTED if not a supported device type
 ///
 ///////////////////////////////////////////////////////////////////////////////
-inline type getDeviceType (const QIODevice& device)
+inline type_t getDeviceType (const QIODevice& device)
     {
     const QIODevice* const  pDevice = &device;
-    type                    type    = TYPE_UNSUPPORTED;
+    type_t                    type    = TYPE_UNSUPPORTED;
 
     if (NULL != qobject_cast<const QUdpSocket*> (pDevice))
         {
@@ -284,7 +284,7 @@ inline type getDeviceType (const QIODevice& device)
 /// @return     true if type is enabled
 ///
 ///////////////////////////////////////////////////////////////////////////////
-constexpr bool isDeviceSupported (type type, const mask& mask)
+constexpr bool isDeviceSupported (type_t type, const mask& mask)
     {
     bool supported = false;
 

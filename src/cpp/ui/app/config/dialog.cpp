@@ -175,7 +175,7 @@ control::createControllerInfo Dialog::createController () const
     {
     utils::device::deviceInfo info;
 
-    info.type = m_transport->currentData ().value<utils::device::type> ();
+    info.type = m_transport->currentData ().value<utils::device::type_t> ();
     info.info = m_active->getInfo ();
 
     return { m_controller->
@@ -250,7 +250,7 @@ void Dialog::remove (QWidget*                       parent,
 void Dialog::setTransportProto (int idx)
     {
     if (utils::device::TYPE_SERIAL ==
-        m_transport->itemData (idx).value<utils::device::type> ())
+        m_transport->itemData (idx).value<utils::device::type_t> ())
         {
         setComMode ();
         }

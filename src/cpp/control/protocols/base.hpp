@@ -106,9 +106,9 @@ public:
     ///////////////////////////////////////////////////////////////////////////////
     ProtocolMetaClassBase (const std::string&                       name,
                            const std::string&                       friendlyName,
-                           const utils::device::type                defaultType,
+                           const utils::device::type_t                defaultType,
                            const utils::device::portNumber_t        defaultPort,
-                           const std::vector<utils::device::type>&  types) :
+                           const std::vector<utils::device::type_t>&  types) :
         name (name),
         friendlyName (friendlyName),
         defaultType (defaultType),
@@ -119,9 +119,9 @@ public:
 
     const std::string                       name;           ///< Protocol type name. Must be unique
     const std::string                       friendlyName;   ///< Name to use for this protocol in the UI
-    const utils::device::type               defaultType;    ///< Default device type
+    const utils::device::type_t               defaultType;    ///< Default device type
     const utils::device::portNumber_t       defaultPort;    ///< Default port number
-    const std::vector<utils::device::type>  types;          ///< List of supported types
+    const std::vector<utils::device::type_t>  types;          ///< List of supported types
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Create an instance of this protocol type

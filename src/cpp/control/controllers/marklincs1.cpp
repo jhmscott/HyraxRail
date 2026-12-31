@@ -113,7 +113,7 @@ static layout::actuatorIcon getActuatorIcon (const ECoSProtocol::reply& reply)
     {
 
     layout::actuatorIcon    icon    = layout::NO_ICON;
-    auto                    it      = ACTUATOR_ICON_TABLE.find (atoi (reply.lines[0].arg->val->c_str ()));
+    auto                    it      = ACTUATOR_ICON_TABLE.find (atoi (reply.lines[0].value->val->c_str ()));
 
     if (ACTUATOR_ICON_TABLE.end () != it)
         {
@@ -144,8 +144,8 @@ static void resolveReplyVector (std::vector<std::future<ECoSProtocol::reply>>&  
 static std::vector<bool> parseSensorValues (const ECoSProtocol::reply& ports,
                                             const ECoSProtocol::reply& state)
     {
-    size_t  numPorts    = atoi (ports.lines[0].arg->val->c_str ());
-    long    valueBitset = strtol (state.lines[0].arg->val->c_str (), NULL, 0);
+    size_t  numPorts    = atoi (ports.lines[0].value->val->c_str ());
+    long    valueBitset = strtol (state.lines[0].value->val->c_str (), NULL, 0);
 
     return utils::algorithm::toDynamicBitset (valueBitset, numPorts);
     }
@@ -182,7 +182,7 @@ std::vector<layout::Locomotive> MarklinCS1::getLocomotives () const
                 auto protoReply = future.get ();
                 auto it         = std::find (PROTOCOLS,
                                                 PROTOCOLS + std::size (PROTOCOLS),
-                                                protoReply.lines[0].arg->val.value ());
+                                                protoReply.lines[0].value->val.value ());
 
                 layout::trackProtocol proto = layout::TRACK_PROTO_UNKNOWN;
 
@@ -196,7 +196,7 @@ std::vector<layout::Locomotive> MarklinCS1::getLocomotives () const
                                                         line.id,
                                                         ECoSProtocol::ARG_ADDR);
                 auto addrReply  = addrFuture.get ();
-                auto address    = addrReply.lines[0].arg->val.value ();
+                auto address    = addrReply.lines[0].value->val.value ();
 
 
                 auto speedFuture= issueDynamicCommand (ECoSProtocol::get,
@@ -207,10 +207,10 @@ std::vector<layout::Locomotive> MarklinCS1::getLocomotives () const
                                                        ECoSProtocol::ARG_DIR);
 
                 auto speedReply = speedFuture.get ();
-                auto speed      = speedReply.lines[0].arg->val.value ();
+                auto speed      = speedReply.lines[0].value->val.value ();
 
                 auto dirReply   = dirFuture.get ();
-                auto dir        = dirReply.lines[0].arg->val.value ();
+                auto dir        = dirReply.lines[0].value->val.value ();
 
                 int8_t speedValue = static_cast<int8_t> (atoi (speed.c_str ()));
 
@@ -220,7 +220,7 @@ std::vector<layout::Locomotive> MarklinCS1::getLocomotives () const
                     }
 
                 return layout::Locomotive{ const_cast<MarklinCS1*> (this),
-                                            line.arg->val.value (),
+                                            line.value->val.value (),
                                             proto,
                                             static_cast<uint> (
                                                 atoi (address.c_str ())),
@@ -311,7 +311,7 @@ std::vector<layout::Actuator> MarklinCS1::getActuators () const
         {
         layout::actuatorMode mode;
 
-        if ("PULSE" == modes[ii].lines[0].arg->val)
+        if ("PULSE" == modes[ii].lines[0].value->val)
             {
             mode = layout::actuatorMode::PULSE;
             }
@@ -321,13 +321,13 @@ std::vector<layout::Actuator> MarklinCS1::getActuators () const
             }
 
         actuators.emplace_back (const_cast<MarklinCS1*> (this),
-                                *names[ii].lines[0].arg->val,
+                                *names[ii].lines[0].value->val,
                                 getActuatorIcon (icons[ii]),
                                 mode,
-                                atoi (addresses[ii].lines[0].arg->val->c_str ()),
-                                atoi (durations[ii].lines[0].arg->val->c_str ()),
+                                atoi (addresses[ii].lines[0].value->val->c_str ()),
+                                atoi (durations[ii].lines[0].value->val->c_str ()),
                                 static_cast<size_t> (reply.lines[ii].id),
-                                "1" == states[ii].lines[0].arg->val);
+                                "1" == states[ii].lines[0].value->val);
         }
 
     return actuators;
@@ -392,13 +392,13 @@ std::vector<layout::Route> MarklinCS1::getRoutes () const
 
             layout::Actuator    actuator    = getActuatorSingle (line.id);
             auto                stateRes    = stateFuture.get ();
-            bool                state       = "1" == stateRes.lines[0].arg->val;
+            bool                state       = "1" == stateRes.lines[0].value->val;
 
             return { std::move (actuator), state };
             });
 
         routes.emplace_back (const_cast<MarklinCS1*> (this),
-                             *names[ii].lines[0].arg->val,
+                             *names[ii].lines[0].value->val,
                               routeList,
                               routeId);
         }
@@ -471,7 +471,7 @@ layout::Route MarklinCS1::createRoute (const std::string&       name,
 
     if (ECoSProtocol::REPLY_OK == res.status)
         {
-        routeId = atoi (res.lines[0].arg->val->c_str ());
+        routeId = atoi (res.lines[0].value->val->c_str ());
 
         requestRouteControl (routeId);
 
@@ -503,7 +503,7 @@ layout::Actuator MarklinCS1::createActuator (const std::string&     name,
 
     if (ECoSProtocol::REPLY_OK == res.status)
         {
-        actuatorId = atoi (res.lines[0].arg->val->c_str ());
+        actuatorId = atoi (res.lines[0].value->val->c_str ());
 
         requestActuatorControl (actuatorId);
 
@@ -536,7 +536,7 @@ layout::Locomotive MarklinCS1::createLocomotive (const std::string&             
 
     if (ECoSProtocol::REPLY_OK == res.status)
         {
-        locoId = atoi (res.lines[0].arg->val->c_str ());
+        locoId = atoi (res.lines[0].value->val->c_str ());
 
         setLocomotiveName       (locoId, name);
         setLocomotiveProtocol   (locoId, proto);
@@ -578,7 +578,7 @@ bool MarklinCS1::isEStopped () const
     try
         {
         auto reply = res.get ();
-        eStop =  "STOP" == *reply.lines[0].arg->val;
+        eStop =  "STOP" == *reply.lines[0].value->val;
         }
     catch (...)
         {
@@ -653,15 +653,15 @@ layout::Actuator MarklinCS1::getActuatorSingle (size_t id) const
     return layout::Actuator
         {
         const_cast<MarklinCS1*> (this),
-        *name.lines[0].arg->val,
+        *name.lines[0].value->val,
         getActuatorIcon (sym),
-        "PULSE" == mode.lines[0].arg->val ?
+        "PULSE" == mode.lines[0].value->val ?
         layout::actuatorMode::PULSE :
         layout::actuatorMode::SWITCH,
-        static_cast<uint> (atoi (addr.lines[0].arg->val->c_str ())),
-        static_cast<uint> (atoi (dur.lines[0].arg->val->c_str ())),
+        static_cast<uint> (atoi (addr.lines[0].value->val->c_str ())),
+        static_cast<uint> (atoi (dur.lines[0].value->val->c_str ())),
         id,
-        "1" == state.lines[0].arg->val
+        "1" == state.lines[0].value->val
         };
     }
 
@@ -777,13 +777,13 @@ std::vector<layout::funcInfo> MarklinCS1::getFunctions (size_t id) const
 
         if (reply.lines.size () > 0)
             {
-            auto [idx, iconStr] = utils::str::split (*reply.lines[0].arg->val, ", ");
+            auto [idx, iconStr] = utils::str::split (*reply.lines[0].value->val, ", ");
             int   iconInt = atoi (std::string{ iconStr }.c_str ());
 
             if (iconInt > 0)
                 {
                 auto it = FUNC_ICON_TABLE.find (iconInt);
-                auto [_, state] = utils::str::split (*replies[ii + MAX_FUNCTIONS].lines[0].arg->val, ", ");
+                auto [_, state] = utils::str::split (*replies[ii + MAX_FUNCTIONS].lines[0].value->val, ", ");
 
                 if (FUNC_ICON_TABLE.end () != it)
                     {

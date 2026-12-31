@@ -19,7 +19,7 @@
 namespace ui::gpio
 {
 
-static const layout::pin ARDUINO_MEGA_2560_PINS[] =
+static const layout::pin_t ARDUINO_MEGA_2560_PINS[] =
     {
         {
         layout::capabilityList
@@ -246,11 +246,11 @@ BoardDialog::BoardDialog (QWidget* parent) :
 
     toolbar->setIconSize ({ 15, 15 });
 
-    layout::gpio gpio;
+    layout::gpio_t gpio;
 
     scene->addItem (new QGraphicsSvgItem{ ":/icons/common/boards/arduino-mega-2560.svg" });
 
-    for (const layout::pin pin : ARDUINO_MEGA_2560_PINS)
+    for (const layout::pin_t pin : ARDUINO_MEGA_2560_PINS)
         {
         gpio.pin = pin;
         scene->addItem (new PinLabel{ gpio });

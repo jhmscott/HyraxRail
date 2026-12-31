@@ -32,7 +32,7 @@ public:
     /// @param[in]  parent      Parent item
     ///
     ///////////////////////////////////////////////////////////////////////////////
-    explicit PinInfo (const layout::gpio& gpio, QGraphicsItem* parent = NULL);
+    explicit PinInfo (const layout::gpio_t& gpio, QGraphicsItem* parent = NULL);
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Get the item's bounding rect
@@ -43,7 +43,7 @@ public:
     QRectF boundingRect () const override { return { 0, 0, 200, 160 }; }
 
 private:
-    layout::gpio            m_gpio;         ///< Pin we are displaying info for
+    layout::gpio_t            m_gpio;         ///< Pin we are displaying info for
     QGraphicsTextItem*      m_text;         ///< Information text
     QGraphicsProxyWidget*   m_widget = NULL;///< Component widget
 

@@ -267,7 +267,7 @@ public:
     struct replyLine
         {
         dynamicId           id;     ///< ID of object
-        std::optional<arg>  arg;    ///< Response argument
+        std::optional<arg>  value;    ///< Response argument
         };
 
     /// Represents an ECoS reply

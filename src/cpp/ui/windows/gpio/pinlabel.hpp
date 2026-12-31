@@ -38,7 +38,7 @@ public:
     /// @param[in]  gpio    Pin to create label for
     ///
     ///////////////////////////////////////////////////////////////////////////////
-    explicit PinLabel (layout::gpio gpio);
+    explicit PinLabel (layout::gpio_t gpio);
 
     ///////////////////////////////////////////////////////////////////////////////
     /// Get the label's bounding rect
@@ -64,7 +64,7 @@ protected:
     virtual void hoverLeaveEvent (QGraphicsSceneHoverEvent* event) override;
 
 private:
-    layout::gpio                m_gpio;             ///< GPIO pin information
+    layout::gpio_t                m_gpio;             ///< GPIO pin information
     QRectF                      m_rect;             ///< Item rect
     QGraphicsPolygonItem*       m_background;       ///< Label background
     QGraphicsLineItem*          m_line;             ///< Line from pin to label
