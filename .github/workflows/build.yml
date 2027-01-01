@@ -3,8 +3,25 @@ name: Build
 on:
   push:
     branches: [ main ]
+    paths:
+    # Avoids running builds when config files and documentation changes
+      - 'android/**'
+      - 'cmake/**'
+      - 'res/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'visualstudio/**'
+      - 'CMakeLists.txt'
   pull_request:
     branches: [ main ]
+    paths:
+      - 'android/**'
+      - 'cmake/**'
+      - 'res/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'visualstudio/**'
+      - 'CMakeLists.txt'
   workflow_dispatch:
 
 jobs:

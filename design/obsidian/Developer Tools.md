@@ -36,6 +36,7 @@ A collection of developer tools I've found useful
 * [GrepWin](https://github.com/stefankueng/grepWin) - From the creator of Tortoise Git and SVN. Adds Grep to the windows file explorer
 * [WireShark](https://www.wireshark.org/) - Network packet analysis
 * [Windows PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)
-  * Colour picker for getting a colour hex code
-  * Power rename for batch renaming files
-  * File locksmith for determing file locks s
+* Colour picker for getting a colour hex code
+* Power rename for batch renaming files
+* File locksmith for determining file locks
+* [act](https://github.com/nektos/act) - Allows you to test GitHub [[Workflow Files|workflows]] locally
