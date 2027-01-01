@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+    paths:
+    # Avoids building doxygen for config, resource or documentation changes
+      - 'src/**'
+      - 'tests/**'
+      - 'DOXYFILE'
 
 permissions:
   contents: write
