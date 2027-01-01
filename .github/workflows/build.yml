@@ -9,12 +9,13 @@ on:
 
 jobs:
   build:
+    name: Build ${{ matrix.base.name }}
     runs-on: ${{ matrix.base.os }}
     strategy:
       matrix:
         base: [
-          { os: macos-latest, target: 'desktop' },
-          { os: ubuntu-latest, target: 'desktop' }
+          { name: macOS, os: macos-latest, target: 'desktop' },
+          { name: Linux, os: ubuntu-latest, target: 'desktop' }
         ]
     steps:
       - name: Checkout repository
