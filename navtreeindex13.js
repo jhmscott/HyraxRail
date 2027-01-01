@@ -1,5 +1,11 @@
 var NAVTREEINDEX13 =
 {
+"classui_1_1core_1_1SchemeComboBox.html#adfa040e1e4c3b2fed3aaf8aca54ecad4":[2,0,6,5,20,1],
+"classui_1_1core_1_1SchemeDialog.html":[1,0,5,5,22],
+"classui_1_1core_1_1SchemeDialog.html":[2,0,6,5,21],
+"classui_1_1core_1_1SchemeDialog.html#a37742c1867c5caff12edd43cf7741039":[1,0,5,5,22,3],
+"classui_1_1core_1_1SchemeDialog.html#a37742c1867c5caff12edd43cf7741039":[2,0,6,5,21,3],
+"classui_1_1core_1_1SchemeDialog.html#a3db5a486e559a4076d6b275501f64311":[1,0,5,5,22,1],
 "classui_1_1core_1_1SchemeDialog.html#a3db5a486e559a4076d6b275501f64311":[2,0,6,5,21,1],
 "classui_1_1core_1_1SchemeDialog.html#ab0bd3fdfcbed9fde9d81e2fabe92f8e2":[1,0,5,5,22,2],
 "classui_1_1core_1_1SchemeDialog.html#ab0bd3fdfcbed9fde9d81e2fabe92f8e2":[2,0,6,5,21,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX13 =
 "classui_1_1core_1_1TouchSlider.html":[2,0,6,5,35],
 "classui_1_1core_1_1TouchSlider.html#a013642b57520d27d8edb3eae6bf960a9":[1,0,5,5,36,1],
 "classui_1_1core_1_1TouchSlider.html#a013642b57520d27d8edb3eae6bf960a9":[2,0,6,5,35,1],
-"classui_1_1core_1_1TouchSlider.html#abd230e87e0cf7cd6f471e6037d14bdf7":[1,0,5,5,36,0],
-"classui_1_1core_1_1TouchSlider.html#abd230e87e0cf7cd6f471e6037d14bdf7":[2,0,6,5,35,0],
-"classui_1_1core_1_1TouchSlider.html#aee1e4c8e7caea486e81e1ccae581c6d7":[1,0,5,5,36,2],
-"classui_1_1core_1_1TouchSlider.html#aee1e4c8e7caea486e81e1ccae581c6d7":[2,0,6,5,35,2],
-"classui_1_1core_1_1ZoomView.html":[1,0,5,5,37],
-"classui_1_1core_1_1ZoomView.html":[2,0,6,5,36],
-"classui_1_1core_1_1ZoomView.html#a44c66c8b9c65cdf037f657e315368d3d":[1,0,5,5,37,0]
+"classui_1_1core_1_1TouchSlider.html#abd230e87e0cf7cd6f471e6037d14bdf7":[1,0,5,5,36,0]
 };

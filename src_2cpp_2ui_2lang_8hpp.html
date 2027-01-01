@@ -98,6 +98,7 @@ $(function(){initNavTree('src_2cpp_2ui_2lang_8hpp.html','',''); });
 <p>Langauge and locale helpers.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;QEvent&gt;</code><br />
+<code>#include &lt;QGraphicsView&gt;</code><br />
 <code>#include &lt;QLocale&gt;</code><br />
 <code>#include &lt;QTranslator&gt;</code><br />
 </div>
@@ -105,6 +106,7 @@ $(function(){initNavTree('src_2cpp_2ui_2lang_8hpp.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:ui_3A_3Alang_3A_3AGraphicsView" id="r_ui_3A_3Alang_3A_3AGraphicsView"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classui_1_1lang_1_1GraphicsView.html">ui::lang::GraphicsView</a></td></tr>
 <tr class="memitem:ui_3A_3Alang_3A_3ATranslator" id="r_ui_3A_3Alang_3A_3ATranslator"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classui_1_1lang_1_1Translator.html">ui::lang::Translator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -117,6 +119,7 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:aa5387f0ba2545796b85c04347314643d" id="r_aa5387f0ba2545796b85c04347314643d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5387f0ba2545796b85c04347314643d">UILANG_ON_CHANGE</a>(base,  body)</td></tr>
+<tr class="memitem:af3018e04b33e8ae7af042b70754a572d" id="r_af3018e04b33e8ae7af042b70754a572d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3018e04b33e8ae7af042b70754a572d">UILANG_GRAPHICS_ON_CHANGE</a>(base,  body)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -131,6 +134,59 @@ Functions</h2></td></tr>
 
 <p class="definition">Definition in file <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html">lang.hpp</a>.</p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="af3018e04b33e8ae7af042b70754a572d" name="af3018e04b33e8ae7af042b70754a572d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3018e04b33e8ae7af042b70754a572d">&#9670;&#160;</a></span>UILANG_GRAPHICS_ON_CHANGE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define UILANG_GRAPHICS_ON_CHANGE</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>base</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>body</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> sceneEvent (QEvent* event) <span class="keyword">override</span>    \</div>
+<div class="line">        {                                               \</div>
+<div class="line">        Q_CHECK_PTR (event);                            \</div>
+<div class="line">        <span class="keywordtype">bool</span> rc;                                        \</div>
+<div class="line">        switch (event-&gt;type ())                         \</div>
+<div class="line">            {                                           \</div>
+<div class="line">            <span class="keywordflow">case</span> QEvent::LanguageChange:                \</div>
+<div class="line">                {                                       \</div>
+<div class="line">                body;                                   \</div>
+<div class="line">                update ();                              \</div>
+<div class="line">                rc = <span class="keyword">true</span>;                              \</div>
+<div class="line">                <span class="keywordflow">break</span>;                                  \</div>
+<div class="line">                }                                       \</div>
+<div class="line">            <span class="keywordflow">default</span>:                                    \</div>
+<div class="line">                {                                       \</div>
+<div class="line">                rc = base::sceneEvent (event);          \</div>
+<div class="line">                <span class="keywordflow">break</span>;                                  \</div>
+<div class="line">                }                                       \</div>
+<div class="line">            }                                           \</div>
+<div class="line">        <span class="keywordflow">return</span> rc;                                      \</div>
+<div class="line">        }</div>
+</div><!-- fragment --><p>Generates boiler plate to handle a language change for a graphics item. Only use if you aren't already using QGraphicsItem::sceneEvent(). Note your graphics view must inherit from <a class="el" href="classui_1_1lang_1_1GraphicsView.html">ui::lang::GraphicsView</a></p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">base</td><td>Base class type </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">body</td><td>Body of language change handler</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classui_1_1lang_1_1GraphicsView.html">ui::lang::GraphicsView</a> </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html#l00058">58</a> of file <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html">lang.hpp</a>.</p>
+
+</div>
+</div>
 <a id="aa5387f0ba2545796b85c04347314643d" name="aa5387f0ba2545796b85c04347314643d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa5387f0ba2545796b85c04347314643d">&#9670;&#160;</a></span>UILANG_ON_CHANGE</h2>
 
@@ -151,6 +207,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">virtual</span> <span class="keywordtype">void</span> changeEvent (QEvent* event) <span class="keyword">override</span>   \</div>
 <div class="line">        {                                               \</div>
+<div class="line">        Q_CHECK_PTR (event);                            \</div>
 <div class="line">        switch (event-&gt;type ())                         \</div>
 <div class="line">            {                                           \</div>
 <div class="line">            <span class="keywordflow">case</span> QEvent::LanguageChange:                \</div>
@@ -172,7 +229,7 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html#l00029">29</a> of file <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html">lang.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html#l00030">30</a> of file <a class="el" href="src_2cpp_2ui_2lang_8hpp_source.html">lang.hpp</a>.</p>
 
 </div>
 </div>

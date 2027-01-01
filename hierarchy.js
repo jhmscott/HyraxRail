@@ -226,12 +226,16 @@ var hierarchy =
     ] ],
     [ "QGraphicsSvgItem", null, [
       [ "ui::core::GraphicsButton", "classui_1_1core_1_1GraphicsButton.html", [
-        [ "ui::core::SchemeGraphicsButton", "classui_1_1core_1_1SchemeGraphicsButton.html", null ]
+        [ "ui::core::SchemeGraphicsButton", "classui_1_1core_1_1SchemeGraphicsButton.html", [
+          [ "ui::gpio::ActuatorButton", "classui_1_1gpio_1_1ActuatorButton.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "QGraphicsView", null, [
-      [ "ui::core::ZoomView", "classui_1_1core_1_1ZoomView.html", [
-        [ "ui::gpio::BoardView", "classui_1_1gpio_1_1BoardView.html", null ]
+      [ "ui::lang::GraphicsView", "classui_1_1lang_1_1GraphicsView.html", [
+        [ "ui::core::ZoomView", "classui_1_1core_1_1ZoomView.html", [
+          [ "ui::gpio::BoardView", "classui_1_1gpio_1_1BoardView.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "QGroupBox", null, [

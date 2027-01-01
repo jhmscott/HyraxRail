@@ -15,7 +15,7 @@ var dir_fa75c831da8115ec14bb102dd7c78c21 =
     [ "formdialog.cpp", "formdialog_8cpp_source.html", null ],
     [ "formdialog.hpp", "formdialog_8hpp_source.html", null ],
     [ "gesture.hpp", "gesture_8hpp_source.html", null ],
-    [ "graphicsbtn.cpp", "graphicsbtn_8cpp.html", null ],
+    [ "graphicsbtn.cpp", "graphicsbtn_8cpp.html", "graphicsbtn_8cpp" ],
     [ "graphicsbtn.hpp", "graphicsbtn_8hpp.html", "graphicsbtn_8hpp" ],
     [ "hexvalidator.cpp", "hexvalidator_8cpp_source.html", null ],
     [ "hexvalidator.hpp", "hexvalidator_8hpp_source.html", null ],

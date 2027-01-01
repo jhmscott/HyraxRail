@@ -2,7 +2,7 @@ var searchData=
 [
   ['abstracthostfield_0',['AbstractHostField',['../classui_1_1core_1_1AbstractHostField.html',1,'ui::core']]],
   ['actuator_1',['Actuator',['../classlayout_1_1Actuator.html',1,'layout']]],
-  ['actuatorbutton_2',['ActuatorButton',['../classui_1_1actuators_1_1ActuatorButton.html',1,'ui::actuators']]],
+  ['actuatorbutton_2',['ActuatorButton',['../classui_1_1actuators_1_1ActuatorButton.html',1,'ui::actuators::ActuatorButton'],['../classui_1_1gpio_1_1ActuatorButton.html',1,'ui::gpio::ActuatorButton']]],
   ['actuatorbuttontest_3',['ActuatorButtonTest',['../classActuatorButtonTest.html',1,'']]],
   ['actuatorcontroller_4',['ActuatorController',['../classActuatorController.html',1,'ActuatorController'],['../classlayout_1_1ActuatorController.html',1,'layout::ActuatorController']]],
   ['actuatorcontrollerstubs_5',['ActuatorControllerStubs',['../classtestutils_1_1ActuatorControllerStubs.html',1,'testutils']]],

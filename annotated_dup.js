@@ -208,6 +208,7 @@ var annotated_dup =
         [ "ZoomView", "classui_1_1core_1_1ZoomView.html", "classui_1_1core_1_1ZoomView" ]
       ] ],
       [ "gpio", "namespaceui_1_1gpio.html", [
+        [ "ActuatorButton", "classui_1_1gpio_1_1ActuatorButton.html", "classui_1_1gpio_1_1ActuatorButton" ],
         [ "BoardDialog", "classui_1_1gpio_1_1BoardDialog.html", "classui_1_1gpio_1_1BoardDialog" ],
         [ "BoardView", "classui_1_1gpio_1_1BoardView.html", "classui_1_1gpio_1_1BoardView" ],
         [ "PinInfo", "classui_1_1gpio_1_1PinInfo.html", "classui_1_1gpio_1_1PinInfo" ],
@@ -220,6 +221,7 @@ var annotated_dup =
           ] ],
           [ "LanguageClient", "classui_1_1lang_1_1apple_1_1LanguageClient.html", "classui_1_1lang_1_1apple_1_1LanguageClient" ]
         ] ],
+        [ "GraphicsView", "classui_1_1lang_1_1GraphicsView.html", "classui_1_1lang_1_1GraphicsView" ],
         [ "Translator", "classui_1_1lang_1_1Translator.html", "classui_1_1lang_1_1Translator" ]
       ] ],
       [ "lang_linux", "namespaceui_1_1lang__linux.html", [

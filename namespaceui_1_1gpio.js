@@ -1,5 +1,6 @@
 var namespaceui_1_1gpio =
 [
+    [ "ActuatorButton", "classui_1_1gpio_1_1ActuatorButton.html", "classui_1_1gpio_1_1ActuatorButton" ],
     [ "BoardDialog", "classui_1_1gpio_1_1BoardDialog.html", "classui_1_1gpio_1_1BoardDialog" ],
     [ "BoardView", "classui_1_1gpio_1_1BoardView.html", "classui_1_1gpio_1_1BoardView" ],
     [ "PinInfo", "classui_1_1gpio_1_1PinInfo.html", "classui_1_1gpio_1_1PinInfo" ],

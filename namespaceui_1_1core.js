@@ -48,6 +48,7 @@ var namespaceui_1_1core =
     [ "fakeMouseEvent", "namespaceui_1_1core.html#a1dd32cd18f2c6643d20a75b6a8d72c86", null ],
     [ "fillCombobox", "namespaceui_1_1core.html#a0e9e10ce2c48ad81b89146a00e435d2a", null ],
     [ "getDelimeter", "namespaceui_1_1core.html#a6e6269784c1910540070c67a2455329d", null ],
+    [ "getPath", "namespaceui_1_1core.html#aa2152b09258fc19f46900f0c7d97ca1a", null ],
     [ "getTopLevelWidget", "namespaceui_1_1core.html#ad07f543404f4d01c03cbc644ea6b1290", null ],
     [ "hideWidget", "namespaceui_1_1core.html#aa2f725e4ddfb37bf4552be0ddc5c7bc1", null ],
     [ "isNativeMenuAvailable", "namespaceui_1_1core.html#a478d9e2acb666e32619d85466fdcf237", null ],

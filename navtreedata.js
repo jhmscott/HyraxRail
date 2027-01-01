@@ -81,18 +81,18 @@ var NAVTREEINDEX =
 "classui_1_1clock_1_1EditAutoDialog.html#ac0983e8d5f7621728b91c87f3d37c6f0",
 "classui_1_1config_1_1CreditsDialog.html#ab37d2b89ce99a371f13892ffec03792c",
 "classui_1_1core_1_1DurationField.html#a67b72c0ce3624c33792218402c82b285",
-"classui_1_1core_1_1SchemeDialog.html#a3db5a486e559a4076d6b275501f64311",
-"classui_1_1core_1_1ZoomView.html#a44c66c8b9c65cdf037f657e315368d3d",
-"classui_1_1sensors_1_1SensorManageState.html#a783633826cde5840cf14d19b553cd89a",
-"classutils_1_1BasicMultiPolygon.html#a67b9c0f350269664f42403ca8e2b0141",
-"classutils_1_1device_1_1HostInfo.html#a41f56face97f4e096f8d9f7b228994df",
-"dismiss_8hpp.html",
-"main_8cpp_source.html",
-"namespaceui_1_1core.html#aa2f725e4ddfb37bf4552be0ddc5c7bc1",
-"pp_8hpp.html#a0ce46dd75556a287d11731059d6491f4",
-"structcontrol_1_1createControllerInfo.html",
-"structlayout_1_1uartCapability.html",
-"uitest_8cpp_source.html"
+"classui_1_1core_1_1SchemeComboBox.html#adfa040e1e4c3b2fed3aaf8aca54ecad4",
+"classui_1_1core_1_1TouchSlider.html#abd230e87e0cf7cd6f471e6037d14bdf7",
+"classui_1_1sensors_1_1SensorDisplayState.html#aced3a63743f9a9fc677df33aa4b57ddb",
+"classutils_1_1BasicMultiPolygon.html",
+"classutils_1_1anonymous__namespace_02pinger_8cpp_03_1_1IPv6PingerWin.html#a4d94e580691a80a81545c9463bee177a",
+"dir_b188dbdb9903eee222ef1b0531923781.html",
+"log_8cpp.html",
+"namespaceui_1_1core.html#a1fa2e9ad486216d17c0431297330c629",
+"pinger_8hpp_source.html",
+"structcontrol_1_1ECoSProtocol_1_1range.html#a32961f7d41e1c90e7a5f646d5b1b2f96",
+"structlayout_1_1sensorState.html#a4d145bed2360ff0380030a66320c12de",
+"ui_2app_2clock_2condition_8hpp_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

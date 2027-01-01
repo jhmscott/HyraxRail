@@ -103,6 +103,7 @@ Inheritance diagram for ui::core::GraphicsButton:</div>
   <img src="classui_1_1core_1_1GraphicsButton.png" usemap="#ui_3A_3Acore_3A_3AGraphicsButton_map" alt=""/>
   <map id="ui_3A_3Acore_3A_3AGraphicsButton_map" name="ui_3A_3Acore_3A_3AGraphicsButton_map">
 <area href="classui_1_1core_1_1SchemeGraphicsButton.html" alt="ui::core::SchemeGraphicsButton" shape="rect" coords="0,112,191,136"/>
+<area href="classui_1_1gpio_1_1ActuatorButton.html" alt="ui::gpio::ActuatorButton" shape="rect" coords="0,168,191,192"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -117,6 +118,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aba955c224da784163c2983704a35c00e" id="r_aba955c224da784163c2983704a35c00e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba955c224da784163c2983704a35c00e">setState</a> (bool state)</td></tr>
 <tr class="memitem:aa53c1d6a7788376e2394fa4d1d9f3b22" id="r_aa53c1d6a7788376e2394fa4d1d9f3b22"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structutils_1_1resources_1_1Icon_1_1paths.html">utils::resources::Icon::paths</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa53c1d6a7788376e2394fa4d1d9f3b22">getIcon</a> () const</td></tr>
 <tr class="memitem:a7c57474e7e9e3d1c21cdb574a25131c7" id="r_a7c57474e7e9e3d1c21cdb574a25131c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c57474e7e9e3d1c21cdb574a25131c7">setIcon</a> (<a class="el" href="structutils_1_1resources_1_1Icon_1_1paths.html">utils::resources::Icon::paths</a> icon)</td></tr>
+<tr class="memitem:a56b566bbe9bfc0be8d30c7ef8070abdb" id="r_a56b566bbe9bfc0be8d30c7ef8070abdb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56b566bbe9bfc0be8d30c7ef8070abdb">setSize</a> (const QSizeF &amp;size)</td></tr>
+<tr class="memitem:a00857048bd2ac50ce49efa83dc017896" id="r_a00857048bd2ac50ce49efa83dc017896"><td class="memItemLeft" align="right" valign="top">QSizeF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00857048bd2ac50ce49efa83dc017896">getSize</a> () const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -127,6 +130,8 @@ Protected Member Functions</h2></td></tr>
 Private Attributes</h2></td></tr>
 <tr class="memitem:aa4b9d24e362933dc87e10f5bd2561fb8" id="r_aa4b9d24e362933dc87e10f5bd2561fb8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structutils_1_1resources_1_1Icon_1_1paths.html">utils::resources::Icon::paths</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4b9d24e362933dc87e10f5bd2561fb8">m_icon</a></td></tr>
 <tr class="memdesc:aa4b9d24e362933dc87e10f5bd2561fb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Icon paths.  <br /></td></tr>
+<tr class="memitem:ad724fe73b230ac6a8e0f0e6440192c9d" id="r_ad724fe73b230ac6a8e0f0e6440192c9d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; QSizeF &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad724fe73b230ac6a8e0f0e6440192c9d">m_size</a></td></tr>
+<tr class="memdesc:ad724fe73b230ac6a8e0f0e6440192c9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size overide.  <br /></td></tr>
 <tr class="memitem:afa9009cc8eab481ec396d45590c715c3" id="r_afa9009cc8eab481ec396d45590c715c3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa9009cc8eab481ec396d45590c715c3">m_pressed</a> = false</td></tr>
 <tr class="memdesc:afa9009cc8eab481ec396d45590c715c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if the button is currently pressed.  <br /></td></tr>
 <tr class="memitem:abb619a832d09381aaefec942a73e067a" id="r_abb619a832d09381aaefec942a73e067a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb619a832d09381aaefec942a73e067a">m_state</a> = false</td></tr>
@@ -164,7 +169,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00030">30</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00039">39</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
 
 </div>
 </div>
@@ -230,6 +235,35 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a00857048bd2ac50ce49efa83dc017896" name="a00857048bd2ac50ce49efa83dc017896"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00857048bd2ac50ce49efa83dc017896">&#9670;&#160;</a></span>getSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QSizeF ui::core::GraphicsButton::getSize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Get the size of the button</p>
+<dl class="section return"><dt>Returns</dt><dd>Button size </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00083">83</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a10b56d58236598d2db544c0a4d03add6" name="a10b56d58236598d2db544c0a4d03add6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a10b56d58236598d2db544c0a4d03add6">&#9670;&#160;</a></span>getState()</h2>
 
@@ -289,7 +323,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00053">53</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00074">74</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
 
 </div>
 </div>
@@ -323,7 +357,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00063">63</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00084">84</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
 
 </div>
 </div>
@@ -349,7 +383,33 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00045">45</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00055">55</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a56b566bbe9bfc0be8d30c7ef8070abdb" name="a56b566bbe9bfc0be8d30c7ef8070abdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56b566bbe9bfc0be8d30c7ef8070abdb">&#9670;&#160;</a></span>setSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ui::core::GraphicsButton::setSize </td>
+          <td>(</td>
+          <td class="paramtype">const QSizeF &amp;</td>          <td class="paramname"><span class="paramname"><em>size</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Set the size of the button</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Button size </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00063">63</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
 
 </div>
 </div>
@@ -375,7 +435,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00037">37</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8cpp_source.html#l00047">47</a> of file <a class="el" href="graphicsbtn_8cpp_source.html">graphicsbtn.cpp</a>.</p>
 
 </div>
 </div>
@@ -402,7 +462,7 @@ Private Attributes</h2></td></tr>
 
 <p>Icon paths. </p>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00096">96</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00112">112</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
 
 </div>
 </div>
@@ -428,7 +488,33 @@ Private Attributes</h2></td></tr>
 
 <p>True if the button is currently pressed. </p>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00097">97</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00114">114</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ad724fe73b230ac6a8e0f0e6440192c9d" name="ad724fe73b230ac6a8e0f0e6440192c9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad724fe73b230ac6a8e0f0e6440192c9d">&#9670;&#160;</a></span>m_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;QSizeF&gt; ui::core::GraphicsButton::m_size</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Size overide. </p>
+
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00113">113</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
 
 </div>
 </div>
@@ -454,7 +540,7 @@ Private Attributes</h2></td></tr>
 
 <p>Button toggle state. </p>
 
-<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00098">98</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="graphicsbtn_8hpp_source.html#l00115">115</a> of file <a class="el" href="graphicsbtn_8hpp_source.html">graphicsbtn.hpp</a>.</p>
 
 </div>
 </div>
