@@ -66,6 +66,22 @@ public:
     ///////////////////////////////////////////////////////////////////////////////
     void setIcon (utils::resources::Icon::paths icon);
 
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Set the size of the button
+    ///
+    /// @param[in]  size    Button size
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void setSize (const QSizeF& size);
+
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Get the size of the button
+    ///
+    /// @return     Button size
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    QSizeF getSize () const { return m_size.value_or (boundingRect ().size ()); }
+
 signals:
     ///////////////////////////////////////////////////////////////////////////////
     /// Signals the user has clicked the button
@@ -94,6 +110,7 @@ protected:
 
 private:
     utils::resources::Icon::paths   m_icon;             ///< Icon paths
+    std::optional<QSizeF>           m_size;             ///< Size overide
     bool                            m_pressed   = false;///< True if the button is currently pressed
     bool                            m_state     = false;///< Button toggle state
     };

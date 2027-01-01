@@ -250,10 +250,34 @@ BoardDialog::BoardDialog (QWidget* parent) :
 
     scene->addItem (new QGraphicsSvgItem{ ":/icons/common/boards/arduino-mega-2560.svg" });
 
+    int ii = 0;
+
     for (const layout::pin_t pin : ARDUINO_MEGA_2560_PINS)
         {
         gpio.pin = pin;
+
+        switch (ii % 3)
+        {
+        case 0:
+            gpio.assignee = layout::Actuator{ NULL, "", layout::ICON_TURNOUT_LEFT, layout::actuatorMode::PULSE, 0, 0, 0, false };
+            break;
+        case 1:
+            {
+            gpio.assignee = layout::sensorPort{ layout::SensorModule{ NULL, { true, false, true, false }, "", 0, 0 },(uchar) (ii % 4) };
+            break;
+            }
+
+        case 2:
+            {
+            gpio.assignee =layout::gpio_t::unused_v;
+            break;
+            }
+        default:
+            break;
+        }
+
         scene->addItem (new PinLabel{ gpio });
+        ++ii;
         }
 
     m_view->setViewport (new QOpenGLWidget{ this });

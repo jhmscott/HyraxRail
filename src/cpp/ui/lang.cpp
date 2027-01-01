@@ -15,6 +15,7 @@
 #include <utils/algorithm.hpp>
 
 #include <QApplication>
+#include <QGraphicsItem>
 #include <QLibraryInfo>
 #include <QTimer>
 
@@ -172,6 +173,22 @@ bool uses24HourFormat (const QLocale& locale)
     }
 
 
+
+void GraphicsView::forwardEvent (QEvent* event)
+    {
+    Q_CHECK_PTR (event);
+
+    QGraphicsScene* graphicScene = scene ();
+
+    if (NULL != graphicScene)
+        {
+        for (QGraphicsItem* item : graphicScene->items ())
+            {
+            Q_CHECK_PTR (item);
+            graphicScene->sendEvent (item, event);
+            }
+        }
+    }
 
 } // namespace ui::lang
 

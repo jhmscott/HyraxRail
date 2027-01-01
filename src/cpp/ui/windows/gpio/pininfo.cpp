@@ -9,6 +9,7 @@
 
 #include <ui/app/actuators/actuatorbutton.hpp>
 
+#include <ui/windows/gpio/actuatorbutton.hpp>
 #include <ui/windows/gpio/pininfo.hpp>
 #include <ui/windows/gpio/utils.hpp>
 
@@ -24,6 +25,8 @@ PinInfo::PinInfo (const layout::gpio_t& gpio, QGraphicsItem* parent) :
     QGraphicsObject (parent),
     m_gpio (gpio)
     {
+    QSizeF size;
+
     m_text = new QGraphicsTextItem{ this };
 
     m_text->setDefaultTextColor (Qt::black);
@@ -34,37 +37,41 @@ PinInfo::PinInfo (const layout::gpio_t& gpio, QGraphicsItem* parent) :
             {
             auto& [sensor, port] = std::get<layout::sensorPort> (m_gpio.assignee);
 
-            m_widget = new QGraphicsProxyWidget{ this };
-            m_widget->setWidget (new sensors::SensorDisplayState{ sensor, port, 10, NULL });
+            auto* widget = new QGraphicsProxyWidget{ this };
+            widget->setWidget (new sensors::SensorDisplayState{ sensor, port, 10, NULL });
+
+            QPalette pal = widget->palette ();
+
+            pal.setBrush (QPalette::Window, PIN_COLORS[m_gpio.getAssignment ()]);
+
+            widget->setAutoFillBackground (true);
+            widget->setPalette (pal);
+
+            m_widget    = widget;
+            size        = m_widget->boundingRect ().size ();
             break;
             }
 
-#if 0
         case layout::PIN_ACTUATOR:
             {
             auto& actuator = std::get<layout::Actuator> (m_gpio.assignee);
 
-            m_widget = new QGraphicsProxyWidget{ this };
-            m_widget->setWidget (new actuators::ActuatorButton{ actuator, NULL });
+            auto* widget = new ActuatorButton{ actuator, this };
+
+            size     = widget->getSize ();
+            m_widget = widget;
             break;
             }
-#endif
         default:
             break;
         }
 
     if (NULL != m_widget)
         {
-        QPalette pal = m_widget->palette ();
-
-        pal.setBrush (QPalette::Window, PIN_COLORS[m_gpio.getAssignment ()]);
-
-        m_widget->setAutoFillBackground (true);
-        m_widget->setPalette (pal);
         m_widget->setPos (boundingRect ().center ().x () -
-                          m_widget->boundingRect ().width () / 2,
+                          size.width () / 2,
                           boundingRect ().bottom () -
-                          m_widget->boundingRect ().height ());
+                          size.height ());
         }
 
     setText ();

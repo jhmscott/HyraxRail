@@ -15,6 +15,7 @@
 #endif // Q_OS_APPLE
 
 #include <QEvent>
+#include <QGraphicsView>
 #include <QLocale>
 #include <QTranslator>
 
@@ -29,6 +30,7 @@
 #define UILANG_ON_CHANGE(base, body)                    \
     virtual void changeEvent (QEvent* event) override   \
         {                                               \
+        Q_CHECK_PTR (event);                            \
         switch (event->type ())                         \
             {                                           \
             case QEvent::LanguageChange:                \
@@ -40,6 +42,40 @@
                 break;                                  \
             }                                           \
         base::changeEvent (event);                      \
+        }
+
+///////////////////////////////////////////////////////////////////////////////
+/// Generates boiler plate to handle a language change for a graphics item.
+/// Only use if you aren't already using QGraphicsItem::sceneEvent(). Note your
+/// graphics view must inherit from ui::lang::GraphicsView
+///
+/// @param[in]  base        Base class type
+/// @param[in]  body        Body of language change handler
+///
+/// @see        ui::lang::GraphicsView
+///
+///////////////////////////////////////////////////////////////////////////////
+#define UILANG_GRAPHICS_ON_CHANGE(base, body)           \
+    virtual bool sceneEvent (QEvent* event) override    \
+        {                                               \
+        Q_CHECK_PTR (event);                            \
+        bool rc;                                        \
+        switch (event->type ())                         \
+            {                                           \
+            case QEvent::LanguageChange:                \
+                {                                       \
+                body;                                   \
+                update ();                              \
+                rc = true;                              \
+                break;                                  \
+                }                                       \
+            default:                                    \
+                {                                       \
+                rc = base::sceneEvent (event);          \
+                break;                                  \
+                }                                       \
+            }                                           \
+        return rc;                                      \
         }
 
 /// UI Language utilities
@@ -56,6 +92,32 @@ namespace ui::lang
 ///////////////////////////////////////////////////////////////////////////////
 QLocale system ();
 
+///////////////////////////////////////////////////////////////////////////////
+/// A graphics view that forwards language change events to it's graphics items.
+/// Translatable items can receive this implement by adding a QEvent::LanguageChange
+/// case in your sceneEvent() functions, or use UILANG_GRAPHICS_ON_CHANGE() if
+/// you don't need to handle other scene events
+///
+/// @see    UILANG_GRAPHICS_ON_CHANGE()
+///
+///////////////////////////////////////////////////////////////////////////////
+class GraphicsView : public QGraphicsView
+    {
+public:
+    using QGraphicsView::QGraphicsView;
+
+protected:
+    UILANG_ON_CHANGE (QGraphicsView, forwardEvent (event))
+
+private:
+    ///////////////////////////////////////////////////////////////////////////////
+    /// Forward an event to all items in this view
+    ///
+    /// @param[in]  event       Event to forward
+    ///
+    ///////////////////////////////////////////////////////////////////////////////
+    void forwardEvent (QEvent* event);
+    };
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Singleton to manage the app translators

@@ -15,6 +15,15 @@
 namespace ui::core
 {
 
+///////////////////////////////////////////////////////////////////////////////
+/// Get the path to the button based on the state
+///
+/// @param[in]  icon        Icon paths
+/// @param[in]  state       Button state
+///
+/// @return     Path for button's icon
+///
+///////////////////////////////////////////////////////////////////////////////
 static QString getPath (const utils::resources::Icon::paths& icon, bool state)
     {
     if (state)
@@ -32,6 +41,7 @@ GraphicsButton::GraphicsButton (utils::resources::Icon::paths   icon,
     QGraphicsSvgItem (getPath (icon, false), parent),
     m_icon (std::move (icon))
     {
+    setCursor (Qt::PointingHandCursor);
     }
 
 void GraphicsButton::setState (bool state)
@@ -48,6 +58,17 @@ void GraphicsButton::setIcon (utils::resources::Icon::paths icon)
 
     renderer ()->load (getPath (m_icon, m_state));
     update ();
+    }
+
+void GraphicsButton::setSize (const QSizeF& size)
+    {
+    QSizeF currentSize = boundingRect ().size ();
+
+    // Use the smaller ratio so it fits completely inside targetSize
+    qreal scaleFactor = qMin (size.width () / currentSize.width (),
+                              size.height () / currentSize.height ());
+    setScale (scaleFactor);
+    m_size = size;
     }
 
 void GraphicsButton::mousePressEvent (QGraphicsSceneMouseEvent* event)

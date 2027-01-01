@@ -45,9 +45,9 @@ public:
 private:
     layout::gpio_t            m_gpio;         ///< Pin we are displaying info for
     QGraphicsTextItem*      m_text;         ///< Information text
-    QGraphicsProxyWidget*   m_widget = NULL;///< Component widget
+    QGraphicsObject*        m_widget = NULL;///< Component widget
 
-    // UILANG_ON_CHANGE (QGraphicsObject, setText ());
+    UILANG_GRAPHICS_ON_CHANGE (QGraphicsObject, setText ())
 
     //////////////////////////////////////////////////////////////////////////////
     /// Set the information text

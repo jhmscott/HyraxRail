@@ -9,7 +9,7 @@
 
 #pragma once
 
-#include <QGraphicsView>
+#include <ui/lang.hpp>
 
 namespace ui::core
 {
@@ -18,10 +18,10 @@ namespace ui::core
 /// A graphics view that supports zooming via mouse wheels and gestures
 ///
 //////////////////////////////////////////////////////////////////////////////
-class ZoomView : public QGraphicsView
+class ZoomView : public lang::GraphicsView
     {
 public:
-    using QGraphicsView::QGraphicsView;
+    using lang::GraphicsView::GraphicsView;
 
 protected:
     //////////////////////////////////////////////////////////////////////////////
