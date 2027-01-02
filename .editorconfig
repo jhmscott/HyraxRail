@@ -18,6 +18,10 @@ insert_final_newline = true
 indent_size = 2
 tab_width = 2
 
+[.githooks/*]
+end_of_line = lf
+
+
 # resource files
 [*.rc]
 charset = utf-16le

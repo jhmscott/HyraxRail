@@ -1,0 +1,46 @@
+#!/bin/bash
+# ==============================================================================
+# Script Name:  pre-commit
+# Description:  Automatically updates copyright for files when committing
+# Author:       Justin Scott
+# Date:         2027-01-02
+#
+# Copyright:    Copyright (c) 2027 Justin Scott
+# ==============================================================================
+
+CURRENT_YEAR=$(date +"%Y")
+STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM)
+
+echo "$STAGED_FILES"
+
+if [ -z "$STAGED_FILES" ]; then
+    exit 0
+fi
+
+function updateCopyright() {
+    local REGEX="$1"
+    local FILE="$2"
+
+    # BSD SED requires different syntax for in place edits
+    if [[ "$(uname -s)" == "Darwin" ]]; then
+        sed -i '' -E "$REGEX" "$FILE"
+    else
+        sed -i -E "$REGEX" "$FILE"
+    fi
+}
+
+for FILE in $STAGED_FILES; do
+    # Skip binary files
+    if grep -qI . "$FILE" 2>/dev/null; then
+        # Update ranges like "Copyright 2020-2027-2027-2027-2027-2027-2027" -> "Copyright 2020-2027-2027-2027-2027-2027-2027"
+        updateCopyright "s/(Copyright (\(c\) )?[0-9]{4})-[0-9]{4}/\1-$CURRENT_YEAR/g" "$FILE"
+
+        # Update single years like "Copyright 2025-2027-2027-2027-2027-2027" -> "Copyright 2025-2027-2027-2027-2027-2027-2027"
+        updateCopyright "/Copyright (\(c\) )?$CURRENT_YEAR/! s/(Copyright (\(c\) )?[0-9]{4})/\1-$CURRENT_YEAR/g" "$FILE"
+
+        # Re-stage the file if the hook modified it
+        git add "$FILE"
+    fi
+done
+
+exit 0

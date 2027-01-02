@@ -4,7 +4,7 @@
  * @author      Justin Scott
  * @date        2026-01-03
  *
- * @copyright   Copyright (c) 2026 Justin Scott
+ * @copyright   Copyright (c) 2026-2027 Justin Scott
  */
 
 #include <QtWidgets/QApplication>
@@ -21,9 +21,7 @@
 #include <res/version.h>
 
 #include <QDebug>
-#include <QTranslator>
 #include <QImageReader>
-
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Main application entry point
@@ -65,6 +63,7 @@ int main (int argc, char *argv[])
     splash.show ();
 
     QFontDatabase::addApplicationFont (":/fonts/CascadiaMono.ttf");
+    QFontDatabase::addApplicationFont (":/fonts/OCRA.ttf");
 
     int rc;
 

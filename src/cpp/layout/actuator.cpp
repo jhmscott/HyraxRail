@@ -5,7 +5,7 @@
  * @author      Justin Scott
  * @date        2026-03-08
  *
- * @copyright   Copyright (c) 2026 Justin Scott
+ * @copyright   Copyright (c) 2026-2027 Justin Scott
  */
 
 
@@ -54,7 +54,7 @@ void Actuator::setDuration (uint duration)
 
 void Actuator::set (bool val)
     {
-    if (m_state->m_state != val)
+    if (NULL != m_state && NULL != m_controller && m_state->m_state != val)
         {
         m_controller->setActuator (m_id, val);
         m_state->m_state = val;
@@ -94,4 +94,4 @@ void Actuator::remove ()
 uint Actuator::getAddress () const
     LAYOUT_DEFINE_GETTER (m_address, 0)
 
-}
+} // namespace layout

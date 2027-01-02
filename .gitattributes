@@ -21,3 +21,6 @@
 *.RC working-tree-encoding=utf-16le-bom
 
 * text eol=crlf
+
+# git hooks need to be LF
+.githooks/* eol=lf
